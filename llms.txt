@@ -1,0 +1,111 @@
+# Inertial
+
+> Inertial is a running app built India-first: it records runs accurately and shows its corrections, imports a runner's whole history from another app in one upload, and gives serious training analytics with no ads. In Motion is its publication. Every metric, benchmark and adjustment a runner meets on a watch, explained with numbers, methods and sources. No ads, no affiliates, nothing gated.
+
+Every number in In Motion names its method and sources. Drafts are not listed here; this file mirrors https://inertial.run/sitemap.xml.
+
+## Inertial, the app
+
+- [Inertial — 2026 Year in Motion & running app](https://inertial.run/): Bring your Strava or Garmin runs over for up to 26 Year in Motion 2026 story cards, accurate GPS recording, training analytics, and privacy zones.
+- [Join the waitlist](https://inertial.run/waitlist/): Leave your email and we will write when your spot opens.
+- [Privacy](https://inertial.run/privacy/): How the app treats location, photos and your data.
+- [Community rules](https://inertial.run/community/): What is and is not allowed in the feed and comments.
+- [Terms of use](https://inertial.run/terms/): Your content stays yours, how reports are reviewed, and how to appeal.
+
+## In Motion, the publication
+
+- [Articles](https://inertial.run/blog/)
+- [Running glossary](https://inertial.run/glossary/)
+- [Running calculators](https://inertial.run/tools/)
+- [How the numbers are calculated](https://inertial.run/method/)
+- [Pace charts](https://inertial.run/pace/)
+- [Marathon pace charts](https://inertial.run/pace/marathon/): 42.195 km (26.22 mi) pace chart in min/km and min/mi with splits, halfway times and watch-overage pace. 8 full charts from 3:00:00 to 5:30:00.
+- [Half marathon pace charts](https://inertial.run/pace/half-marathon/): 21.0975 km (13.11 mi) pace chart in min/km and min/mi with splits, halfway times and watch-overage pace. 5 full charts from 1:30:00 to 2:30:00.
+- [10K pace charts](https://inertial.run/pace/10k/): 10 km (6.21 mi) pace chart in min/km and min/mi with splits, halfway times and watch-overage pace. 10 full charts from 40:00 to 1:00:00.
+- [5K pace charts](https://inertial.run/pace/5k/): 5 km (3.11 mi) pace chart in min/km and min/mi with splits, halfway times and watch-overage pace. 6 full charts from 20:00 to 35:00.
+
+## Calculators
+
+- [Heart rate zone calculator: five methods, and what your watch uses](https://inertial.run/tools/heart-rate-zones/): Zones under 220−age, Tanaka, Gulati, Karvonen and threshold percentages — with the spread between them printed, because at any age it is around 10 bpm.
+- [Pace calculator: goal time to pace, splits and halfway](https://inertial.run/tools/pace-calculator/): A 4:00:00 marathon is 5:41/km (9:09/mi). Any goal time to pace, splits, the halfway target and the watch-overage pace. No email, no account.
+- [Race time predictor: Riegel, VDOT and Cameron, side by side](https://inertial.run/tools/race-predictor/): Riegel, VDOT and Cameron from one race, side by side. A 25:00 5K puts your marathon 6 minutes apart across the 3 models. The spread is the answer.
+
+## Articles
+
+- [5 best Strava Year in Sport alternatives for runners in 2026](https://inertial.run/blog/strava-year-in-sport-alternatives/): Compare 5 Strava Year in Sport alternatives for 2026 by price, cards, privacy, and multi-year stats. Turn your ZIP into 26 cards on Inertial.
+- [Garmin Connect Rundown paywalled? Best 2026 alternative for runners](https://inertial.run/blog/garmin-connect-rundown-alternative/): Need a Garmin Connect Rundown alternative without the $69.99/yr Connect+ fee? Bring your 2026 Garmin runs into Inertial for up to 26 Year in Motion cards.
+- [How to export your Strava data in a browser (2026 guide)](https://inertial.run/blog/export-strava-data-browser-guide/): Export your Strava data in Safari or Chrome using the direct bulk-archive URL in 4 steps, then open 26 Year in Motion 2026 cards on Inertial.
+- [How to set 2027 running goals from your 2026 data](https://inertial.run/blog/how-to-set-2027-running-goals-from-2026-data/): Use 4 numbers from your 2026 running recap — yearly km, weekly runs, best 5K, and longest run — to pick a realistic 2027 goal and challenge.
+- [How to share your 2026 running year in review on Instagram and WhatsApp](https://inertial.run/blog/share-running-year-in-review-instagram-whatsapp/): Export crisp 1080x1920 running recap cards for Instagram Stories and WhatsApp without screenshots, paywalls, or leaked home streets using Inertial.
+- [Running year in review: 7 stats that tell your real 2026 story](https://inertial.run/blog/running-year-in-review-stats-guide/): Total km only tells half the story. See the 7 running year in review metrics that show real progress across 2026 — and how Inertial builds 26 cards from them.
+- [Strava alternative for runners: Inertial vs Strava (2026)](https://inertial.run/blog/strava-alternative/): Compare Strava Free, Strava Paid ($79.99 / ₹2,499), and Inertial on GPS accuracy, training load, privacy zones, and full ZIP archive import.
+- [Strava's Year in Sport is paywalled. How to see your 2026 stats](https://inertial.run/blog/strava-year-in-sport-paywall/): Strava gated Year in Sport behind $79.99 (₹2,499) again in Dec 2026. Export your runs in 3 browser steps and open 26 Year in Motion cards on Inertial.
+- [Is a sub-4 marathon realistic? A five-input reality check](https://inertial.run/blog/is-sub-4-marathon-realistic/): Sub-4 needs 5:41/km (9:09/mi). Five inputs decide whether that is yours: half time, weekly volume, longest run, course and heat.
+- [What Strava's Fitness score actually measures](https://inertial.run/blog/what-strava-fitness-score-measures/): How Strava Fitness score is calculated (42-day load average), whether it is accurate, what a good score is, and why it drops 10 points when you peak.
+- [Why your watch and your app predict different race times](https://inertial.run/blog/why-garmin-strava-predict-different-times/): Why Garmin and Strava predict different race times: watch VO2max vs recent-race models. From a 25:00 5K, 3 models already disagree by 6 minutes.
+
+## Method
+
+- [How Inertial computes fitness and freshness](https://inertial.run/method/fitness-and-freshness/): Two exponentially weighted averages of daily load: 42 days for fitness, 7 for fatigue. Freshness is the gap. Rest days count as zero.
+- [How Inertial corrects your GPS trace](https://inertial.run/method/gps-corrections/): A Kalman filter over local coordinates, a soft accuracy gate at 30-60 m, a hard reject above 60 m, and a visible note whenever we change something.
+- [How Inertial computes grade-adjusted pace](https://inertial.run/method/grade-adjusted-pace/): The Minetti 2002 energy-cost polynomial, applied over 30 m distance windows. Published science only, and the limits are stated.
+- [How Inertial computes training load](https://inertial.run/method/training-load/): How internal training load is calculated: Banister TRIMP (k = 1.92 male, 1.67 female), a pace fallback without heart rate, and where both fail.
+
+## Glossary
+
+- [Best efforts](https://inertial.run/glossary/best-efforts/): Your fastest recorded time over a standard distance, found inside any run. A 5K best set mid-run is not the same as a 5K race.
+- [Running cadence](https://inertial.run/glossary/cadence/): Running cadence is steps per minute (both feet). Typical adult cadence is 160–180 spm and rises with speed—180 is an observation, not a fixed rule.
+- [Dew point](https://inertial.run/glossary/dew-point/): The temperature at which air saturates. Above 18 °C (64 °F) sweat stops evaporating well and pace costs rise sharply.
+- [Easy pace](https://inertial.run/glossary/easy-pace/): The pace you can hold while speaking full sentences. For a 4-hour marathoner that is often 6:40-7:10/km (10:44-11:33/mi).
+- [Fitness and freshness](https://inertial.run/glossary/fitness-and-freshness/): Fitness is a 42-day average of your training load. Freshness is that minus a 7-day average. Neither is a measure of how fit you are.
+- [GPS accuracy](https://inertial.run/glossary/gps-accuracy/): How close your watch gets to the real route. A certified marathon usually records 1-1.5% long, which is 26.4-26.6 miles.
+- [Grade-adjusted pace](https://inertial.run/glossary/grade-adjusted-pace/): Your hill pace converted to the flat-road pace of the same effort. A 5% climb typically costs 30-45 seconds per kilometre.
+- [Cardiovascular drift (heart rate drift)](https://inertial.run/glossary/heart-rate-drift/): Cardiovascular drift (cardiac or heart rate drift) is heart rate rising at steady pace. Under 5% on a long run is normal; over 10% signals heat or low base.
+- [Heart rate zones](https://inertial.run/glossary/heart-rate-zones/): The 5 heart rate zones explained with % of max HR and example BPM (for 190 max). Percent-of-max and Karvonen can put the same run 2 zones apart.
+- [Maximum heart rate (HRmax)](https://inertial.run/glossary/max-heart-rate/): Maximum heart rate (HRmax) formulas by age: compare 220 − age, Tanaka, Gulati and Nes. Every formula has a ±10 bpm spread—see how to find yours.
+- [Moving time and elapsed time](https://inertial.run/glossary/moving-vs-elapsed-time/): Elapsed time is total clock time from start to finish; moving time strips stops. The gap explains why 2 running apps show different paces.
+- [Negative split](https://inertial.run/glossary/negative-split/): A negative split in running means running the second half of a race faster than the first. A 2% negative split beats going out too fast.
+- [Race predictor](https://inertial.run/glossary/race-predictor/): A model that turns one race time into a prediction at another distance. From a 25:00 5K, 3 common models disagree by about 6 minutes.
+- [Relative Effort (Suffer Score)](https://inertial.run/glossary/relative-effort/): Relative Effort (formerly Strava Suffer Score) scores one run against your last 6 weeks of heart-rate load—not against other runners.
+- [Riegel formula](https://inertial.run/glossary/riegel-formula/): The 1981 equation behind most race predictors: T2 = T1 x (D2/D1)^1.06. Changing the exponent to 1.07 moves a marathon by nearly 4 minutes.
+- [Taper](https://inertial.run/glossary/taper/): A running taper cuts training volume 40–60% over 8–14 days before a race while keeping intensity. Reviews find performance gains near 3%.
+- [Threshold pace](https://inertial.run/glossary/threshold-pace/): The hardest pace you could hold for about an hour. For most runners it is close to their 10-mile to half-marathon race pace.
+- [Training load](https://inertial.run/glossary/training-load/): Training load is one number for how much work a run cost you. What it is, what it is not, and the 3 things that move it.
+- [VO2max estimate](https://inertial.run/glossary/vo2max-estimate/): Your watch guessing your aerobic ceiling from pace and heart rate. Wearable estimates commonly sit within about 5 ml/kg/min of a lab test.
+- [Zone 2](https://inertial.run/glossary/zone-2/): The easy band, roughly 60-70% of maximum heart rate. Most runners who cannot stay in it have a wrong maximum, not a fitness problem.
+
+## Pace charts
+
+- [What pace is a 3-hour marathon?](https://inertial.run/pace/marathon/3-00-00/): 3:00:00 for the marathon is 4:16/km (6:52/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 3:30 marathon?](https://inertial.run/pace/marathon/3-30-00/): 3:30:00 for the marathon is 4:59/km (8:01/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 3:45 marathon?](https://inertial.run/pace/marathon/3-45-00/): 3:45:00 for the marathon is 5:20/km (8:35/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 4-hour marathon?](https://inertial.run/pace/marathon/4-00-00/): 4:00:00 for the marathon is 5:41/km (9:09/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 4:15 marathon?](https://inertial.run/pace/marathon/4-15-00/): 4:15:00 for the marathon is 6:03/km (9:44/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 4:30 marathon?](https://inertial.run/pace/marathon/4-30-00/): 4:30:00 for the marathon is 6:24/km (10:18/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 5-hour marathon?](https://inertial.run/pace/marathon/5-00-00/): 5:00:00 for the marathon is 7:07/km (11:27/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 5:30 marathon?](https://inertial.run/pace/marathon/5-30-00/): 5:30:00 for the marathon is 7:49/km (12:35/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 1:30 half marathon?](https://inertial.run/pace/half-marathon/1-30-00/): 1:30:00 for the half marathon is 4:16/km (6:52/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 1:45 half marathon?](https://inertial.run/pace/half-marathon/1-45-00/): 1:45:00 for the half marathon is 4:59/km (8:01/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 2-hour half marathon?](https://inertial.run/pace/half-marathon/2-00-00/): 2:00:00 for the half marathon is 5:41/km (9:09/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 2:15 half marathon?](https://inertial.run/pace/half-marathon/2-15-00/): 2:15:00 for the half marathon is 6:24/km (10:18/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 2:30 half marathon?](https://inertial.run/pace/half-marathon/2-30-00/): 2:30:00 for the half marathon is 7:07/km (11:27/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 40-minute 10K?](https://inertial.run/pace/10k/40-00/): 40:00 for the 10K is 4:00/km (6:26/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 42-minute 10K?](https://inertial.run/pace/10k/42-00/): 42:00 for the 10K is 4:12/km (6:46/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 45-minute 10K?](https://inertial.run/pace/10k/45-00/): 45:00 for the 10K is 4:30/km (7:15/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 46-minute 10K?](https://inertial.run/pace/10k/46-00/): 46:00 for the 10K is 4:36/km (7:24/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 47-minute 10K?](https://inertial.run/pace/10k/47-00/): 47:00 for the 10K is 4:42/km (7:34/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 48-minute 10K?](https://inertial.run/pace/10k/48-00/): 48:00 for the 10K is 4:48/km (7:43/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 50-minute 10K?](https://inertial.run/pace/10k/50-00/): 50:00 for the 10K is 5:00/km (8:03/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 52-minute 10K?](https://inertial.run/pace/10k/52-00/): 52:00 for the 10K is 5:12/km (8:22/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 55-minute 10K?](https://inertial.run/pace/10k/55-00/): 55:00 for the 10K is 5:30/km (8:51/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 60-minute 10K?](https://inertial.run/pace/10k/60-00/): 1:00:00 for the 10K is 6:00/km (9:39/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 20-minute 5K?](https://inertial.run/pace/5k/20-00/): 20:00 for the 5K is 4:00/km (6:26/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 22:30 5K?](https://inertial.run/pace/5k/22-30/): 22:30 for the 5K is 4:30/km (7:15/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 23-minute 5K?](https://inertial.run/pace/5k/23-00/): 23:00 for the 5K is 4:36/km (7:24/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 25-minute 5K?](https://inertial.run/pace/5k/25-00/): 25:00 for the 5K is 5:00/km (8:03/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 30-minute 5K?](https://inertial.run/pace/5k/30-00/): 30:00 for the 5K is 6:00/km (9:39/mi). Splits, halfway target and the watch-overage pace.
+- [What pace is a 35-minute 5K?](https://inertial.run/pace/5k/35-00/): 35:00 for the 5K is 7:00/km (11:16/mi). Splits, halfway target and the watch-overage pace.
+
+## About
+
+- [About In Motion](https://inertial.run/about/): Who writes In Motion by Inertial, how it is funded, and the rules it holds itself to: no ads, no affiliates, nothing gated, and sources on every page.

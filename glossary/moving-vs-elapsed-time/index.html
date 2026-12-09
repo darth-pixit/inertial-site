@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Moving Time vs Elapsed Time in Running · In Motion</title>
+    <meta name="description" content="Elapsed time is total clock time from start to finish; moving time strips stops. The gap explains why 2 running apps show different paces." />
+    
+    <link rel="canonical" href="https://inertial.run/glossary/moving-vs-elapsed-time/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Moving Time vs Elapsed Time in Running · In Motion" />
+    <meta property="og:description" content="Elapsed time is total clock time from start to finish; moving time strips stops. The gap explains why 2 running apps show different paces." />
+    <meta property="og:url" content="https://inertial.run/glossary/moving-vs-elapsed-time/" />
+    <meta property="og:site_name" content="In Motion" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="https://inertial.run/social/in-motion.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="In Motion by Inertial: running data, with the maths shown." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="In Motion" href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/in-motion.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "@id": "https://inertial.run/glossary/moving-vs-elapsed-time/",
+  "name": "moving time",
+  "description": "Elapsed time is start to finish on the clock. Moving time subtracts the parts where you stopped. The gap explains most 2-app pace disagreements.",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "In Motion running glossary",
+    "url": "https://inertial.run/glossary/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Moving time and elapsed time",
+  "description": "Elapsed time is total clock time from start to finish; moving time strips stops. The gap explains why 2 running apps show different paces.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://inertial.run/glossary/moving-vs-elapsed-time/"
+  },
+  "datePublished": "2026-09-01T09:00:00+05:30",
+  "dateModified": "2026-12-06T09:00:00+05:30",
+  "author": {
+    "@type": "Person",
+    "name": "Parth Dixit",
+    "@id": "https://inertial.run/about/#parth",
+    "url": "https://inertial.run/about/#parth",
+    "jobTitle": "Co-founder, Inertial",
+    "description": "Parth co-founds Inertial and writes In Motion — running data explained with numbers, methods and sources."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://inertial.run/#organization",
+    "name": "Inertial",
+    "url": "https://inertial.run",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://inertial.run/assets/logo-512.png"
+    },
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Parth Dixit",
+        "@id": "https://inertial.run/about/#parth",
+        "url": "https://inertial.run/about/#parth",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Aryan Dixit, and writes In Motion, including the method pages, so the arithmetic can be checked."
+      },
+      {
+        "@type": "Person",
+        "name": "Aryan Dixit",
+        "@id": "https://inertial.run/about/#aryan",
+        "url": "https://inertial.run/about/#aryan",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Parth Dixit. He does not write In Motion, so his name is on the company rather than on a byline."
+      }
+    ]
+  },
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "World Athletics Competition Rules, Book C2.1 — timing and results",
+      "url": "https://worldathletics.org/about-iaaf/documents/book-of-rules"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Garmin support: auto pause and moving time in activity summaries",
+      "url": "https://support.garmin.com/en-US/?faq=cIvpiVEDXi1sTjWt4Nmga9"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does elapsed time mean in running?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elapsed time is the total clock time from the second you press start until you finish, including every traffic light, water stop, and rest break. Official races are always scored on elapsed time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is moving time faster than elapsed time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Moving time removes any stretch where your watch or app decides you stopped moving. If you ran 10 km in 58 minutes with 3 minutes at traffic lights, moving time is 55:00 and moving pace looks 18 seconds per km faster."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do two running apps show different moving times for the same run?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each app picks its own speed cut-off for when you count as stopped. Slow uphill walking or GPS jitter at a red light can count as moving in one app and paused in another."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "In Motion",
+      "item": "https://inertial.run/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Glossary",
+      "item": "https://inertial.run/glossary/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Moving time and elapsed time",
+      "item": "https://inertial.run/glossary/moving-vs-elapsed-time/"
+    }
+  ]
+}
+</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand-group">
+          <a class="title" href="/blog/"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>In Motion</span></a>
+          <a class="by-brand" href="/">by Inertial</a>
+        </div>
+        <nav aria-label="Sections"><a href="/blog/">Articles</a><a href="/glossary/" aria-current="page">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a></nav>
+        <a class="header-cta" href="#get-inertial">Get Inertial</a>
+      </div>
+    </header>
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/blog/">In Motion</a></li><li><a href="/glossary/">Glossary</a></li><li aria-current="page">Moving time and elapsed time</li></ol></nav>
+    <main id="main">
+<article>
+<p class="kicker">Glossary</p>
+<h1>Moving time and elapsed time</h1>
+<div class="bluf"><p>Elapsed time is start to finish on the clock. Moving time subtracts the parts where you stopped. The gap explains most 2-app pace disagreements.</p></div>
+<div class="byline"><span>By <a href="/about/#parth">Parth Dixit</a></span><span>Published <time datetime="2026-09-01T09:00:00+05:30">1 September 2026</time></span><span>Updated <time datetime="2026-12-06T09:00:00+05:30">6 December 2026</time></span></div>
+<h2 id="what-is-elapsed-time-vs-moving-time">What is elapsed time vs moving time?</h2>
+
+<p>Two clocks for one run.</p>
+
+<p><strong>Elapsed time</strong> runs from the moment you press start to the moment you press stop. Traffic lights, water stops and shoelaces are all in it.</p>
+
+<p><strong>Moving time</strong> removes the periods where the software decided you were not moving. Each app picks its own speed threshold for that decision.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">Run</th><th scope="col">Elapsed</th><th scope="col">Moving</th><th scope="col">Pace shown</th></tr></thead>
+<tbody>
+<tr><td>10 km, no stops</td><td>55:00</td><td>55:00</td><td>5:30/km (8:51/mi)</td></tr>
+<tr><td>10 km, 3 min at lights</td><td>58:00</td><td>55:00</td><td>5:30 or 5:48/km</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="what-it-is-not">What it is not</h2>
+
+<p>It is not your race time. Races are scored on elapsed time from the gun or the mat, so a personal best set on moving time is not comparable.</p>
+
+<p>It is also not consistent between apps. The threshold that counts as stopped differs, which is why the same file can produce two different paces.</p>
+
+<h2 id="what-moves-it">What moves it</h2>
+
+<ul>
+<li><strong>Traffic and crossings.</strong> Urban runs have the biggest <a href="/glossary/grade-adjusted-pace/">gap</a>.</li>
+<li><strong>The auto-pause setting.</strong> On or off changes the recorded numbers.</li>
+<li><strong>Slow uphill walking.</strong> Some thresholds count it as stopped.</li>
+<li><strong>Which app you look at.</strong> Same data, different rule.</li>
+</ul>
+
+<h2 id="when-to-ignore-it">When to ignore it</h2>
+
+<p>Ignore moving time when you are comparing yourself to a race result. Use elapsed.</p>
+
+<p>Ignore the gap altogether on a track or a treadmill, where you did not stop. Those per-app rules are also why annual totals can shift slightly when you move your history between apps, as covered in our guide on <a href="/blog/strava-year-in-sport-paywall/">Strava's Year in Sport paywall and Year Recap</a>.</p>
+
+
+<section class="faq">
+<h2 id="questions-runners-actually-ask">Questions runners actually ask</h2>
+<dl>
+<dt>What does elapsed time mean in running?</dt>
+<dd>Elapsed time is the total clock time from the second you press start until you finish, including every traffic light, water stop, and rest break. Official races are always scored on elapsed time.</dd>
+<dt>Why is moving time faster than elapsed time?</dt>
+<dd>Moving time removes any stretch where your watch or app decides you stopped moving. If you ran 10 km in 58 minutes with 3 minutes at traffic lights, moving time is 55:00 and moving pace looks 18 seconds per km faster.</dd>
+<dt>Why do two running apps show different moving times for the same run?</dt>
+<dd>Each app picks its own speed cut-off for when you count as stopped. Slow uphill walking or GPS jitter at a red light can count as moving in one app and paused in another.</dd>
+</dl>
+</section>
+<section class="sources">
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://worldathletics.org/about-iaaf/documents/book-of-rules" rel="noopener">World Athletics Competition Rules, Book C2.1 — timing and results</a> <span class="kind">reference</span></li>
+<li><a href="https://support.garmin.com/en-US/?faq=cIvpiVEDXi1sTjWt4Nmga9" rel="noopener">Garmin support: auto pause and moving time in activity summaries</a> <span class="kind">vendor</span></li>
+</ul>
+</section>
+<section class="related">
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="/blog/export-strava-data-browser-guide/">How to export your Strava data in a browser (2026 guide)</a></li>
+<li><a href="/blog/share-running-year-in-review-instagram-whatsapp/">How to share your 2026 running year in review on Instagram and WhatsApp</a></li>
+<li><a href="/blog/strava-year-in-sport-alternatives/">5 best Strava Year in Sport alternatives for runners in 2026</a></li>
+<li><a href="/blog/strava-year-in-sport-paywall/">Strava's Year in Sport is paywalled. How to see your 2026 stats</a></li>
+<li><a href="/blog/running-year-in-review-stats-guide/">Running year in review: 7 stats that tell your real 2026 story</a></li>
+</ul>
+</section>
+<aside id="get-inertial" class="download-box" data-platform-cta>
+  <p class="dl-eyebrow"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>Inertial · iOS &amp; Android</span></p>
+  <p class="dl-title">Track this on your own runs with Inertial.</p>
+  <p class="dl-copy">Accurate GPS recording that shows its corrections, whole-history import, Banister training load, and Year in Motion. A small runner fee, and no ads, ever.</p>
+  <div class="dl-actions">
+    <a class="dl-btn dl-ios" href="https://apps.apple.com/in/app/inertial-run/id6806580886" rel="noopener">Download for iPhone (App Store)</a>
+    <a class="dl-btn secondary dl-android" href="https://play.google.com/store/apps/details?id=com.rundev.recorder" rel="noopener">Download for Android (Google Play)</a>
+  </div>
+  <p class="dl-note"><span data-platform-note>Available for iPhone (App Store) and Android (Google Play).</span></p>
+</aside>
+</article>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <nav aria-label="Site"><a href="/blog/">Articles</a><a href="/glossary/">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a><a href="/">Inertial App</a></nav>
+        <p>
+          In Motion is written by the people who build
+          <a href="/">Inertial</a>. No ads, no affiliate links,
+          nothing gated. Every number here carries a source or a stated method.
+        </p>
+      </div>
+    </footer>
+    <script src="/config.js"></script>
+    <script defer src="/telemetry.js"></script>
+    <script defer src="/assets/download-cta.js"></script>
+  </body>
+</html>

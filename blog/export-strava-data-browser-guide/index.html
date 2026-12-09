@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Export Strava Data in Browser: 2026 Guide · In Motion</title>
+    <meta name="description" content="Export your Strava data in Safari or Chrome using the direct bulk-archive URL in 4 steps, then open 26 Year in Motion 2026 cards on Inertial." />
+    
+    <link rel="canonical" href="https://inertial.run/blog/export-strava-data-browser-guide/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Export Strava Data in Browser: 2026 Guide · In Motion" />
+    <meta property="og:description" content="Export your Strava data in Safari or Chrome using the direct bulk-archive URL in 4 steps, then open 26 Year in Motion 2026 cards on Inertial." />
+    <meta property="og:url" content="https://inertial.run/blog/export-strava-data-browser-guide/" />
+    <meta property="og:site_name" content="In Motion" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="https://inertial.run/social/in-motion.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="In Motion by Inertial: running data, with the maths shown." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="In Motion" href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/in-motion.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to export your Strava data in a browser (2026 guide)",
+  "description": "Export your Strava data in Safari or Chrome using the direct bulk-archive URL in 4 steps, then open 26 Year in Motion 2026 cards on Inertial.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://inertial.run/blog/export-strava-data-browser-guide/"
+  },
+  "datePublished": "2026-12-08T09:00:00+05:30",
+  "dateModified": "2026-12-08T09:00:00+05:30",
+  "author": {
+    "@type": "Person",
+    "name": "Parth Dixit",
+    "@id": "https://inertial.run/about/#parth",
+    "url": "https://inertial.run/about/#parth",
+    "jobTitle": "Co-founder, Inertial",
+    "description": "Parth co-founds Inertial and writes In Motion — running data explained with numbers, methods and sources."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://inertial.run/#organization",
+    "name": "Inertial",
+    "url": "https://inertial.run",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://inertial.run/assets/logo-512.png"
+    },
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Parth Dixit",
+        "@id": "https://inertial.run/about/#parth",
+        "url": "https://inertial.run/about/#parth",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Aryan Dixit, and writes In Motion, including the method pages, so the arithmetic can be checked."
+      },
+      {
+        "@type": "Person",
+        "name": "Aryan Dixit",
+        "@id": "https://inertial.run/about/#aryan",
+        "url": "https://inertial.run/about/#aryan",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Parth Dixit. He does not write In Motion, so his name is on the company rather than on a byline."
+      }
+    ]
+  },
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Strava Support: Exporting your Data and Bulk Export (accessed 8 December 2026)",
+      "url": "https://support.strava.com/hc/en-us/articles/216918437-Exporting-your-Data-and-Bulk-Export"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Strava Account Download Page (direct bulk archive endpoint)",
+      "url": "https://www.strava.com/athlete/delete_your_account"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Takeout Day: Export Strava Data — GPX, FIT, and Where to Use the Files (28 September 2026)",
+      "url": "https://takeoutday.org/guides/how-to-export-strava-data"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "r/Strava: How to export your data in bulk from Strava",
+      "url": "https://www.reddit.com/r/Strava/comments/gmdee9/how_to_export_your_data_in_bulk_from_strava/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Will clicking Download or Delete Your Account delete my Strava profile?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. That page has two separate boxes. Box 2 is Download Request (Request Your Archive). Box 3 at the bottom is Account Deletion. Requesting your archive never touches or deletes your Strava runs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the Strava export link open the Strava app on my phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iOS and Android intercept strava.com links and launch the mobile app, which hides the archive tool. Long-press the link and tap Open in new tab, or type strava.com/athlete/delete_your_account directly into Safari or Chrome."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I unzip the Strava export before uploading it to Inertial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Leave the downloaded file as a single .zip archive. Inertial streams the ZIP directly off your phone in resumable parts, unpacking .fit.gz, .gpx, .tcx, CSV metadata, shoe mileage, and photos automatically."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I import my Strava archive again next month after more runs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Re-importing is safe and automatic. Inertial checks start time within 60 seconds, distance within 2%, and sport type, so already-imported runs are skipped instead of duplicated."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does the Strava download link in my email stay valid?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Strava archive email links expire after a short window, so download the ZIP to your phone Files app or computer as soon as the email arrives."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "In Motion",
+      "item": "https://inertial.run/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://inertial.run/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to export your Strava data in a browser (2026 guide)",
+      "item": "https://inertial.run/blog/export-strava-data-browser-guide/"
+    }
+  ]
+}
+</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand-group">
+          <a class="title" href="/blog/"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>In Motion</span></a>
+          <a class="by-brand" href="/">by Inertial</a>
+        </div>
+        <nav aria-label="Sections"><a href="/blog/" aria-current="page">Articles</a><a href="/glossary/">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a></nav>
+        <a class="header-cta" href="#get-inertial">Get Inertial</a>
+      </div>
+    </header>
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/blog/">In Motion</a></li><li><a href="/blog/">Articles</a></li><li aria-current="page">How to export your Strava data in a browser (2026 guide)</li></ol></nav>
+    <main id="main" class="wide">
+<div class="article-shell">
+<article>
+<p class="kicker">App and gear literacy</p>
+<h1>How to export your Strava data in a browser (2026 guide)</h1>
+<div class="bluf"><p>To export your Strava data in bulk, you must use a web browser — the phone app hides the button. Open strava.com/athlete/delete_your_account in Safari or Chrome, sign in, click Get Started, and pick Request Your Archive. Keep the emailed ZIP zipped, then upload it to Inertial in 3 taps to open your 2026 Year in Motion.</p></div>
+<div class="byline"><span>By <a href="/about/#parth">Parth Dixit</a></span><span>Published <time datetime="2026-12-08T09:00:00+05:30">8 December 2026</time></span><span>4 min read</span></div>
+<details class="toc-mobile">
+<summary>On this page (7 sections)</summary>
+<ol>
+<li><a href="#why-is-strava-bulk-export-hidden-from-the-phone-app">Why is Strava bulk export hidden from the phone app?</a></li>
+<li><a href="#how-to-export-your-strava-data-on-iphone-android-or-desktop-in-4-steps">How to export your Strava data on iPhone, Android, or desktop in 4 steps</a></li>
+<li><a href="#what-is-actually-inside-your-strava-export-zip">What is actually inside your Strava export ZIP?</a></li>
+<li><a href="#what-common-mistakes-break-a-strava-export-upload">What common mistakes break a Strava export upload?</a></li>
+<li><a href="#how-do-you-turn-that-zip-into-your-2026-year-in-motion">How do you turn that ZIP into your 2026 Year in Motion?</a></li>
+<li><a href="#questions-runners-actually-ask">Questions runners ask</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</details>
+<div class="table-scroll"><table>
+<caption>The numbers on this page, in one place.</caption>
+<thead><tr><th scope="col">What</th><th scope="col">Number</th><th scope="col">The qualifier</th></tr></thead>
+<tbody>
+<tr><th scope="row">Direct Strava export URL</th><td>strava.com/athlete/delete_your_account</td><td>web browser only; missing from iOS and Android apps</td></tr>
+<tr><th scope="row">Cost to export</th><td>$0 (every account)</td><td>free accounts get the exact same raw FIT/GPX archive as paid</td></tr>
+<tr><th scope="row">Email delivery time</th><td>10 min to a few hours</td><td>larger 5+ year archives with photos take longer to bundle</td></tr>
+<tr><th scope="row">Files inside the ZIP</th><td>FIT, GPX, TCX, CSV, photos</td><td>raw watch streams live in activities/ as .fit.gz or .gpx.gz</td></tr>
+<tr><th scope="row">Inertial upload limit</th><td>Up to 2 GB resumable</td><td>keep the file zipped; re-imports skip duplicates cleanly</td></tr>
+</tbody>
+</table></div>
+<h2 id="why-is-strava-bulk-export-hidden-from-the-phone-app">Why is Strava bulk export hidden from the phone app?</h2>
+
+<p>If you open Settings inside the Strava iPhone or Android app, you will not find a button to download your full history. Strava keeps its bulk archive tool on the website only.</p>
+
+<p>Every free and paid Strava account has the right to download a complete ZIP of raw GPS files, titles, photos, and gear. You just need to request it in a web browser.</p>
+
+<figure class="article-figure">
+  <img src="/assets/figures/strava-export-browser-flow.svg" alt="Four-step diagram showing opening strava.com/athlete/delete_your_account in a browser, saving export_2026.zip without unzipping, uploading in Inertial, and opening Year in Motion." width="840" height="420" loading="lazy" />
+  <figcaption>The four-step path from Strava's web export page to your private 2026 Year in Motion on Inertial.</figcaption>
+</figure>
+
+<h2 id="how-to-export-your-strava-data-on-iphone-android-or-desktop-in-4-steps">How to export your Strava data on iPhone, Android, or desktop in 4 steps</h2>
+
+<p>Use Safari on iPhone, Chrome on Android, or any desktop browser. The whole request takes under two minutes.</p>
+
+<div class="callout method">
+  <h3>Quick link: open Strava's archive request page</h3>
+  <p>Go directly to <a href="https://www.strava.com/athlete/delete_your_account" rel="noopener">https://www.strava.com/athlete/delete_your_account</a> in your web browser.</p>
+  <p><strong>On iPhone or Android:</strong> long-press that link and choose <strong>Open in new tab</strong> (or copy and paste it into Safari/Chrome). A normal tap often jumps into the Strava mobile app, where the button does not exist.</p>
+</div>
+
+<p>Follow these four steps once the page loads:</p>
+
+<ol>
+<li><strong>Sign in on the web.</strong> Log in with the same email, Google, or Apple account you use in the Strava app. If you land on your dashboard first, open <strong>Settings → My Account</strong> and scroll to <strong>Download or Delete Your Account</strong>, then click <strong>Get Started</strong>.</li>
+<li><strong>Find section 2: Download Request.</strong> Ignore section 3 at the bottom (that is permanent account deletion). Inside section 2, click <strong>Request Your Archive</strong>.</li>
+<li><strong>Wait for the email from Strava.</strong> Strava emails a download link to your account address. Small histories arrive in 10 to 20 minutes. Multi-year archives with hundreds of photos can take a few hours. Check spam if nothing shows up.</li>
+<li><strong>Download the ZIP and keep it zipped.</strong> Tap <strong>Download Archive</strong> from the email and save <code>export_XXXXXXX.zip</code> to your iPhone Files app or Android Downloads folder. Do not extract or rename the folder inside.</li>
+</ol>
+
+<h2 id="what-is-actually-inside-your-strava-export-zip">What is actually inside your Strava export ZIP?</h2>
+
+<p>Your export is not just a list of distances. It contains the original raw files from your phone or GPS watch, plus your run notes and photos.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">Folder or file inside ZIP</th><th scope="col">What it holds</th><th scope="col">What Inertial reads from it</th></tr></thead>
+<tbody>
+<tr><td><code>activities/*.fit.gz</code></td><td>Raw watch streams (GPS, heart rate, cadence, climb)</td><td>Full track, splits, HR, elevation, best efforts</td></tr>
+<tr><td><code>activities/*.gpx / .tcx</code></td><td>Phone or older watch GPS tracks</td><td>Filtered route, distance, pace, moving time</td></tr>
+<tr><td><code>activities.csv</code></td><td>Titles, descriptions, sport types, gear names</td><td>Run titles, journal notes, shoe totals</td></tr>
+<tr><td><code>media/</code></td><td>Photos you attached to past runs</td><td>Attached to the matching run + Year in Motion</td></tr>
+<tr><td><code>profile.csv</code> &amp; gear CSV</td><td>Shoe list and basic account metadata</td><td>Carries over your shoe mileage cleanly</td></tr>
+</tbody>
+</table></div>
+
+<p>When Inertial imports your archive, it recomputes every file through one stats engine. That keeps your <a href="/glossary/moving-vs-elapsed-time/">moving time</a>, <a href="/glossary/gps-accuracy/">GPS accuracy</a>, and <a href="/glossary/best-efforts/">best efforts</a> consistent between old Strava runs and new runs you record yourself. Read our <a href="/method/gps-corrections/">GPS corrections method page</a> for the exact math.</p>
+
+<h2 id="what-common-mistakes-break-a-strava-export-upload">What common mistakes break a Strava export upload?</h2>
+
+<p>Four small traps catch most runners on their first try.</p>
+
+<ul>
+<li><strong>Unzipping the file on iPhone or Mac.</strong> Safari on macOS often unzips files automatically after download. If you see a folder instead of a <code>.zip</code> file, right-click the folder and click <strong>Compress</strong>, or download directly on your phone so it stays a <code>.zip</code>.</li>
+<li><strong>Uploading a single GPX instead of the archive.</strong> Exporting one run at a time from the activity page misses your titles, shoes, and photos. Always use the full account archive page above.</li>
+<li><strong>Bad mobile reception mid-upload.</strong> Inertial splits large ZIPs into resumable parts up to 2 GB, so a train tunnel or weak Wi-Fi will not force you to start over.</li>
+<li><strong>Worrying about privacy.</strong> Every run from your archive lands <strong>Only me</strong> (private) by default in Inertial. Nothing goes public unless you change a run yourself.</li>
+</ul>
+
+<h2 id="how-do-you-turn-that-zip-into-your-2026-year-in-motion">How do you turn that ZIP into your 2026 Year in Motion?</h2>
+
+<p>Once <code>export_XXXXXXX.zip</code> sits in your Files or Downloads folder, you are three taps away from your 2026 recap — a full alternative covered in our <a href="/blog/strava-year-in-sport-paywall/">Strava Year in Sport paywall report</a> and <a href="/blog/strava-year-in-sport-alternatives/">2026 Year in Sport alternatives comparison</a>.</p>
+
+<div class="recap-showcase">
+  <div class="recap-grid">
+    <figure class="recap-shot">
+      <img src="/assets/recap/distance.png" alt="Inertial 2026 Year in Motion distance bloom card built from an imported archive ZIP." width="780" height="1388" loading="lazy" />
+      <figcaption>Every 2026 run mapped on one bloom.</figcaption>
+    </figure>
+    <figure class="recap-shot">
+      <img src="/assets/recap/getting-faster.png" alt="Inertial 2026 Year in Motion monthly 5K speed curve built from raw imported FIT and GPX streams." width="780" height="1388" loading="lazy" />
+      <figcaption>Real 5K progression from raw streams.</figcaption>
+    </figure>
+    <figure class="recap-shot">
+      <img src="/assets/recap/year-poster.png" alt="Inertial 2026 Year Poster summary card ready to share to WhatsApp or Instagram." width="780" height="1388" loading="lazy" />
+      <figcaption>9:16 Year Poster ready to share.</figcaption>
+    </figure>
+  </div>
+  <p class="recap-caption">Your Strava archive ZIP unlocks up to 26 Year in Motion cards — plus multi-year comparison if your export covers 2025 or earlier.</p>
+</div>
+
+<ol>
+<li><strong>Install Inertial below</strong> and sign in with Google, Apple, or phone OTP.</li>
+<li><strong>Tap Import your history</strong> and pick your <code>.zip</code> file. Any file that cannot be read lands in <strong>Needs attention</strong> with a clear reason — zero silent drops.</li>
+<li><strong>Tap Your 2026 at the top of Feed.</strong> Swipe through your keepsake story (see our <a href="/blog/running-year-in-review-stats-guide/">running year in review stats guide</a>), and export crisp 9:16 cards with our <a href="/blog/share-running-year-in-review-instagram-whatsapp/">Instagram and WhatsApp sharing guide</a>.</li>
+</ol>
+
+<div id="get-inertial" class="download-box" data-platform-cta>
+  <p class="dl-eyebrow">Inertial · iOS &amp; Android</p>
+  <p class="dl-title">Have your Strava ZIP? Open your 2026 Year in Motion.</p>
+  <div class="dl-actions">
+    <a class="dl-btn dl-ios" href="https://apps.apple.com/in/app/inertial-run/id6806580886" rel="noopener">Download for iPhone (App Store)</a>
+    <a class="dl-btn secondary dl-android" href="https://play.google.com/store/apps/details?id=com.rundev.recorder" rel="noopener">Download for Android (Google Play)</a>
+  </div>
+  <p class="dl-note"><span data-platform-note>Available for iPhone (App Store) and Android (Google Play).</span></p>
+</div>
+
+<p>Comparing daily running apps beyond the recap? Read our <a href="/blog/strava-alternative/">Strava alternative guide for runners</a>.</p>
+
+
+<section class="faq">
+<h2 id="questions-runners-actually-ask">Questions runners actually ask</h2>
+<dl>
+<dt>Will clicking Download or Delete Your Account delete my Strava profile?</dt>
+<dd>No. That page has two separate boxes. Box 2 is Download Request (Request Your Archive). Box 3 at the bottom is Account Deletion. Requesting your archive never touches or deletes your Strava runs.</dd>
+<dt>Why does the Strava export link open the Strava app on my phone?</dt>
+<dd>iOS and Android intercept strava.com links and launch the mobile app, which hides the archive tool. Long-press the link and tap Open in new tab, or type strava.com/athlete/delete_your_account directly into Safari or Chrome.</dd>
+<dt>Should I unzip the Strava export before uploading it to Inertial?</dt>
+<dd>No. Leave the downloaded file as a single .zip archive. Inertial streams the ZIP directly off your phone in resumable parts, unpacking .fit.gz, .gpx, .tcx, CSV metadata, shoe mileage, and photos automatically.</dd>
+<dt>What if I import my Strava archive again next month after more runs?</dt>
+<dd>Re-importing is safe and automatic. Inertial checks start time within 60 seconds, distance within 2%, and sport type, so already-imported runs are skipped instead of duplicated.</dd>
+<dt>How long does the Strava download link in my email stay valid?</dt>
+<dd>Strava archive email links expire after a short window, so download the ZIP to your phone Files app or computer as soon as the email arrives.</dd>
+</dl>
+</section>
+<section class="sources">
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://takeoutday.org/guides/how-to-export-strava-data" rel="noopener">Takeout Day: Export Strava Data — GPX, FIT, and Where to Use the Files (28 September 2026)</a> <span class="kind">reference</span></li>
+<li><a href="https://www.reddit.com/r/Strava/comments/gmdee9/how_to_export_your_data_in_bulk_from_strava/" rel="noopener">r/Strava: How to export your data in bulk from Strava</a> <span class="kind">community</span></li>
+<li><a href="https://support.strava.com/hc/en-us/articles/216918437-Exporting-your-Data-and-Bulk-Export" rel="noopener">Strava Support: Exporting your Data and Bulk Export (accessed 8 December 2026)</a> <span class="kind">vendor</span></li>
+<li><a href="https://www.strava.com/athlete/delete_your_account" rel="noopener">Strava Account Download Page (direct bulk archive endpoint)</a> <span class="kind">vendor</span></li>
+</ul>
+</section>
+<section class="changelog">
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li><time datetime="2026-12-08">8 December 2026</time> — First published with direct Strava browser export URL, mobile app hijack workaround, ZIP anatomy table, and 3-step Inertial import guide.</li>
+</ul>
+</section>
+<section class="related">
+<h2 id="glossary-links">In the glossary</h2>
+<ul>
+<li><a href="/glossary/gps-accuracy/">GPS accuracy</a></li>
+<li><a href="/glossary/moving-vs-elapsed-time/">Moving time and elapsed time</a></li>
+<li><a href="/glossary/best-efforts/">Best efforts</a></li>
+</ul>
+</section>
+<section class="related">
+<h2 id="calculators">Calculators</h2>
+<ul>
+<li><a href="/tools/pace-calculator/">Pace calculator: time, splits and halfway</a></li>
+</ul>
+</section>
+<section class="related">
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="/blog/strava-year-in-sport-paywall/">Strava's Year in Sport is paywalled. How to see your 2026 stats</a></li>
+<li><a href="/blog/strava-year-in-sport-alternatives/">5 best Strava Year in Sport alternatives for runners in 2026</a></li>
+<li><a href="/blog/running-year-in-review-stats-guide/">Running year in review: 7 stats that tell your real 2026 story</a></li>
+<li><a href="/blog/share-running-year-in-review-instagram-whatsapp/">How to share your 2026 running year in review on Instagram and WhatsApp</a></li>
+<li><a href="/blog/strava-alternative/">Strava alternative for runners: Inertial vs Strava (2026)</a></li>
+</ul>
+</section>
+<nav class="article-pager" aria-label="Article navigation">
+<a class="pager-card prev" href="/blog/garmin-connect-rundown-alternative/"><span class="pager-dir">← Previous article</span><span class="pager-title">Garmin Connect Rundown paywalled? Best 2026 alternative for runners</span></a>
+<a class="pager-card next" href="/blog/how-to-set-2027-running-goals-from-2026-data/"><span class="pager-dir">Next article →</span><span class="pager-title">How to set 2027 running goals from your 2026 data</span></a>
+</nav>
+<div class="mobile-switcher"><nav class="article-switcher" aria-label="Explore all In Motion articles">
+<p class="rail-heading">Explore all In Motion articles</p>
+<ol>
+<li><a href="/blog/strava-year-in-sport-alternatives/">Strava Year in Sport Alternatives (2026)</a></li>
+<li><a href="/blog/garmin-connect-rundown-alternative/">Garmin Connect Rundown Alternative (2026)</a></li>
+<li class="current"><span aria-current="page">Export Strava Data in Browser: 2026 Guide</span></li>
+<li><a href="/blog/how-to-set-2027-running-goals-from-2026-data/">Set 2027 Running Goals From Your 2026 Data</a></li>
+<li><a href="/blog/share-running-year-in-review-instagram-whatsapp/">Share Running Year in Review on IG &amp; WhatsApp</a></li>
+<li><a href="/blog/running-year-in-review-stats-guide/">Running Year in Review Stats Worth Tracking</a></li>
+<li><a href="/blog/strava-alternative/">Strava Alternative: Inertial vs Strava (2026)</a></li>
+<li><a href="/blog/strava-year-in-sport-paywall/">Strava Year in Sport Paywall: See 2026 Stats</a></li>
+<li><a href="/blog/is-sub-4-marathon-realistic/">Is a sub-4 marathon realistic?</a></li>
+<li><a href="/blog/what-strava-fitness-score-measures/">Strava Fitness Score: Meaning &amp; Accuracy</a></li>
+<li><a href="/blog/why-garmin-strava-predict-different-times/">Garmin vs Strava: Why Race Predictions Differ</a></li>
+</ol>
+</nav></div>
+<aside class="authorbox">
+<div>
+<p><strong><a href="/about/#parth">Parth Dixit</a></strong> — Co-founder, Inertial</p>
+<p>Co-founds Inertial with Aryan Dixit, and writes the method pages so you can check the maths.</p>
+</div>
+</aside>
+<aside class="download-box compact" data-platform-cta>
+  <p class="dl-eyebrow"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>Ready to try Inertial?</span></p>
+  <p class="dl-title">Get Inertial on iPhone or Android.</p>
+  <p class="dl-copy">Bring your history across via archive ZIP, Garmin, or read-only OAuth. A small runner fee, no ads, ever.</p>
+  <div class="dl-actions">
+    <a class="dl-btn dl-ios" href="https://apps.apple.com/in/app/inertial-run/id6806580886" rel="noopener">Download for iPhone (App Store)</a>
+    <a class="dl-btn secondary dl-android" href="https://play.google.com/store/apps/details?id=com.rundev.recorder" rel="noopener">Download for Android (Google Play)</a>
+  </div>
+  <p class="dl-note"><span data-platform-note>Available for iPhone (App Store) and Android (Google Play).</span></p>
+</aside>
+</article>
+<aside class="article-rail" aria-label="Article navigation">
+<nav class="rail-section" aria-label="On this page">
+<p class="rail-heading">On this page</p>
+<ol class="rail-toc">
+<li><a href="#why-is-strava-bulk-export-hidden-from-the-phone-app">Why is Strava bulk export hidden from the phone app?</a></li>
+<li><a href="#how-to-export-your-strava-data-on-iphone-android-or-desktop-in-4-steps">How to export your Strava data on iPhone, Android, or desktop in 4 steps</a></li>
+<li><a href="#what-is-actually-inside-your-strava-export-zip">What is actually inside your Strava export ZIP?</a></li>
+<li><a href="#what-common-mistakes-break-a-strava-export-upload">What common mistakes break a Strava export upload?</a></li>
+<li><a href="#how-do-you-turn-that-zip-into-your-2026-year-in-motion">How do you turn that ZIP into your 2026 Year in Motion?</a></li>
+<li><a href="#questions-runners-actually-ask">Questions runners ask</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</nav>
+<div class="rail-section"><nav class="article-switcher compact" aria-label="All In Motion articles">
+<p class="rail-heading">All In Motion articles</p>
+<ol>
+<li><a href="/blog/strava-year-in-sport-alternatives/">Strava Year in Sport Alternatives (2026)</a></li>
+<li><a href="/blog/garmin-connect-rundown-alternative/">Garmin Connect Rundown Alternative (2026)</a></li>
+<li class="current"><span aria-current="page">Export Strava Data in Browser: 2026 Guide</span></li>
+<li><a href="/blog/how-to-set-2027-running-goals-from-2026-data/">Set 2027 Running Goals From Your 2026 Data</a></li>
+<li><a href="/blog/share-running-year-in-review-instagram-whatsapp/">Share Running Year in Review on IG &amp; WhatsApp</a></li>
+<li><a href="/blog/running-year-in-review-stats-guide/">Running Year in Review Stats Worth Tracking</a></li>
+<li><a href="/blog/strava-alternative/">Strava Alternative: Inertial vs Strava (2026)</a></li>
+<li><a href="/blog/strava-year-in-sport-paywall/">Strava Year in Sport Paywall: See 2026 Stats</a></li>
+<li><a href="/blog/is-sub-4-marathon-realistic/">Is a sub-4 marathon realistic?</a></li>
+<li><a href="/blog/what-strava-fitness-score-measures/">Strava Fitness Score: Meaning &amp; Accuracy</a></li>
+<li><a href="/blog/why-garmin-strava-predict-different-times/">Garmin vs Strava: Why Race Predictions Differ</a></li>
+</ol>
+</nav></div>
+<div class="rail-section rail-cta">
+<p class="rail-heading"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>Inertial</span></p>
+<p class="rail-copy">GPS transparency, training load, and Year in Motion. No ads.</p>
+<a class="rail-btn" href="#get-inertial">Download app →</a>
+</div>
+</aside>
+</div>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <nav aria-label="Site"><a href="/blog/">Articles</a><a href="/glossary/">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a><a href="/">Inertial App</a></nav>
+        <p>
+          In Motion is written by the people who build
+          <a href="/">Inertial</a>. No ads, no affiliate links,
+          nothing gated. Every number here carries a source or a stated method.
+        </p>
+      </div>
+    </footer>
+    <script src="/config.js"></script>
+    <script defer src="/telemetry.js"></script>
+    <script defer src="/assets/download-cta.js"></script>
+  </body>
+</html>

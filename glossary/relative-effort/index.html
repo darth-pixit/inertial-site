@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Relative Effort (Suffer Score) Explained · In Motion</title>
+    <meta name="description" content="Relative Effort (formerly Strava Suffer Score) scores one run against your last 6 weeks of heart-rate load—not against other runners." />
+    
+    <link rel="canonical" href="https://inertial.run/glossary/relative-effort/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Relative Effort (Suffer Score) Explained · In Motion" />
+    <meta property="og:description" content="Relative Effort (formerly Strava Suffer Score) scores one run against your last 6 weeks of heart-rate load—not against other runners." />
+    <meta property="og:url" content="https://inertial.run/glossary/relative-effort/" />
+    <meta property="og:site_name" content="In Motion" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="https://inertial.run/social/in-motion.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="In Motion by Inertial: running data, with the maths shown." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="In Motion" href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/in-motion.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "@id": "https://inertial.run/glossary/relative-effort/",
+  "name": "relative effort",
+  "description": "Relative Effort (formerly Suffer Score) scores one run by heart rate against your last 6 weeks. A hard week makes today score lower for the same pace.",
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "name": "In Motion running glossary",
+    "url": "https://inertial.run/glossary/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Relative Effort (Suffer Score)",
+  "description": "Relative Effort (formerly Strava Suffer Score) scores one run against your last 6 weeks of heart-rate load—not against other runners.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://inertial.run/glossary/relative-effort/"
+  },
+  "datePublished": "2026-09-01T09:00:00+05:30",
+  "dateModified": "2026-12-06T09:00:00+05:30",
+  "author": {
+    "@type": "Person",
+    "name": "Parth Dixit",
+    "@id": "https://inertial.run/about/#parth",
+    "url": "https://inertial.run/about/#parth",
+    "jobTitle": "Co-founder, Inertial",
+    "description": "Parth co-founds Inertial and writes In Motion — running data explained with numbers, methods and sources."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://inertial.run/#organization",
+    "name": "Inertial",
+    "url": "https://inertial.run",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://inertial.run/assets/logo-512.png"
+    },
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Parth Dixit",
+        "@id": "https://inertial.run/about/#parth",
+        "url": "https://inertial.run/about/#parth",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Aryan Dixit, and writes In Motion, including the method pages, so the arithmetic can be checked."
+      },
+      {
+        "@type": "Person",
+        "name": "Aryan Dixit",
+        "@id": "https://inertial.run/about/#aryan",
+        "url": "https://inertial.run/about/#aryan",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Parth Dixit. He does not write In Motion, so his name is on the company rather than on a byline."
+      }
+    ]
+  },
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Banister EW, Calvert TW. Planning for future performance. Can J Appl Sport Sci 5(3):170-176, 1980",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7443716/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Morton RH, Fitz-Clarke JR, Banister EW. Modeling human performance in running. J Appl Physiol 69(3):1171-1177, 1990",
+      "url": "https://doi.org/10.1152/jappl.1990.69.3.1171"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Foster C et al. A new approach to monitoring exercise training. J Strength Cond Res 15(1):109-115, 2001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11708692/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What happened to Strava Suffer Score?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Strava renamed Suffer Score to Relative Effort. Both measure heart-rate training load weighted heavily toward time spent in higher heart rate zones, then compare your week against your recent rolling baseline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good Relative Effort score?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no universal good score because it depends on your own heart-rate zones and recent 3-to-6-week load. Compare your weekly total against your own recent band rather than another runner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is Relative Effort different from Fitness score?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Relative Effort scores a single run or week. A Fitness score averages those daily loads over 42 days to show chronic training volume."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "In Motion",
+      "item": "https://inertial.run/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Glossary",
+      "item": "https://inertial.run/glossary/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Relative Effort (Suffer Score)",
+      "item": "https://inertial.run/glossary/relative-effort/"
+    }
+  ]
+}
+</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand-group">
+          <a class="title" href="/blog/"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>In Motion</span></a>
+          <a class="by-brand" href="/">by Inertial</a>
+        </div>
+        <nav aria-label="Sections"><a href="/blog/">Articles</a><a href="/glossary/" aria-current="page">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a></nav>
+        <a class="header-cta" href="#get-inertial">Get Inertial</a>
+      </div>
+    </header>
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/blog/">In Motion</a></li><li><a href="/glossary/">Glossary</a></li><li aria-current="page">Relative Effort (Suffer Score)</li></ol></nav>
+    <main id="main">
+<article>
+<p class="kicker">Glossary</p>
+<h1>Relative Effort (Suffer Score)</h1>
+<div class="bluf"><p>Relative Effort (formerly Suffer Score) scores one run by heart rate against your last 6 weeks. A hard week makes today score lower for the same pace.</p></div>
+<div class="byline"><span>By <a href="/about/#parth">Parth Dixit</a></span><span>Published <time datetime="2026-09-01T09:00:00+05:30">1 September 2026</time></span><span>Updated <time datetime="2026-12-06T09:00:00+05:30">6 December 2026</time></span></div>
+<h2 id="what-is-relative-effort-suffer-score">What is Relative Effort (Suffer Score)?</h2>
+
+<p>Relative Effort — formerly called Suffer Score on Strava — is a <a href="/glossary/training-load/">training load</a> built from heart rate, then compared with your own recent history. The underlying number is a weighted sum of time in each zone, in the style Banister described in 1980.</p>
+
+<p>The comparison is what makes it relative. The same 10 km (6.2 mi) run scores differently depending on what your last six weeks looked like.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">Your recent weeks</th><th scope="col">Today's 60-min easy run scores</th></tr></thead>
+<tbody>
+<tr><td>light</td><td>high</td></tr>
+<tr><td>average</td><td>moderate</td></tr>
+<tr><td>very hard</td><td>low</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="what-it-is-not">What it is not</h2>
+
+<p>It is not how hard the run felt to you. Runners put this plainly: <em>my body does not care if it is Monday</em>. The metric compares you to a rolling baseline, and your legs do not.</p>
+
+<p>It is also not comparable between people. Two runners on the same run get different scores because their zones and their baselines differ.</p>
+
+<h2 id="what-moves-it">What moves it</h2>
+
+<ul>
+<li><strong>Time in the higher zones.</strong> The dominant term.</li>
+<li><strong>Your zone boundaries.</strong> A wrong maximum shifts every run's score.</li>
+<li><strong>Your recent load.</strong> A hard block lowers today's number.</li>
+<li><strong>Heat.</strong> More beats at the same pace means a higher score.</li>
+</ul>
+
+<h2 id="when-to-ignore-it">When to ignore it</h2>
+
+<p>Ignore it on a single run. The baseline makes one number close to meaningless in isolation.</p>
+
+<p>Ignore it when your heart-rate trace has gaps or spikes. Zone time computed from a broken signal is a broken score.</p>
+<p><a href="/method/training-load/">How Inertial computes it →</a></p>
+
+<section class="faq">
+<h2 id="questions-runners-actually-ask">Questions runners actually ask</h2>
+<dl>
+<dt>What happened to Strava Suffer Score?</dt>
+<dd>Strava renamed Suffer Score to Relative Effort. Both measure heart-rate training load weighted heavily toward time spent in higher heart rate zones, then compare your week against your recent rolling baseline.</dd>
+<dt>What is a good Relative Effort score?</dt>
+<dd>There is no universal good score because it depends on your own heart-rate zones and recent 3-to-6-week load. Compare your weekly total against your own recent band rather than another runner.</dd>
+<dt>How is Relative Effort different from Fitness score?</dt>
+<dd>Relative Effort scores a single run or week. A Fitness score averages those daily loads over 42 days to show chronic training volume.</dd>
+</dl>
+</section>
+<section class="sources">
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/7443716/" rel="noopener">Banister EW, Calvert TW. Planning for future performance. Can J Appl Sport Sci 5(3):170-176, 1980</a> <span class="kind">primary</span></li>
+<li><a href="https://doi.org/10.1152/jappl.1990.69.3.1171" rel="noopener">Morton RH, Fitz-Clarke JR, Banister EW. Modeling human performance in running. J Appl Physiol 69(3):1171-1177, 1990</a> <span class="kind">primary</span></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/11708692/" rel="noopener">Foster C et al. A new approach to monitoring exercise training. J Strength Cond Res 15(1):109-115, 2001</a> <span class="kind">primary</span></li>
+</ul>
+</section>
+<section class="related">
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="/blog/running-year-in-review-stats-guide/">Running year in review: 7 stats that tell your real 2026 story</a></li>
+<li><a href="/blog/what-strava-fitness-score-measures/">What Strava's Fitness score actually measures</a></li>
+<li><a href="/blog/garmin-connect-rundown-alternative/">Garmin Connect Rundown paywalled? Best 2026 alternative for runners</a></li>
+<li><a href="/blog/how-to-set-2027-running-goals-from-2026-data/">How to set 2027 running goals from your 2026 data</a></li>
+<li><a href="/blog/strava-alternative/">Strava alternative for runners: Inertial vs Strava (2026)</a></li>
+</ul>
+</section>
+<aside id="get-inertial" class="download-box" data-platform-cta>
+  <p class="dl-eyebrow"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>Inertial · iOS &amp; Android</span></p>
+  <p class="dl-title">Track this on your own runs with Inertial.</p>
+  <p class="dl-copy">Accurate GPS recording that shows its corrections, whole-history import, Banister training load, and Year in Motion. A small runner fee, and no ads, ever.</p>
+  <div class="dl-actions">
+    <a class="dl-btn dl-ios" href="https://apps.apple.com/in/app/inertial-run/id6806580886" rel="noopener">Download for iPhone (App Store)</a>
+    <a class="dl-btn secondary dl-android" href="https://play.google.com/store/apps/details?id=com.rundev.recorder" rel="noopener">Download for Android (Google Play)</a>
+  </div>
+  <p class="dl-note"><span data-platform-note>Available for iPhone (App Store) and Android (Google Play).</span></p>
+</aside>
+</article>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <nav aria-label="Site"><a href="/blog/">Articles</a><a href="/glossary/">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a><a href="/">Inertial App</a></nav>
+        <p>
+          In Motion is written by the people who build
+          <a href="/">Inertial</a>. No ads, no affiliate links,
+          nothing gated. Every number here carries a source or a stated method.
+        </p>
+      </div>
+    </footer>
+    <script src="/config.js"></script>
+    <script defer src="/telemetry.js"></script>
+    <script defer src="/assets/download-cta.js"></script>
+  </body>
+</html>

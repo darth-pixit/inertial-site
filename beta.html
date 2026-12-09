@@ -1,0 +1,60 @@
+<!doctype html>
+<!--
+  inertial.run/beta — forwards to the Google Play listing.
+  Retired: Inertial is live on Google Play, so this link forwards there. The
+  address stays alive for old invite emails and shared links. The APK guide
+  and the hosted beta file are no longer linked from anywhere public.
+-->
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inertial for Android</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Inertial is on Google Play." />
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <meta
+      http-equiv="refresh"
+      content="1; url=https://play.google.com/store/apps/details?id=com.rundev.recorder"
+    />
+    <script src="/config.js"></script>
+    <script src="/telemetry.js"></script>
+    <script>
+      if (typeof window.inertialTrack === 'function') {
+        window.inertialTrack('web_download_clicked', {
+          platform: 'android',
+          target: 'play_store',
+        });
+      }
+      location.replace('https://play.google.com/store/apps/details?id=com.rundev.recorder');
+    </script>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        padding: 32px 16px;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+        background: #fafbf6;
+        color: #111;
+      }
+      a {
+        color: inherit;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #111;
+          color: #fafbf6;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a href="https://play.google.com/store/apps/details?id=com.rundev.recorder"
+      >Get Inertial on Google Play</a
+    >
+  </body>
+</html>
