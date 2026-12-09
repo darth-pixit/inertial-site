@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Is a sub-4 marathon realistic? · In Motion</title>
+    <meta name="description" content="Sub-4 needs 5:41/km (9:09/mi). Five inputs decide whether that is yours: half time, weekly volume, longest run, course and heat." />
+    
+    <link rel="canonical" href="https://inertial.run/blog/is-sub-4-marathon-realistic/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Is a sub-4 marathon realistic? · In Motion" />
+    <meta property="og:description" content="Sub-4 needs 5:41/km (9:09/mi). Five inputs decide whether that is yours: half time, weekly volume, longest run, course and heat." />
+    <meta property="og:url" content="https://inertial.run/blog/is-sub-4-marathon-realistic/" />
+    <meta property="og:site_name" content="In Motion" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="https://inertial.run/social/in-motion.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="In Motion by Inertial: running data, with the maths shown." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="In Motion" href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/in-motion.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Is a sub-4 marathon realistic? A five-input reality check",
+  "description": "Sub-4 needs 5:41/km (9:09/mi). Five inputs decide whether that is yours: half time, weekly volume, longest run, course and heat.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://inertial.run/blog/is-sub-4-marathon-realistic/"
+  },
+  "datePublished": "2026-09-01T09:00:00+05:30",
+  "dateModified": "2026-12-07T09:00:00+05:30",
+  "author": {
+    "@type": "Person",
+    "name": "Parth Dixit",
+    "@id": "https://inertial.run/about/#parth",
+    "url": "https://inertial.run/about/#parth",
+    "jobTitle": "Co-founder, Inertial",
+    "description": "Parth co-founds Inertial and writes In Motion — running data explained with numbers, methods and sources."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://inertial.run/#organization",
+    "name": "Inertial",
+    "url": "https://inertial.run",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://inertial.run/assets/logo-512.png"
+    },
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Parth Dixit",
+        "@id": "https://inertial.run/about/#parth",
+        "url": "https://inertial.run/about/#parth",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Aryan Dixit, and writes In Motion, including the method pages, so the arithmetic can be checked."
+      },
+      {
+        "@type": "Person",
+        "name": "Aryan Dixit",
+        "@id": "https://inertial.run/about/#aryan",
+        "url": "https://inertial.run/about/#aryan",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Parth Dixit. He does not write In Motion, so his name is on the company rather than on a byline."
+      }
+    ]
+  },
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Vickers AJ, Vertosick EA. An empirical study of race times in recreational endurance runners. BMC Sports Sci Med Rehabil 8:26, 2016",
+      "url": "https://doi.org/10.1186/s13102-016-0052-y"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Keogh A et al. Prediction equations for marathon performance: a systematic review. Int J Sports Physiol Perform 14(9):1159-1169, 2019",
+      "url": "https://doi.org/10.1123/ijspp.2019-0360"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "El Helou N et al. Impact of environmental parameters on marathon running performance. PLoS ONE 7(5):e37407, 2012",
+      "url": "https://doi.org/10.1371/journal.pone.0037407"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Deaner RO et al. Men are more likely than women to slow in the marathon. Med Sci Sports Exerc 47(3):607-616, 2015",
+      "url": "https://doi.org/10.1249/MSS.0000000000000432"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Doherty C et al. Training volume and marathon performance in recreational runners. Eur J Sport Sci, 2020",
+      "url": "https://doi.org/10.1080/17461391.2019.1662480"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What half-marathon time means I can run sub-4?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About 1:52, run in the last six weeks. Doubling a half and adding 8 to 12 minutes is the most reliable rough marker for club runners, and 1:52 doubled plus 12 is 3:56. A 1:58 half with the volume behind it can still do it; a 1:58 half without it usually cannot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many kilometres a week do I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Around 45 km (28 mi), held for at least eight weeks, is the realistic floor. People do it on less, and they are usually the ones who lose four minutes in the last 8 km (5 mi). Volume buys you the last hour, not the pace."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I do it if my longest run was only 25 km?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sometimes, and it is the single most common reason people miss by a few minutes. The gap between 25 km (15.5 mi) and 42 km (26.2 mi) is where sub-4 attempts die. Two runs past 30 km (18.6 mi) change the odds more than any speed session."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the course matter that much?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A hilly course or one with a lot of turns can cost 3 to 6 minutes at this pace. A crowded start can cost another one or two before you cross the line. Check the elevation profile before setting the target."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if it is hot on race day?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Move the target. El Helou and colleagues showed marathon performance falls as temperature rises, and slower runners lose more than faster ones. On a warm day, sub-4 training is a 4:05 to 4:10 race, and chasing the original number is how it becomes 4:30."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "In Motion",
+      "item": "https://inertial.run/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Articles",
+      "item": "https://inertial.run/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Is a sub-4 marathon realistic? A five-input reality check",
+      "item": "https://inertial.run/blog/is-sub-4-marathon-realistic/"
+    }
+  ]
+}
+</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand-group">
+          <a class="title" href="/blog/"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>In Motion</span></a>
+          <a class="by-brand" href="/">by Inertial</a>
+        </div>
+        <nav aria-label="Sections"><a href="/blog/" aria-current="page">Articles</a><a href="/glossary/">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a></nav>
+        <a class="header-cta" href="#get-inertial">Get Inertial</a>
+      </div>
+    </header>
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/blog/">In Motion</a></li><li><a href="/blog/">Articles</a></li><li aria-current="page">Is a sub-4 marathon realistic? A five-input reality check</li></ol></nav>
+    <main id="main" class="wide">
+<div class="article-shell">
+<article>
+<p class="kicker">Racing smarter</p>
+<h1>Is a sub-4 marathon realistic? A five-input reality check</h1>
+<div class="bluf"><p>Sub-4 means holding 5:41/km (9:09/mi) for 42.195 km (26.2 mi). Five inputs decide it: a recent half under about 1:52, roughly 45 km (28 mi) a week, a longest run past 30 km (18.6 mi), the course, and the weather. Miss two and it is next year.</p></div>
+<div class="byline"><span>By <a href="/about/#parth">Parth Dixit</a></span><span>Published <time datetime="2026-09-01T09:00:00+05:30">1 September 2026</time></span><span>Updated <time datetime="2026-12-07T09:00:00+05:30">7 December 2026</time></span><span>4 min read</span></div>
+<details class="toc-mobile">
+<summary>On this page (7 sections)</summary>
+<ol>
+<li><a href="#what-does-sub-4-actually-ask-of-you">What does sub-4 actually ask of you?</a></li>
+<li><a href="#what-are-the-five-inputs">What are the five inputs?</a></li>
+<li><a href="#how-do-i-score-myself">How do I score myself?</a></li>
+<li><a href="#why-do-most-sub-4-attempts-fail">Why do most sub-4 attempts fail?</a></li>
+<li><a href="#what-should-i-do-with-a-prediction-from-my-watch">What should I do with a prediction from my watch?</a></li>
+<li><a href="#questions-runners-actually-ask">Questions runners ask</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</details>
+<div class="table-scroll"><table>
+<caption>The numbers on this page, in one place.</caption>
+<thead><tr><th scope="col">What</th><th scope="col">Number</th><th scope="col">The qualifier</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pace required</th><td>5:41/km (9:09/mi)</td><td>even, the whole way</td></tr>
+<tr><th scope="row">Half-marathon marker</th><td>about 1:52 or faster</td><td>within the last 6 weeks</td></tr>
+<tr><th scope="row">Weekly volume</th><td>45 km (28 mi) or more</td><td>sustained for 8+ weeks</td></tr>
+<tr><th scope="row">Longest run</th><td>past 30 km (18.6 mi)</td><td>at least twice</td></tr>
+<tr><th scope="row">Heat cost</th><td>up to 4% slower</td><td>El Helou 2012; more for slower runners</td></tr>
+<tr><th scope="row">Halfway target</th><td>2:00:00, or 2:01:12</td><td>even, or a 2% negative split</td></tr>
+</tbody>
+</table></div>
+<h2 id="what-does-sub-4-actually-ask-of-you">What does sub-4 actually ask of you?</h2>
+
+<p>5:41 per kilometre, or 9:09 per mile, held for 42.195 km (26.2 mi).</p>
+
+<p>That is the whole requirement, and it is worth looking at plainly. It is not a fast pace. Most people reading this can already run a kilometre at 5:41. The question is never the pace. It is the forty-second kilometre at that pace.</p>
+
+<p>Halfway on even splits is 2:00:00. On a modest 2% <a href="/glossary/negative-split/">negative split</a> you come through in 2:01:12 and run home in 1:58:48.</p>
+
+<figure class="article-figure">
+  <img src="/assets/figures/sub-4-reality-check.svg" alt="Sub-4 marathon pacing curve comparing even 5:41/km pacing, a 2% negative split, and going out too fast at 5:30/km, above the five training and weather inputs." width="840" height="480" loading="lazy" />
+  <figcaption>Even pace vs a 2% negative split vs going out 11 s/km fast, plus the five inputs that decide the last 12 km.</figcaption>
+</figure>
+
+<h2 id="what-are-the-five-inputs">What are the five inputs?</h2>
+
+<p>These are the things that actually predict the outcome. Score yourself on each one, without rounding in your own favour.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">Input</th><th scope="col">The marker</th><th scope="col">Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Recent half marathon</td><td>1:52 or faster, last 6 weeks</td><td>the closest real evidence you have</td></tr>
+<tr><td>Weekly volume</td><td>45 km (28 mi), 8+ weeks</td><td>buys the last 10 km (6.2 mi)</td></tr>
+<tr><td>Longest run</td><td>past 30 km (18.6 mi), twice</td><td>where sub-4 attempts die</td></tr>
+<tr><td>Course</td><td>flat, few turns, uncrowded</td><td>3 to 6 min swing at this pace</td></tr>
+<tr><td>Weather</td><td>dew point under 16 °C (61 °F)</td><td>up to 4% slower when warm</td></tr>
+</tbody>
+</table></div>
+
+<p>The half-marathon marker is the strongest single signal, and the rule behind it is simple: double your recent half and add 8 to 12 minutes. For most club runners that lands closer than any watch prediction.</p>
+
+<p>The volume marker is the one people argue with. Doherty and colleagues found training volume predicted marathon performance in recreational runners, and Vickers and Vertosick (2016) found weekly mileage improved prediction beyond race time alone across 2,497 runners. Volume is not there to make you fast. It is there so the pace you already have survives to 35 km (21.7 mi).</p>
+
+<h2 id="how-do-i-score-myself">How do I score myself?</h2>
+
+<p>Count how many of the five you meet.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">Inputs met</th><th scope="col">What it means</th><th scope="col">What to do</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>sub-4 is the right target</td><td>pace it evenly, hold 5:41/km (9:09/mi)</td></tr>
+<tr><td>4</td><td>realistic, with a plan B</td><td>set 4:00, accept 4:05</td></tr>
+<tr><td>3</td><td>possible on a good day</td><td>start at 4:05 pace, decide at 30 km (18.6 mi)</td></tr>
+<tr><td>2</td><td>not this race</td><td>target 4:15 and race sub-4 next time</td></tr>
+<tr><td>0 or 1</td><td>finish well instead</td><td>4:30 run well beats 4:00 walked</td></tr>
+</tbody>
+</table></div>
+
+<p>The second row is the one most people are in, and the honest advice for it is not to abandon the goal. It is to have two paces in your head before the start, and to pick between them at 30 km (18.6 mi) rather than at 5 km (3.1 mi).</p>
+
+<h2 id="why-do-most-sub-4-attempts-fail">Why do most sub-4 attempts fail?</h2>
+
+<p>Not on speed. On the last 8 km (5 mi), and almost always for one of three reasons.</p>
+
+<p><strong>The first 10 km (6.2 mi) were too fast.</strong> At this fitness, 5:30/km (8:51/mi) feels identical to 5:41/km (9:09/mi) on fresh legs in a crowd. Two minutes of cushion bought in the first hour costs four in the last. Deaner and colleagues found most amateur marathon runners slow in the second half, men more than women.</p>
+
+<p><strong>The longest run was 25 km (15.5 mi).</strong> The <a href="/glossary/grade-adjusted-pace/">gap</a> between 25 and 42 km is not filled in by a <a href="/glossary/taper/">taper</a>. As one runner put it, <em>a taper is not going to magically give you 12 extra miles</em>.</p>
+
+<p><strong>The weather changed and the plan did not.</strong> A warm day is a different race. Adjusting the target on the start line is not giving up; it is arithmetic.</p>
+
+<h2 id="what-should-i-do-with-a-prediction-from-my-watch">What should I do with a prediction from my watch?</h2>
+
+<p>Treat it as one of five inputs, not as the answer.</p>
+
+<p>Watch predictions read your speed at a heart rate. They have no field for your longest run, which is exactly the input that decides this race. The <a href="/tools/race-predictor/">race predictor</a> here prints three published models so you can see how far apart they are, and <a href="/blog/why-garmin-strava-predict-different-times/">the piece on why they disagree</a> explains what each is actually computing.</p>
+
+<p>If you want the splits for the day, the <a href="/tools/pace-calculator/">pace calculator</a> gives them in both units, along with the pace your watch needs to show once it measures the course long. The page for exactly four hours is the <a href="/pace/marathon/4-00-00/">4:00:00 marathon pace chart</a>.</p>
+
+<p>Heat is one of the five inputs. It shows up as <a href="/glossary/heart-rate-drift/">heart-rate drift</a> and as <a href="/glossary/dew-point/">dew point</a>. The pace itself, for a lot of people attempting sub-4, sits near <a href="/glossary/threshold-pace/">threshold pace</a> rather than <a href="/glossary/easy-pace/">easy pace</a>.</p>
+
+<p>And one number to carry with you: if you reach halfway at 1:57:36 or faster (more than 2 minutes 24 seconds ahead of 2:00:00), you are not ahead of schedule. You are borrowing from the last 10 km (6.2 mi).</p>
+
+
+<section class="faq">
+<h2 id="questions-runners-actually-ask">Questions runners actually ask</h2>
+<dl>
+<dt>What half-marathon time means I can run sub-4?</dt>
+<dd>About 1:52, run in the last six weeks. Doubling a half and adding 8 to 12 minutes is the most reliable rough marker for club runners, and 1:52 doubled plus 12 is 3:56. A 1:58 half with the volume behind it can still do it; a 1:58 half without it usually cannot.</dd>
+<dt>How many kilometres a week do I need?</dt>
+<dd>Around 45 km (28 mi), held for at least eight weeks, is the realistic floor. People do it on less, and they are usually the ones who lose four minutes in the last 8 km (5 mi). Volume buys you the last hour, not the pace.</dd>
+<dt>Can I do it if my longest run was only 25 km?</dt>
+<dd>Sometimes, and it is the single most common reason people miss by a few minutes. The gap between 25 km (15.5 mi) and 42 km (26.2 mi) is where sub-4 attempts die. Two runs past 30 km (18.6 mi) change the odds more than any speed session.</dd>
+<dt>Does the course matter that much?</dt>
+<dd>Yes. A hilly course or one with a lot of turns can cost 3 to 6 minutes at this pace. A crowded start can cost another one or two before you cross the line. Check the elevation profile before setting the target.</dd>
+<dt>What if it is hot on race day?</dt>
+<dd>Move the target. El Helou and colleagues showed marathon performance falls as temperature rises, and slower runners lose more than faster ones. On a warm day, sub-4 training is a 4:05 to 4:10 race, and chasing the original number is how it becomes 4:30.</dd>
+</dl>
+</section>
+<section class="sources">
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://doi.org/10.1186/s13102-016-0052-y" rel="noopener">Vickers AJ, Vertosick EA. An empirical study of race times in recreational endurance runners. BMC Sports Sci Med Rehabil 8:26, 2016</a> <span class="kind">primary</span></li>
+<li><a href="https://doi.org/10.1123/ijspp.2019-0360" rel="noopener">Keogh A et al. Prediction equations for marathon performance: a systematic review. Int J Sports Physiol Perform 14(9):1159-1169, 2019</a> <span class="kind">primary</span></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0037407" rel="noopener">El Helou N et al. Impact of environmental parameters on marathon running performance. PLoS ONE 7(5):e37407, 2012</a> <span class="kind">primary</span></li>
+<li><a href="https://doi.org/10.1249/MSS.0000000000000432" rel="noopener">Deaner RO et al. Men are more likely than women to slow in the marathon. Med Sci Sports Exerc 47(3):607-616, 2015</a> <span class="kind">primary</span></li>
+<li><a href="https://doi.org/10.1080/17461391.2019.1662480" rel="noopener">Doherty C et al. Training volume and marathon performance in recreational runners. Eur J Sport Sci, 2020</a> <span class="kind">primary</span></li>
+</ul>
+</section>
+<section class="changelog">
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li><time datetime="2026-09-01">1 September 2026</time> — First published.</li>
+<li><time datetime="2026-11-20">20 November 2026</time> — Linked the 4:00:00 pace chart, dew point, heart-rate drift and threshold pace.</li>
+<li><time datetime="2026-12-07">7 December 2026</time> — Added sub-4 pacing and five-input diagram, completed both-unit pairs, and removed draft prompt.</li>
+</ul>
+</section>
+<section class="related">
+<h2 id="glossary-links">In the glossary</h2>
+<ul>
+<li><a href="/glossary/negative-split/">Negative split</a></li>
+<li><a href="/glossary/race-predictor/">Race predictor</a></li>
+<li><a href="/glossary/easy-pace/">Easy pace</a></li>
+<li><a href="/glossary/dew-point/">Dew point</a></li>
+<li><a href="/glossary/threshold-pace/">Threshold pace</a></li>
+<li><a href="/glossary/heart-rate-drift/">Cardiovascular drift (heart rate drift)</a></li>
+</ul>
+</section>
+<section class="related">
+<h2 id="calculators">Calculators</h2>
+<ul>
+<li><a href="/tools/race-predictor/">Race predictor: Riegel, VDOT and Cameron</a></li>
+<li><a href="/tools/pace-calculator/">Pace calculator: time, splits and halfway</a></li>
+</ul>
+</section>
+<section class="related">
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="/blog/why-garmin-strava-predict-different-times/">Why your watch and your app predict different race times</a></li>
+<li><a href="/blog/strava-alternative/">Strava alternative for runners: Inertial vs Strava (2026)</a></li>
+<li><a href="/blog/running-year-in-review-stats-guide/">Running year in review: 7 stats that tell your real 2026 story</a></li>
+<li><a href="/blog/how-to-set-2027-running-goals-from-2026-data/">How to set 2027 running goals from your 2026 data</a></li>
+</ul>
+</section>
+<nav class="article-pager" aria-label="Article navigation">
+<a class="pager-card prev" href="/blog/strava-year-in-sport-paywall/"><span class="pager-dir">← Previous article</span><span class="pager-title">Strava's Year in Sport is paywalled. How to see your 2026 stats</span></a>
+<a class="pager-card next" href="/blog/what-strava-fitness-score-measures/"><span class="pager-dir">Next article →</span><span class="pager-title">What Strava's Fitness score actually measures</span></a>
+</nav>
+<div class="mobile-switcher"><nav class="article-switcher" aria-label="Explore all In Motion articles">
+<p class="rail-heading">Explore all In Motion articles</p>
+<ol>
+<li><a href="/blog/strava-year-in-sport-alternatives/">Strava Year in Sport Alternatives (2026)</a></li>
+<li><a href="/blog/garmin-connect-rundown-alternative/">Garmin Connect Rundown Alternative (2026)</a></li>
+<li><a href="/blog/export-strava-data-browser-guide/">Export Strava Data in Browser: 2026 Guide</a></li>
+<li><a href="/blog/how-to-set-2027-running-goals-from-2026-data/">Set 2027 Running Goals From Your 2026 Data</a></li>
+<li><a href="/blog/share-running-year-in-review-instagram-whatsapp/">Share Running Year in Review on IG &amp; WhatsApp</a></li>
+<li><a href="/blog/running-year-in-review-stats-guide/">Running Year in Review Stats Worth Tracking</a></li>
+<li><a href="/blog/strava-alternative/">Strava Alternative: Inertial vs Strava (2026)</a></li>
+<li><a href="/blog/strava-year-in-sport-paywall/">Strava Year in Sport Paywall: See 2026 Stats</a></li>
+<li class="current"><span aria-current="page">Is a sub-4 marathon realistic?</span></li>
+<li><a href="/blog/what-strava-fitness-score-measures/">Strava Fitness Score: Meaning &amp; Accuracy</a></li>
+<li><a href="/blog/why-garmin-strava-predict-different-times/">Garmin vs Strava: Why Race Predictions Differ</a></li>
+</ol>
+</nav></div>
+<aside class="authorbox">
+<div>
+<p><strong><a href="/about/#parth">Parth Dixit</a></strong> — Co-founder, Inertial</p>
+<p>Co-founds Inertial with Aryan Dixit, and writes the method pages so you can check the maths.</p>
+</div>
+</aside>
+<aside id="get-inertial" class="download-box" data-platform-cta>
+  <p class="dl-eyebrow"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>Inertial · iOS &amp; Android</span></p>
+  <p class="dl-title">Track this on your own runs with Inertial.</p>
+  <p class="dl-copy">Accurate GPS recording that shows its corrections, whole-history import, Banister training load, and Year in Motion. A small runner fee, and no ads, ever.</p>
+  <div class="dl-actions">
+    <a class="dl-btn dl-ios" href="https://apps.apple.com/in/app/inertial-run/id6806580886" rel="noopener">Download for iPhone (App Store)</a>
+    <a class="dl-btn secondary dl-android" href="https://play.google.com/store/apps/details?id=com.rundev.recorder" rel="noopener">Download for Android (Google Play)</a>
+  </div>
+  <p class="dl-note"><span data-platform-note>Available for iPhone (App Store) and Android (Google Play).</span></p>
+</aside>
+</article>
+<aside class="article-rail" aria-label="Article navigation">
+<nav class="rail-section" aria-label="On this page">
+<p class="rail-heading">On this page</p>
+<ol class="rail-toc">
+<li><a href="#what-does-sub-4-actually-ask-of-you">What does sub-4 actually ask of you?</a></li>
+<li><a href="#what-are-the-five-inputs">What are the five inputs?</a></li>
+<li><a href="#how-do-i-score-myself">How do I score myself?</a></li>
+<li><a href="#why-do-most-sub-4-attempts-fail">Why do most sub-4 attempts fail?</a></li>
+<li><a href="#what-should-i-do-with-a-prediction-from-my-watch">What should I do with a prediction from my watch?</a></li>
+<li><a href="#questions-runners-actually-ask">Questions runners ask</a></li>
+<li><a href="#sources">Sources</a></li>
+</ol>
+</nav>
+<div class="rail-section"><nav class="article-switcher compact" aria-label="All In Motion articles">
+<p class="rail-heading">All In Motion articles</p>
+<ol>
+<li><a href="/blog/strava-year-in-sport-alternatives/">Strava Year in Sport Alternatives (2026)</a></li>
+<li><a href="/blog/garmin-connect-rundown-alternative/">Garmin Connect Rundown Alternative (2026)</a></li>
+<li><a href="/blog/export-strava-data-browser-guide/">Export Strava Data in Browser: 2026 Guide</a></li>
+<li><a href="/blog/how-to-set-2027-running-goals-from-2026-data/">Set 2027 Running Goals From Your 2026 Data</a></li>
+<li><a href="/blog/share-running-year-in-review-instagram-whatsapp/">Share Running Year in Review on IG &amp; WhatsApp</a></li>
+<li><a href="/blog/running-year-in-review-stats-guide/">Running Year in Review Stats Worth Tracking</a></li>
+<li><a href="/blog/strava-alternative/">Strava Alternative: Inertial vs Strava (2026)</a></li>
+<li><a href="/blog/strava-year-in-sport-paywall/">Strava Year in Sport Paywall: See 2026 Stats</a></li>
+<li class="current"><span aria-current="page">Is a sub-4 marathon realistic?</span></li>
+<li><a href="/blog/what-strava-fitness-score-measures/">Strava Fitness Score: Meaning &amp; Accuracy</a></li>
+<li><a href="/blog/why-garmin-strava-predict-different-times/">Garmin vs Strava: Why Race Predictions Differ</a></li>
+</ol>
+</nav></div>
+<div class="rail-section rail-cta">
+<p class="rail-heading"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>Inertial</span></p>
+<p class="rail-copy">GPS transparency, training load, and Year in Motion. No ads.</p>
+<a class="rail-btn" href="#get-inertial">Download app →</a>
+</div>
+</aside>
+</div>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <nav aria-label="Site"><a href="/blog/">Articles</a><a href="/glossary/">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a><a href="/">Inertial App</a></nav>
+        <p>
+          In Motion is written by the people who build
+          <a href="/">Inertial</a>. No ads, no affiliate links,
+          nothing gated. Every number here carries a source or a stated method.
+        </p>
+      </div>
+    </footer>
+    <script src="/config.js"></script>
+    <script defer src="/telemetry.js"></script>
+    <script defer src="/assets/download-cta.js"></script>
+  </body>
+</html>
