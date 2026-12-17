@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" role="img" aria-labelledby="alt-title alt-desc">
+  <title id="alt-title">Two Ways Garmin Watch Runners Open Year in Motion Without Connect+</title>
+  <desc id="alt-desc">Diagram showing Garmin runners bringing 2026 history into Inertial via two paths: Path A linking Garmin Connect inside Inertial for automatic FIT sync of new runs, and Path B exporting a full historical archive ZIP from Garmin Account Management, both converging into one unified stats engine and 27-card Year in Motion story.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .panel { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .kicker { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #0b5f54; }
+      .h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 15.5px; font-weight: 700; fill: #14181c; }
+      .label { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 12.5px; font-weight: 700; fill: #14181c; }
+      .small { font-family: system-ui, sans-serif; font-size: 11.5px; fill: #525b65; }
+      .mono { font-family: ui-monospace, Menlo, monospace; font-size: 10.5px; font-weight: 600; fill: #0b5f54; }
+    </style>
+  </defs>
+
+  <rect width="840" height="400" rx="16" class="bg" />
+  <text x="28" y="38" class="kicker">GARMIN WATCH TO INERTIAL YEAR IN MOTION</text>
+  <text x="28" y="60" class="h1">Bring your 2026 Garmin runs across — without a $69.99 Connect+ subscription</text>
+
+  <!-- Path A (top left) -->
+  <rect x="28" y="84" width="330" height="128" rx="14" class="panel" />
+  <rect x="44" y="100" width="66" height="22" rx="999" fill="#f0fdf9" stroke="#bde5dc" />
+  <text x="55" y="115" class="mono">PATH A</text>
+  <text x="120" y="115" class="label">Native Garmin Connect sync</text>
+  <text x="44" y="140" class="small">1. Open Inertial → Settings → Wearables → Garmin.</text>
+  <text x="44" y="158" class="small">2. Approve read-only access in your browser.</text>
+  <text x="44" y="176" class="small">3. Every finished watch run pushes raw FIT files</text>
+  <text x="44" y="192" class="small">   straight to Inertial automatically (lands private).</text>
+
+  <!-- Path B (bottom left) -->
+  <rect x="28" y="230" width="330" height="142" rx="14" class="panel" />
+  <rect x="44" y="246" width="66" height="22" rx="999" fill="#f0fdf9" stroke="#bde5dc" />
+  <text x="55" y="261" class="mono">PATH B</text>
+  <text x="120" y="261" class="label">Bring Jan–Dec 2026 history</text>
+  <text x="44" y="286" class="small">1. If Garmin synced to Strava: upload Strava ZIP.</text>
+  <text x="44" y="304" class="small">2. Garmin-only: export at garmin.com Data Mgmt.</text>
+  <text x="44" y="322" class="small">3. Put your raw .fit files in an activities/ folder,</text>
+  <text x="44" y="338" class="small">   zip that folder, and upload it in Inertial.</text>
+  <text x="44" y="356" class="mono">Covers Jan–Dec 2026 + all earlier years</text>
+
+  <!-- Connectors -->
+  <path d="M 358 148 L 418 148 L 418 228 L 456 228" fill="none" stroke="#0e7a6c" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 358 300 L 418 300 L 418 228 L 456 228" fill="none" stroke="#0e7a6c" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 450 222 L 458 228 L 450 234" fill="none" stroke="#0e7a6c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Right Destination Panel -->
+  <rect x="462" y="84" width="350" height="288" rx="16" fill="#0b0f14" stroke="#1e293b" />
+  <text x="486" y="116" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" letter-spacing="0.08em" fill="#2dd4bf">ONE STATS ENGINE · ZERO PAYWALL TIER</text>
+  <text x="486" y="144" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700" fill="#f5f7f6">Your 2026 Year in Motion</text>
+  <text x="486" y="166" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">Exact same math on watch FIT files and phone runs:</text>
+
+  <rect x="486" y="184" width="302" height="36" rx="10" fill="#121821" stroke="#233042" />
+  <text x="502" y="206" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="600" fill="#f5f7f6">✓ Up to 26 keepsake cards &amp; 9:16 Year Poster</text>
+
+  <rect x="486" y="228" width="302" height="36" rx="10" fill="#121821" stroke="#233042" />
+  <text x="502" y="250" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="600" fill="#f5f7f6">✓ Banister TRIMP load, CTL/ATL &amp; Minetti GAP</text>
+
+  <rect x="486" y="272" width="302" height="36" rx="10" fill="#121821" stroke="#233042" />
+  <text x="502" y="294" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="600" fill="#f5f7f6">✓ Multi-year volume curve &amp; 2027 pledge</text>
+
+  <rect x="486" y="318" width="302" height="34" rx="999" fill="#2dd4bf" />
+  <text x="546" y="340" font-family="Space Grotesk, sans-serif" font-size="12.5" font-weight="700" fill="#06251f">Keep your watch · own your stats</text>
+</svg>

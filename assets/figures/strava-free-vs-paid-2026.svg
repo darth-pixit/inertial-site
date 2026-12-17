@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" role="img" aria-labelledby="free-title free-desc">
+  <title id="free-title">What Is Free vs Paid on Strava in December 2026</title>
+  <desc id="free-desc">Two-column visual summary of features available on Strava Free versus features gated behind the 2026 Strava subscription ($79.99 US, £54.99 UK, ₹2,499 India), alongside Inertial archive import.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .card { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .hi { fill: #f0fdf9; stroke: #0e7a6c; stroke-width: 1.8; }
+      .kicker { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #0b5f54; }
+      .h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #14181c; }
+      .col-h { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #14181c; }
+      .sub { font-family: ui-monospace, Menlo, monospace; font-size: 10.5px; fill: #525b65; }
+      .body { font-family: system-ui, sans-serif; font-size: 11.5px; fill: #14181c; }
+      .good { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0b5f54; }
+      .sep { stroke: #e5e5df; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="840" height="410" rx="16" class="bg" />
+  <text x="24" y="34" class="kicker">STRAVA FREE VS PAID · VERIFIED DECEMBER 2026</text>
+  <text x="24" y="56" class="h1">What stays free on Strava — and what sits behind the paywall</text>
+
+  <rect x="24" y="76" width="256" height="310" rx="14" class="card" />
+  <text x="42" y="104" class="col-h">Still free ($0)</text>
+  <text x="42" y="122" class="sub">Basic logging &amp; export</text>
+  <line x1="42" y1="134" x2="262" y2="134" class="sep" />
+  <text x="42" y="158" class="body">• Record &amp; sync watch runs</text>
+  <text x="42" y="184" class="body">• Basic split &amp; map view</text>
+  <text x="42" y="210" class="body">• Social feed &amp; clubs</text>
+  <text x="42" y="236" class="body">• Profile year-to-date totals</text>
+  <text x="42" y="262" class="body">• Shoe mileage tracking</text>
+  <text x="42" y="288" class="body">• Beacon safety link (phone)</text>
+  <text x="42" y="314" class="good">• Full raw ZIP export (web)</text>
+
+  <rect x="296" y="76" width="256" height="310" rx="14" class="card" />
+  <text x="314" y="104" class="col-h">Paid tier only</text>
+  <text x="314" y="122" class="sub">$79.99 / £54.99 / ₹2,499 yr</text>
+  <line x1="314" y1="134" x2="534" y2="134" class="sep" />
+  <text x="314" y="158" class="body">• Year in Sport 2026 recap</text>
+  <text x="314" y="184" class="body">• Fitness &amp; Freshness chart</text>
+  <text x="314" y="210" class="body">• Relative Effort &amp; HR zones</text>
+  <text x="314" y="236" class="body">• Matched Runs &amp; GAP splits</text>
+  <text x="314" y="262" class="body">• Full segment leaderboards</text>
+  <text x="314" y="288" class="body">• Route builder &amp; heatmaps</text>
+  <text x="314" y="314" class="body">• Custom weekly/annual goals</text>
+
+  <rect x="568" y="76" width="248" height="310" rx="14" class="hi" />
+  <text x="586" y="104" class="col-h">Bring your ZIP to Inertial</text>
+  <text x="586" y="122" class="sub">Small runner fee · 0 ads</text>
+  <line x1="586" y1="134" x2="798" y2="134" class="sep" />
+  <text x="586" y="158" class="good">• Year in Motion (26 cards)</text>
+  <text x="586" y="184" class="body">• Banister fitness &amp; load</text>
+  <text x="586" y="210" class="body">• Minetti GAP &amp; best efforts</text>
+  <text x="586" y="236" class="body">• Raw vs cleaned GPS view</text>
+  <text x="586" y="262" class="body">• 200 m privacy zones on</text>
+  <text x="586" y="288" class="body">• Native Garmin sync + ZIP</text>
+  <text x="586" y="314" class="body">• Full history stays private</text>
+</svg>

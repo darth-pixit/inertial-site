@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" role="img" aria-labelledby="alt-title alt-desc">
+  <title id="alt-title">Turning 2026 Running Data Into Four Realistic 2027 Goals</title>
+  <desc id="alt-desc">Four-panel visual framework translating 2026 Year in Motion baseline numbers into safe 2027 running goals: 10 to 15 percent annual volume step, weekly run consistency, next standard race distance, and Riegel-based 10K time target.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .panel { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .kicker { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #0b5f54; }
+      .h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 15.5px; font-weight: 700; fill: #14181c; }
+      .card-k { font-family: ui-monospace, Menlo, monospace; font-size: 10px; font-weight: 600; fill: #0e7a6c; }
+      .big { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 26px; font-weight: 700; fill: #14181c; }
+      .label { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #14181c; }
+      .small { font-family: system-ui, sans-serif; font-size: 11.5px; fill: #525b65; }
+    </style>
+  </defs>
+
+  <rect width="840" height="400" rx="16" class="bg" />
+  <text x="28" y="38" class="kicker">2026 BASELINE TO 2027 PLEDGE FRAMEWORK</text>
+  <text x="28" y="60" class="h1">Four evidence-backed ways to turn this year’s recap into next year’s goal</text>
+
+  <!-- Card 1: Volume -->
+  <rect x="28" y="82" width="382" height="136" rx="14" class="panel" />
+  <text x="46" y="106" class="card-k">01 · ANNUAL VOLUME STEP</text>
+  <text x="46" y="136" class="big">+10% to +15%</text>
+  <text x="46" y="158" class="small">Example: 1,976 km (1,228 mi) in 2026 → 2,200 km in 2027.</text>
+  <text x="46" y="176" class="small">Rounded up to the next 50 km step. Keeps aerobic base</text>
+  <text x="46" y="194" class="small">growing without abrupt spikes in injury risk.</text>
+
+  <!-- Card 2: Frequency -->
+  <rect x="430" y="82" width="382" height="136" rx="14" class="panel" />
+  <text x="448" y="106" class="card-k">02 · WEEKLY CONSISTENCY</text>
+  <text x="448" y="136" class="big">Avg + 1 run/wk</text>
+  <text x="448" y="158" class="small">Example: averaged 3.4 runs/wk in 2026 → lock in 4/wk.</text>
+  <text x="448" y="176" class="small">Beats streak pressure: missed weeks stay silent while</text>
+  <text x="448" y="194" class="small">consistent 45-week rhythm drives real aerobic gains.</text>
+
+  <!-- Card 3: Speed -->
+  <rect x="28" y="236" width="382" height="136" rx="14" class="panel" />
+  <text x="46" y="260" class="card-k">03 · RIEGEL PACE TARGET</text>
+  <text x="46" y="290" class="big">Sub-47 min 10K</text>
+  <text x="46" y="312" class="small">Anchor to your 2026 best 5K (e.g. 23:16 → ~48:30 10K).</text>
+  <text x="46" y="330" class="small">Aim for 2–4% improvement over a 16-week build, checked</text>
+  <text x="46" y="348" class="small">against real 2026 splits instead of wishful guesses.</text>
+
+  <!-- Card 4: Next Distance -->
+  <rect x="430" y="236" width="382" height="136" rx="14" fill="#f0fdf9" stroke="#0e7a6c" stroke-width="1.5" />
+  <text x="448" y="260" class="card-k">04 · NEXT LOCKED DISTANCE</text>
+  <text x="448" y="290" class="big" fill="#0b5f54">10K → Half → Full</text>
+  <text x="448" y="312" class="small">Year in Motion spots the next standard distance you</text>
+  <text x="448" y="330" class="small">haven’t ticked off yet and converts your chosen pledge</text>
+  <text x="448" y="348" class="label" fill="#0b5f54">into a live 2027 challenge starting 1 January.</text>
+</svg>
