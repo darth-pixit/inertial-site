@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" role="img" aria-labelledby="triage-title triage-desc">
+  <title id="triage-title">Why Strava Year in Sport 2026 Is Not Showing — 7-Point Triage</title>
+  <desc id="triage-desc">Decision flow showing the seven reasons Strava Year in Sport 2026 does not appear, starting with the December 10 subscriber-only check and ending with two instant alternatives: the free Inertial browser CSV generator and the 26-card Inertial mobile app.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .card { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .hi { fill: #f0fdf9; stroke: #0e7a6c; stroke-width: 1.8; }
+      .warn { fill: #fefce8; stroke: #eab308; stroke-width: 1.4; }
+      .kicker { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #0b5f54; }
+      .h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #14181c; }
+      .col-h { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #14181c; }
+      .sub { font-family: ui-monospace, Menlo, monospace; font-size: 10.5px; fill: #525b65; }
+      .body { font-family: system-ui, sans-serif; font-size: 11.5px; fill: #14181c; }
+      .good { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0b5f54; }
+      .sep { stroke: #e5e5df; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="840" height="410" rx="16" class="bg" />
+  <text x="24" y="34" class="kicker">DEC 2026 DIAGNOSTIC · STRAVA YEAR IN SPORT</text>
+  <text x="24" y="56" class="h1">Why your 2026 recap is missing — and the fastest fix</text>
+
+  <rect x="24" y="76" width="252" height="310" rx="14" class="warn" />
+  <text x="42" y="104" class="col-h">1. Free account (most cases)</text>
+  <text x="42" y="122" class="sub">Confirmed Dec 9–10, 2026</text>
+  <line x1="42" y1="134" x2="258" y2="134" class="sep" />
+  <text x="42" y="156" class="body">Dec 7 Help Center draft said</text>
+  <text x="42" y="173" class="body">"all users starting 12/10".</text>
+  <text x="42" y="198" class="body">Dec 9 edit changed it to</text>
+  <text x="42" y="215" class="body">"all subscribers starting 12/10".</text>
+  <text x="42" y="244" class="body">Free accounts see no recap card</text>
+  <text x="42" y="261" class="body">in the app — only raw profile</text>
+  <text x="42" y="278" class="body">totals and free data export.</text>
+  <text x="42" y="314" class="good">Fix: export ZIP or use free</text>
+  <text x="42" y="331" class="good">browser generator (no $79.99).</text>
+
+  <rect x="294" y="76" width="252" height="310" rx="14" class="card" />
+  <text x="312" y="104" class="col-h">2. Paying subscriber fixes</text>
+  <text x="312" y="122" class="sub">6 common app blockers</text>
+  <line x1="312" y1="134" x2="528" y2="134" class="sep" />
+  <text x="312" y="156" class="body">• Desktop web: app only (You tab)</text>
+  <text x="312" y="182" class="body">• Fewer than 3 runs in 2026</text>
+  <text x="312" y="208" class="body">• Outdated iOS / Android build</text>
+  <text x="312" y="234" class="body">• New runs lag up to 24 hours</text>
+  <text x="312" y="260" class="body">• Streak card locked till Jan 1</text>
+  <text x="312" y="286" class="body">• Totals include private runs</text>
+  <line x1="312" y1="306" x2="528" y2="306" class="sep" />
+  <text x="312" y="328" class="body">Still blank? Log out, reinstall,</text>
+  <text x="312" y="345" class="body">and tap You → Progress.</text>
+
+  <rect x="564" y="76" width="252" height="310" rx="14" class="hi" />
+  <text x="582" y="104" class="col-h">3. See your 2026 now</text>
+  <text x="582" y="122" class="sub">Two paywall-free paths</text>
+  <line x1="582" y1="134" x2="798" y2="134" class="sep" />
+  <text x="582" y="158" class="good">Instant browser tool (10 sec)</text>
+  <text x="582" y="176" class="body">Drop activities.csv or type</text>
+  <text x="582" y="193" class="body">profile totals at inertial.run.</text>
+  <text x="582" y="210" class="body">Download 3 crisp 9:16 PNGs.</text>
+  <line x1="582" y1="230" x2="798" y2="230" class="sep" />
+  <text x="582" y="254" class="good">Inertial app (up to 26 cards)</text>
+  <text x="582" y="272" class="body">Upload your full Strava ZIP on</text>
+  <text x="582" y="289" class="body">iPhone or Android. Private by</text>
+  <text x="582" y="306" class="body">default; keeps all 26 cards</text>
+  <text x="582" y="323" class="body">plus year-round training stats.</text>
+</svg>

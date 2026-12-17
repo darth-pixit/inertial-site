@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2026 Running Year in Review Generator · In Motion</title>
+    <meta name="description" content="Free 2026 Strava and Garmin running year in review generator. Drop activities.csv or enter totals locally for 1080x1920 cards, or get 26 cards in Inertial." />
+    
+    <link rel="canonical" href="https://inertial.run/tools/year-in-review/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="2026 Running Year in Review Generator · In Motion" />
+    <meta property="og:description" content="Free 2026 Strava and Garmin running year in review generator. Drop activities.csv or enter totals locally for 1080x1920 cards, or get 26 cards in Inertial." />
+    <meta property="og:url" content="https://inertial.run/tools/year-in-review/" />
+    <meta property="og:site_name" content="In Motion" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="https://inertial.run/social/in-motion.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="In Motion by Inertial: running data, with the maths shown." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title="In Motion" href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/in-motion.css" />
+    <script src="/assets/tools.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 running year in review generator: free Strava & Garmin recap",
+  "url": "https://inertial.run/tools/year-in-review/",
+  "description": "Free 2026 Strava and Garmin running year in review generator. Drop activities.csv or enter totals locally for 1080x1920 cards, or get 26 cards in Inertial.",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://inertial.run/#organization",
+    "name": "Inertial",
+    "url": "https://inertial.run",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://inertial.run/assets/logo-512.png"
+    },
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Parth Dixit",
+        "@id": "https://inertial.run/about/#parth",
+        "url": "https://inertial.run/about/#parth",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Aryan Dixit, and writes In Motion, including the method pages, so the arithmetic can be checked."
+      },
+      {
+        "@type": "Person",
+        "name": "Aryan Dixit",
+        "@id": "https://inertial.run/about/#aryan",
+        "url": "https://inertial.run/about/#aryan",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Parth Dixit. He does not write In Motion, so his name is on the company rather than on a byline."
+      }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "2026 running year in review generator: free Strava & Garmin recap",
+  "description": "Free 2026 Strava and Garmin running year in review generator. Drop activities.csv or enter totals locally for 1080x1920 cards, or get 26 cards in Inertial.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://inertial.run/tools/year-in-review/"
+  },
+  "datePublished": "2026-12-16T09:00:00+05:30",
+  "dateModified": "2026-12-16T09:00:00+05:30",
+  "author": {
+    "@type": "Person",
+    "name": "Parth Dixit",
+    "@id": "https://inertial.run/about/#parth",
+    "url": "https://inertial.run/about/#parth",
+    "jobTitle": "Co-founder, Inertial",
+    "description": "Parth co-founds Inertial and writes In Motion — running data explained with numbers, methods and sources."
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://inertial.run/#organization",
+    "name": "Inertial",
+    "url": "https://inertial.run",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://inertial.run/assets/logo-512.png"
+    },
+    "founder": [
+      {
+        "@type": "Person",
+        "name": "Parth Dixit",
+        "@id": "https://inertial.run/about/#parth",
+        "url": "https://inertial.run/about/#parth",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Aryan Dixit, and writes In Motion, including the method pages, so the arithmetic can be checked."
+      },
+      {
+        "@type": "Person",
+        "name": "Aryan Dixit",
+        "@id": "https://inertial.run/about/#aryan",
+        "url": "https://inertial.run/about/#aryan",
+        "jobTitle": "Co-founder, Inertial",
+        "description": "Co-founds Inertial with Parth Dixit. He does not write In Motion, so his name is on the company rather than on a byline."
+      }
+    ]
+  },
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Strava Help Center: How Do I View My Year in Sport? (accessed 16 December 2026)",
+      "url": "https://support.strava.com/en-us/articles/15401959-how-do-i-view-my-year-in-sport"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Strava Help Center: How Do I Export My Strava Data? (14 September 2026)",
+      "url": "https://support.strava.com/en-us/articles/15401919-how-do-i-export-my-strava-data"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Android Authority: Garmin puts its Wrapped-style Connect Rundown behind a paywall (3 December 2025)",
+      "url": "https://www.androidauthority.com/garmin-connect-rundown-behind-paywall-3621839/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does this tool upload my Strava or Garmin CSV to a server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Your browser reads the CSV file locally inside this tab and draws the PNG card on your own device. Zero rows, distances, or dates leave your phone or computer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I make a 2026 running card without waiting for Strava to email my export?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Tap \"2. Type free profile totals\" above and enter your 2026 distance, runs, hours, and elevation from your free Strava profile. Your 1080x1920 PNG card is ready in 10 seconds."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get activities.csv from Strava or Garmin Connect?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Strava, open strava.com/athlete/delete_your_account in a browser, click Request Your Archive, unzip the email download, and pick activities.csv. On Garmin Connect web, open Activities, scroll through 2026, and click Export CSV."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the Inertial app show up to 26 cards while this browser tool shows 3?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A CSV only stores one summary row per run. Inertial reads the raw FIT and GPX stream files inside your full archive ZIP to build your 365-day radial bloom, monthly 5K speed curve, true personal bests, city passport stamps, and 2027 pledge."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this work if I log runs in miles instead of kilometres?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The table prints every distance and pace in both km and miles. Switch the Units menu to miles for manual totals or Garmin Connect US exports."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "In Motion",
+      "item": "https://inertial.run/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tools",
+      "item": "https://inertial.run/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "2026 running year in review generator: free Strava & Garmin recap",
+      "item": "https://inertial.run/tools/year-in-review/"
+    }
+  ]
+}
+</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <div class="brand-group">
+          <a class="title" href="/blog/"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>In Motion</span></a>
+          <a class="by-brand" href="/">by Inertial</a>
+        </div>
+        <nav aria-label="Sections"><a href="/blog/">Articles</a><a href="/clubs/">Run Clubs</a><a href="/glossary/">Glossary</a><a href="/tools/" aria-current="page">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a></nav>
+        <a class="header-cta" href="#get-inertial">Get Inertial</a>
+      </div>
+    </header>
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/blog/">In Motion</a></li><li><a href="/tools/">Tools</a></li><li aria-current="page">2026 running year in review generator: free Strava &amp; Garmin recap</li></ol></nav>
+    <main id="main">
+<article>
+<p class="kicker">Tool</p>
+<h1>2026 running year in review generator: free Strava &amp; Garmin recap</h1>
+<div class="bluf"><p>Build your 2026 running year in review free in 10 seconds with zero upload. Drop activities.csv from Strava or Garmin Connect, or type your yearly totals, to download crisp 1080x1920 story cards. Want all 26 cards with a 365-day bloom and monthly 5K curve? Drop your full ZIP into Inertial.</p></div>
+<div class="byline"><span>By <a href="/about/#parth">Parth Dixit</a></span><span>Published <time datetime="2026-12-16T09:00:00+05:30">16 December 2026</time></span></div>
+<form class="tool yr-tool" data-tool="year-in-review" onsubmit="return false">
+<div class="yr-mode-bar" role="tablist" aria-label="Input method">
+  <button type="button" class="yr-tab active" data-yr-mode="csv" role="tab" aria-selected="true">1. Drop Strava or Garmin CSV</button>
+  <button type="button" class="yr-tab" data-yr-mode="manual" role="tab" aria-selected="false">2. Type free profile totals (10 sec)</button>
+</div>
+<p class="yr-privacy-note">Runs 100% locally inside this browser tab. Zero bytes leave your device. No account needed.</p>
+
+<div class="yr-pane" data-yr-pane="csv">
+  <label class="yr-dropzone" for="yr-csv-file" data-yr-dropzone>
+    <span class="yr-drop-title">Drop <code>activities.csv</code> (Strava) or <code>Activities.csv</code> (Garmin Connect)</span>
+    <span class="yr-drop-sub">Or click to pick a CSV file from your device. Need the file? <a href="/blog/export-strava-data-browser-guide/">3-step Strava browser export guide</a>.</span>
+    <input id="yr-csv-file" name="csvfile" type="file" accept=".csv,text/csv" />
+  </label>
+  <div class="fields yr-subfields">
+    <div><label for="yr-csv-year">Year</label>
+      <select id="yr-csv-year" name="csvYear">
+        <option value="2026" selected>2026</option>
+        <option value="2025">2025</option>
+        <option value="all">All years</option>
+      </select>
+    </div>
+    <div><label for="yr-garmin-unit">Garmin CSV units</label>
+      <select id="yr-garmin-unit" name="garminUnit">
+        <option value="km" selected>Kilometres (m climb)</option>
+        <option value="mi">Miles (ft climb)</option>
+      </select>
+    </div>
+    <div><label for="yr-csv-region">Trip map scale</label>
+      <select id="yr-csv-region" name="csvRegion">
+        <option value="india" selected>India overland routes</option>
+        <option value="global">Global overland routes</option>
+      </select>
+    </div>
+    <div><label for="yr-csv-name">Card name (optional)</label>
+      <input id="yr-csv-name" name="csvName" value="" placeholder="Your name" maxlength="32" />
+    </div>
+  </div>
+  <p class="yr-status" data-yr-status aria-live="polite">Showing a worked 2026 sample (1,142 km / 709.6 mi). Drop your CSV above or switch to Quick Totals.</p>
+</div>
+
+<div class="yr-pane" data-yr-pane="manual" hidden>
+  <div class="fields">
+    <div><label for="yr-name">Card name (optional)</label>
+      <input id="yr-name" name="runnerName" value="Your 2026" maxlength="32" />
+    </div>
+    <div><label for="yr-unit">Units</label>
+      <select id="yr-unit" name="unit">
+        <option value="km" selected>Kilometres &amp; metres</option>
+        <option value="mi">Miles &amp; feet</option>
+      </select>
+    </div>
+    <div><label for="yr-dist">2026 distance</label>
+      <input id="yr-dist" name="distance" type="number" min="1" step="0.1" value="1142" inputmode="decimal" />
+    </div>
+    <div><label for="yr-runs">Runs logged</label>
+      <input id="yr-runs" name="runs" type="number" min="1" step="1" value="148" inputmode="numeric" />
+    </div>
+    <div><label for="yr-hours">Moving hours</label>
+      <input id="yr-hours" name="hours" type="number" min="0.5" step="0.5" value="108.2" inputmode="decimal" />
+    </div>
+    <div><label for="yr-elev">Elevation gain</label>
+      <input id="yr-elev" name="elevation" type="number" min="0" step="10" value="14280" inputmode="numeric" />
+    </div>
+    <div><label for="yr-longest">Longest run</label>
+      <input id="yr-longest" name="longest" type="number" min="0" step="0.1" value="32.4" inputmode="decimal" />
+    </div>
+    <div><label for="yr-region">Trip map scale</label>
+      <select id="yr-region" name="region">
+        <option value="india" selected>India overland routes</option>
+        <option value="global">Global overland routes</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<div class="yr-preview-bar">
+  <div class="yr-style-pills" role="group" aria-label="9:16 card style">
+    <button type="button" class="yr-pill active" data-yr-style="poster">Year Poster</button>
+    <button type="button" class="yr-pill" data-yr-style="receipt">Thermal Receipt</button>
+    <button type="button" class="yr-pill" data-yr-style="climb">Everest &amp; Trip</button>
+  </div>
+  <button type="button" class="yr-download-btn" data-yr-download>Download 9:16 PNG (1080×1920)</button>
+</div>
+
+<div class="yr-stage">
+  <div class="yr-canvas-wrap">
+    <canvas data-yr-canvas width="540" height="960" aria-label="Live 9:16 running year in review card preview"></canvas>
+    <p class="yr-canvas-caption">Ready for Instagram Stories &amp; WhatsApp Status. No paywall, no upload.</p>
+  </div>
+  <div class="result" data-result aria-live="polite">
+    <p class="headline">Sample 2026 recap: 1142.0 km (709.6 mi) across 148 runs — 1.61× Mt. Everest and Delhi to Ahmedabad (940 km / 584 mi).</p>
+    <div class="table-scroll"><table>
+<caption>Worked example computed with the same formulas as Inertial Year in Motion.</caption>
+<thead><tr><th scope="col">Metric</th><th scope="col">2026 Value</th></tr></thead>
+<tbody>
+<tr><td>Total distance</td><td>1142.0 km (709.6 mi)</td></tr>
+<tr><td>Runs logged</td><td>148 runs (144 active days)</td></tr>
+<tr><td>Moving time</td><td>108h 12m</td></tr>
+<tr><td>Average pace</td><td>5:41/km (9:09/mi)</td></tr>
+<tr><td>Elevation gain</td><td>14,280 m (46,850 ft · 1.61× Mt. Everest)</td></tr>
+<tr><td>Longest run</td><td>32.4 km (20.1 mi)</td></tr>
+<tr><td>Marathon equivalents</td><td>27.1 marathons</td></tr>
+<tr><td>Overland trip match</td><td>Delhi to Ahmedabad (940 km / 584 mi)</td></tr>
+</tbody>
+</table></div>
+    <div class="table-scroll"><table>
+<caption>Sample monthly volume breakdown (replaced automatically when you drop a CSV).</caption>
+<thead><tr><th scope="col">Month</th><th scope="col">Distance (km)</th><th scope="col">Distance (mi)</th><th scope="col">Runs</th></tr></thead>
+<tbody>
+<tr><td>Jan</td><td>96.0 km</td><td>59.7 mi</td><td>13</td></tr>
+<tr><td>Feb</td><td>88.0 km</td><td>54.7 mi</td><td>11</td></tr>
+<tr><td>Mar</td><td>104.0 km</td><td>64.6 mi</td><td>13</td></tr>
+<tr><td>Apr</td><td>92.0 km</td><td>57.2 mi</td><td>12</td></tr>
+<tr><td>May</td><td>84.0 km</td><td>52.2 mi</td><td>11</td></tr>
+<tr><td>Jun</td><td>78.0 km</td><td>48.5 mi</td><td>10</td></tr>
+<tr><td>Jul</td><td>86.0 km</td><td>53.4 mi</td><td>11</td></tr>
+<tr><td>Aug</td><td>98.0 km</td><td>60.9 mi</td><td>13</td></tr>
+<tr><td>Sep</td><td>110.0 km</td><td>68.4 mi</td><td>14</td></tr>
+<tr><td>Oct</td><td>122.0 km</td><td>75.8 mi</td><td>15</td></tr>
+<tr><td>Nov</td><td>108.0 km</td><td>67.1 mi</td><td>14</td></tr>
+<tr><td>Dec</td><td>76.0 km</td><td>47.2 mi</td><td>11</td></tr>
+</tbody>
+</table></div>
+  </div>
+</div>
+</form>
+<aside id="get-inertial" class="download-box" data-platform-cta>
+  <p class="dl-eyebrow"><svg class="brand-dots" width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><circle cx="5" cy="12.5" r="3.4" fill="#CDE3DD"/><circle cx="11" cy="10.2" r="3.4" fill="#97C6BC"/><circle cx="17" cy="7.8" r="3.4" fill="#55A194"/><circle cx="23" cy="5.5" r="3.4" fill="#0E7A6C"/></svg><span>Inertial · Full 26-card Year in Motion</span></p>
+  <p class="dl-title">Unlock all 26 cards from your raw GPS files.</p>
+  <p class="dl-copy">This browser tool reads summary CSV rows. Upload your full Strava archive ZIP or link Garmin inside Inertial for the 365-day radial bloom, monthly 5K curve, true best efforts, city stamps, and a 2027 pledge.</p>
+  <div class="dl-actions">
+    <a class="dl-btn dl-ios" href="https://apps.apple.com/in/app/inertial-run/id6806580886" rel="noopener">Download for iPhone (App Store)</a>
+    <a class="dl-btn secondary dl-android" href="https://play.google.com/store/apps/details?id=com.rundev.recorder" rel="noopener">Download for Android (Google Play)</a>
+  </div>
+  <p class="dl-note"><span data-platform-note>Available for iPhone (App Store) and Android (Google Play).</span></p>
+</aside>
+<h2 id="how-this-browser-recap-works">How this browser recap works</h2>
+
+<p>This page runs pure JavaScript right in your tab. Nothing uploads to a server, and no login is needed.</p>
+
+<p>You have two ways to build your 2026 card:</p>
+
+<ol>
+<li><strong>Drop your CSV file.</strong> Pick <code>activities.csv</code> from Strava or <code>Activities.csv</code> from Garmin web. The script keeps 2026 runs only. It skips bike or gym rows and computes your monthly bars, streak, climb ratio, and trip match.</li>
+<li><strong>Type your profile totals.</strong> Open your free Strava profile. Read your four 2026 numbers (distance, runs, hours, climb) and type them in mode 2. Your 1080x1920 PNG is ready in 10 seconds with no email wait.</li>
+</ol>
+
+<p>Every pace shows both units. For example, 1,142 km (709.6 mi) in 108 hours 12 minutes averages 5:41/km (9:09/mi). Climb divides by 8,849 m (29,032 ft), the height of Mount Everest. Trip routes match the same city list inside Inertial's mobile Year in Motion deck.</p>
+
+<h2 id="browser-csv-preview-vs-full-inertial-year-in-motion">Browser CSV preview vs full Inertial Year in Motion</h2>
+
+<p>A CSV file holds one summary row per run. It has no GPS points, no split stream, no photos, and no city coords. That is why web card tools stop at basic totals.</p>
+
+<div class="table-scroll"><table>
+<thead><tr><th scope="col">What you get</th><th scope="col">Browser CSV tool (here)</th><th scope="col">Inertial app (iOS &amp; Android)</th></tr></thead>
+<tbody>
+<tr><td>Input file</td><td><code>activities.csv</code> or totals</td><td>Full Strava ZIP or Garmin sync</td></tr>
+<tr><td>Shareable 9:16 PNG cards</td><td>3 styles (Poster, Receipt, Climb)</td><td>Up to 26 keepsake cards</td></tr>
+<tr><td>365-day radial bloom</td><td>No (monthly bars only)</td><td>Yes, every run day mapped</td></tr>
+<tr><td>Monthly 5K speed curve</td><td>No (not in summary CSV)</td><td>Yes, from raw GPS streams</td></tr>
+<tr><td>True 1K / 5K / 10K / HM PRs</td><td>No</td><td>Yes, one stats engine</td></tr>
+<tr><td>City passport stamps</td><td>No</td><td>Yes, city level only</td></tr>
+<tr><td>Photo &amp; route cards</td><td>No</td><td>Yes, from archive photos</td></tr>
+<tr><td>2027 pledge challenge</td><td>No</td><td>Yes, tracked all year</td></tr>
+</tbody>
+</table></div>
+
+<p>Already pulled your Strava ZIP to grab <code>activities.csv</code>? Upload that same ZIP in Inertial. Every run lands private by default, and all 26 cards unlock at once.</p>
+
+<h2 id="how-to-grab-your-file-in-2-minutes">How to grab your file in 2 minutes</h2>
+
+<p>Need your CSV or full ZIP? Pick your platform below:</p>
+
+<ul>
+<li><strong>Strava (ZIP + <code>activities.csv</code>):</strong> Follow our <a href="/blog/export-strava-data-browser-guide/">3-step Strava browser export guide</a> at <code>strava.com/athlete/delete_your_account</code>. Open it in Safari or Chrome, not the phone app.</li>
+<li><strong>Garmin Connect (<code>Activities.csv</code>):</strong> See our <a href="/blog/garmin-connect-rundown-alternative/">Garmin Connect Rundown guide</a>. On <code>connect.garmin.com</code>, open Activities, scroll through 2026, and click Export CSV.</li>
+<li><strong>Paywall check:</strong> Read our dated <a href="/blog/strava-year-in-sport-paywall/">Strava Year in Sport 2026 paywall report</a> or compare <a href="/blog/strava-year-in-sport-alternatives/">5 Strava Year in Sport alternatives</a>.</li>
+</ul>
+<section class="faq">
+<h2 id="questions-runners-actually-ask">Questions runners actually ask</h2>
+<dl>
+<dt>Does this tool upload my Strava or Garmin CSV to a server?</dt>
+<dd>No. Your browser reads the CSV file locally inside this tab and draws the PNG card on your own device. Zero rows, distances, or dates leave your phone or computer.</dd>
+<dt>Can I make a 2026 running card without waiting for Strava to email my export?</dt>
+<dd>Yes. Tap &quot;2. Type free profile totals&quot; above and enter your 2026 distance, runs, hours, and elevation from your free Strava profile. Your 1080x1920 PNG card is ready in 10 seconds.</dd>
+<dt>How do I get activities.csv from Strava or Garmin Connect?</dt>
+<dd>On Strava, open strava.com/athlete/delete_your_account in a browser, click Request Your Archive, unzip the email download, and pick activities.csv. On Garmin Connect web, open Activities, scroll through 2026, and click Export CSV.</dd>
+<dt>Why does the Inertial app show up to 26 cards while this browser tool shows 3?</dt>
+<dd>A CSV only stores one summary row per run. Inertial reads the raw FIT and GPX stream files inside your full archive ZIP to build your 365-day radial bloom, monthly 5K speed curve, true personal bests, city passport stamps, and 2027 pledge.</dd>
+<dt>Does this work if I log runs in miles instead of kilometres?</dt>
+<dd>Yes. The table prints every distance and pace in both km and miles. Switch the Units menu to miles for manual totals or Garmin Connect US exports.</dd>
+</dl>
+</section>
+<section class="sources">
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://www.androidauthority.com/garmin-connect-rundown-behind-paywall-3621839/" rel="noopener">Android Authority: Garmin puts its Wrapped-style Connect Rundown behind a paywall (3 December 2025)</a> <span class="kind">reference</span></li>
+<li><a href="https://support.strava.com/en-us/articles/15401959-how-do-i-view-my-year-in-sport" rel="noopener">Strava Help Center: How Do I View My Year in Sport? (accessed 16 December 2026)</a> <span class="kind">vendor</span></li>
+<li><a href="https://support.strava.com/en-us/articles/15401919-how-do-i-export-my-strava-data" rel="noopener">Strava Help Center: How Do I Export My Strava Data? (14 September 2026)</a> <span class="kind">vendor</span></li>
+</ul>
+</section>
+<section class="changelog">
+<h2 id="changelog">Changelog</h2>
+<ul>
+<li><time datetime="2026-12-16">16 December 2026</time> — First published with local Strava and Garmin CSV parsing, 10-second manual totals mode, and downloadable 1080x1920 keepsake PNG cards.</li>
+</ul>
+</section>
+<section class="related">
+<h2 id="glossary-links">In the glossary</h2>
+<ul>
+<li><a href="/glossary/best-efforts/">Best efforts</a></li>
+<li><a href="/glossary/moving-vs-elapsed-time/">Moving time and elapsed time</a></li>
+<li><a href="/glossary/gps-accuracy/">GPS accuracy</a></li>
+</ul>
+</section>
+<section class="related">
+<h2 id="related">Related</h2>
+<ul>
+<li><a href="/blog/strava-year-in-sport-paywall/">Strava's Year in Sport is paywalled. How to see your 2026 stats</a></li>
+<li><a href="/blog/strava-year-in-sport-alternatives/">5 best Strava Year in Sport alternatives for runners in 2026</a></li>
+<li><a href="/blog/export-strava-data-browser-guide/">How to export your Strava data in a browser (2026 guide)</a></li>
+<li><a href="/blog/garmin-connect-rundown-alternative/">Garmin Connect Rundown paywalled? Best 2026 alternative for runners</a></li>
+<li><a href="/blog/apple-watch-running-year-in-review/">Apple Watch running year in review (2026): how to build your recap</a></li>
+</ul>
+</section>
+<aside class="authorbox">
+<div>
+<p><strong><a href="/about/#parth">Parth Dixit</a></strong> — Co-founder, Inertial</p>
+<p>Co-founds Inertial with Aryan Dixit, and writes the method pages so you can check the maths.</p>
+</div>
+</aside>
+</article>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <nav aria-label="Site"><a href="/blog/">Articles</a><a href="/clubs/">Run Clubs</a><a href="/glossary/">Glossary</a><a href="/tools/">Tools</a><a href="/pace/">Pace</a><a href="/method/">Method</a><a href="/about/">About</a><a href="/">Inertial App</a></nav>
+        <p>
+          In Motion is written by the people who build
+          <a href="/">Inertial</a>. No ads, no affiliate links,
+          nothing gated. Every number here carries a source or a stated method.
+        </p>
+      </div>
+    </footer>
+    <script src="/config.js"></script>
+    <script defer src="/telemetry.js"></script>
+    <script defer src="/assets/download-cta.js"></script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 430" role="img" aria-labelledby="alt-title alt-desc">
+  <title id="alt-title">2026 Running Year in Review Options Compared</title>
+  <desc id="alt-desc">Four-column visual comparison of Strava Year in Sport, Garmin Connect Rundown, browser-only card generators, and Inertial Year in Motion across subscription gate, number of cards, permanence, privacy, and multi-year history.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .card { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .hi { fill: #f0fdf9; stroke: #0e7a6c; stroke-width: 1.8; }
+      .kicker { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #0b5f54; }
+      .h1 { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #14181c; }
+      .col-h { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #14181c; }
+      .sub { font-family: ui-monospace, Menlo, monospace; font-size: 10.5px; fill: #525b65; }
+      .row-k { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; fill: #64748b; }
+      .row-v { font-family: system-ui, sans-serif; font-size: 11.5px; fill: #14181c; }
+      .good { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11.5px; font-weight: 700; fill: #0b5f54; }
+      .sep { stroke: #e5e5df; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="840" height="430" rx="16" class="bg" />
+  <text x="24" y="36" class="kicker">2026 YEAR IN REVIEW LANDSCAPE · DECEMBER 2026</text>
+  <text x="24" y="58" class="h1">How the four main ways to see your 2026 running stats compare</text>
+
+  <!-- Col 1: Strava Year in Sport -->
+  <rect x="24" y="76" width="190" height="332" rx="14" class="card" />
+  <text x="40" y="104" class="col-h">Strava Year in Sport</text>
+  <text x="40" y="120" class="sub">$79.99 / ₹2,499 yr</text>
+  <line x1="40" y1="132" x2="198" y2="132" class="sep" />
+  <text x="40" y="152" class="row-k">ACCESS</text>
+  <text x="40" y="168" class="row-v">Paid tier (Dec 2025–26)</text>
+  <text x="40" y="196" class="row-k">AVAILABILITY</text>
+  <text x="40" y="212" class="row-v">Seasonal (Dec–Jan only)</text>
+  <text x="40" y="240" class="row-k">DEPTH</text>
+  <text x="40" y="256" class="row-v">Summary deck, app only</text>
+  <text x="40" y="284" class="row-k">MULTI-YEAR</text>
+  <text x="40" y="300" class="row-v">Year-over-year toggle</text>
+  <text x="40" y="328" class="row-k">PRIVACY</text>
+  <text x="40" y="344" class="row-v">Opt-in privacy zones</text>
+  <text x="40" y="372" class="row-k">BEST FOR</text>
+  <text x="40" y="388" class="row-v">Existing paid subscribers</text>
+
+  <!-- Col 2: Garmin Connect Rundown -->
+  <rect x="224" y="76" width="190" height="332" rx="14" class="card" />
+  <text x="240" y="104" class="col-h">Garmin Rundown</text>
+  <text x="240" y="120" class="sub">Connect+ ($69.99/yr)</text>
+  <line x1="240" y1="132" x2="398" y2="132" class="sep" />
+  <text x="240" y="152" class="row-k">ACCESS</text>
+  <text x="240" y="168" class="row-v">Paid Connect+ add-on</text>
+  <text x="240" y="196" class="row-k">AVAILABILITY</text>
+  <text x="240" y="212" class="row-v">Annual seasonal release</text>
+  <text x="240" y="240" class="row-k">DEPTH</text>
+  <text x="240" y="256" class="row-v">Steps, sleep, watch totals</text>
+  <text x="240" y="284" class="row-k">MULTI-YEAR</text>
+  <text x="240" y="300" class="row-v">Single-year focus</text>
+  <text x="240" y="328" class="row-k">PRIVACY</text>
+  <text x="240" y="344" class="row-v">Private watch ecosystem</text>
+  <text x="240" y="372" class="row-k">BEST FOR</text>
+  <text x="240" y="388" class="row-v">Garmin Connect+ payers</text>
+
+  <!-- Col 3: Browser Card Tools -->
+  <rect x="424" y="76" width="190" height="332" rx="14" class="card" />
+  <text x="440" y="104" class="col-h">Web Card Makers</text>
+  <text x="440" y="120" class="sub">Free / paid prints</text>
+  <line x1="440" y1="132" x2="598" y2="132" class="sep" />
+  <text x="440" y="152" class="row-k">ACCESS</text>
+  <text x="440" y="168" class="row-v">ZIP upload in browser</text>
+  <text x="440" y="196" class="row-k">AVAILABILITY</text>
+  <text x="440" y="212" class="row-v">One-off session only</text>
+  <text x="440" y="240" class="row-k">DEPTH</text>
+  <text x="440" y="256" class="row-v">5–7 static stat cards</text>
+  <text x="440" y="284" class="row-k">MULTI-YEAR</text>
+  <text x="440" y="300" class="row-v">Usually single year</text>
+  <text x="440" y="328" class="row-k">PRIVACY</text>
+  <text x="440" y="344" class="row-v">Client-side (varies)</text>
+  <text x="440" y="372" class="row-k">BEST FOR</text>
+  <text x="440" y="388" class="row-v">Quick single graphic</text>
+
+  <!-- Col 4: Inertial Year in Motion (Highlighted) -->
+  <rect x="624" y="76" width="192" height="332" rx="14" class="hi" />
+  <rect x="640" y="64" width="116" height="22" rx="999" fill="#0e7a6c" />
+  <text x="652" y="79" font-family="Space Grotesk, sans-serif" font-size="10" font-weight="700" fill="#ffffff">BUILT FOR RUNNERS</text>
+  <text x="640" y="106" class="col-h" fill="#0b5f54">Inertial Year in Motion</text>
+  <text x="640" y="122" class="sub" fill="#0b5f54">No Dec paywall · 0 ads</text>
+  <line x1="640" y1="134" x2="800" y2="134" stroke="#bde5dc" stroke-width="1" />
+  <text x="640" y="152" class="row-k" fill="#0b5f54">ACCESS</text>
+  <text x="640" y="168" class="good">Included in the app</text>
+  <text x="640" y="196" class="row-k" fill="#0b5f54">AVAILABILITY</text>
+  <text x="640" y="212" class="good">Dec 1–Jan 31 · stats stay</text>
+  <text x="640" y="240" class="row-k" fill="#0b5f54">DEPTH</text>
+  <text x="640" y="256" class="good">Up to 26 interactive cards</text>
+  <text x="640" y="284" class="row-k" fill="#0b5f54">MULTI-YEAR</text>
+  <text x="640" y="300" class="good">Full archive + 2027 pledge</text>
+  <text x="640" y="328" class="row-k" fill="#0b5f54">PRIVACY</text>
+  <text x="640" y="344" class="good">Private default · 200 m zone</text>
+  <text x="640" y="372" class="row-k" fill="#0b5f54">BEST FOR</text>
+  <text x="640" y="388" class="good">Runners owning their data</text>
+</svg>

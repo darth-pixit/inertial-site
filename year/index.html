@@ -1,0 +1,355 @@
+<!doctype html>
+<!--
+  inertial.run/year — the indexed Year in Motion 2026 landing hub and where
+  the "Check yours" card in a shared Year in Motion lands. Mobile visitors get
+  instant above-the-fold App Store / Google Play CTAs plus a link to the free
+  browser CSV previewer; crawlers get complete copy, JSON-LD, and FAQs.
+-->
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Year in Motion 2026: Running Recap · Inertial</title>
+    <meta
+      name="description"
+      content="Skip Strava's $79.99 paywall. Turn your 2026 Strava or Garmin runs into up to 26 Year in Motion story cards, or try the free browser generator now."
+    />
+    <meta property="og:title" content="Year in Motion 2026: Running Recap · Inertial" />
+    <meta
+      property="og:description"
+      content="Your 2026 running story in up to 26 keepsake cards. Bring your Strava archive ZIP or Garmin runs over on iOS and Android."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://inertial.run/year/" />
+    <meta property="og:site_name" content="Inertial" />
+    <meta property="og:image" content="https://inertial.run/social/inertial.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Inertial Year in Motion 2026: 26 running keepsake cards."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://inertial.run/year/" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#0b0f14" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Newsreader:ital,wght@1,400&display=swap"
+    />
+    <script src="/config.js"></script>
+    <script src="/telemetry.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Inertial — Year in Motion 2026",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "iOS, Android",
+        "url": "https://inertial.run/year/",
+        "downloadUrl": [
+          "https://apps.apple.com/in/app/inertial-run/id6806580886",
+          "https://play.google.com/store/apps/details?id=com.rundev.recorder"
+        ],
+        "description": "Running app and 2026 Year in Motion recap: bring your Strava archive ZIP or Garmin runs over for up to 26 keepsake story cards, accurate GPS recording, and training analytics with zero ads.",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://inertial.run/#organization",
+          "name": "Inertial",
+          "url": "https://inertial.run"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I see my 2026 running year in review without paying for Strava?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Export your free Strava archive ZIP at strava.com/athlete/delete_your_account in a browser, then upload that ZIP into Inertial on iPhone or Android. Your runs land private by default and open up to 26 Year in Motion 2026 cards. You can also preview 3 cards instantly in your browser at inertial.run/tools/year-in-review/."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Year in Motion work with Garmin watches?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Link native Garmin Connect sync inside Inertial for new runs, and upload your 2026 history via your Strava archive ZIP or zipped Garmin FIT files to unlock your full 2026 recap without paying for Connect+."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will importing my Strava archive make my runs public?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every imported run in Inertial lands private by default, 200 m privacy zones hide home start and finish points, and only you decide which 9:16 cards to save or share."
+            }
+          }
+        ]
+      }
+    </script>
+    <style>
+      :root {
+        --night: #0b0f14;
+        --panel: rgba(245, 247, 246, 0.05);
+        --ink: #f5f7f6;
+        --teal: #0e7a6c;
+        --bright: #2dd4bf;
+        --dim: rgba(245, 247, 246, 0.74);
+        --line: rgba(245, 247, 246, 0.16);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 36px 20px 56px;
+        background: radial-gradient(120% 80% at 50% 0%, #0f2f2b 0%, var(--night) 60%);
+        color: var(--ink);
+        font:
+          16px/1.55 'Space Grotesk',
+          system-ui,
+          sans-serif;
+      }
+      main {
+        width: 100%;
+        max-width: 520px;
+        display: grid;
+        gap: 24px;
+      }
+      .kicker {
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--bright);
+        font-weight: 700;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(42px, 12vw, 60px);
+        line-height: 1.02;
+        letter-spacing: -0.04em;
+      }
+      h2 {
+        margin: 0 0 10px;
+        font-size: 20px;
+        letter-spacing: -0.02em;
+      }
+      .lede {
+        margin: 0;
+        font:
+          italic 400 22px/1.32 'Newsreader',
+          Georgia,
+          serif;
+        color: var(--dim);
+      }
+      ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 10px;
+        color: var(--dim);
+      }
+      li::before {
+        content: '';
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        margin-right: 10px;
+        border-radius: 50%;
+        background: var(--bright);
+      }
+      .stores {
+        display: grid;
+        gap: 12px;
+      }
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 56px;
+        border-radius: 999px;
+        padding: 0 24px;
+        font-weight: 700;
+        font-size: 17px;
+        text-decoration: none;
+        border: 1.5px solid var(--line);
+        color: var(--ink);
+      }
+      .btn.primary {
+        background: var(--bright);
+        border-color: var(--bright);
+        color: var(--night);
+        order: -1;
+      }
+      .btn.ghost {
+        background: var(--panel);
+        border-color: rgba(45, 212, 191, 0.38);
+        color: var(--bright);
+        font-size: 15px;
+        min-height: 48px;
+      }
+      .btn:focus-visible {
+        outline: 3px solid var(--ink);
+        outline-offset: 3px;
+      }
+      .preview-strip {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .preview-strip img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+      }
+      .card-panel {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 18px 20px;
+      }
+      dl {
+        margin: 0;
+        display: grid;
+        gap: 14px;
+      }
+      dt {
+        font-weight: 700;
+        font-size: 15px;
+        color: var(--ink);
+      }
+      dd {
+        margin: 4px 0 0;
+        font-size: 14.5px;
+        color: var(--dim);
+      }
+      .links-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+        font-size: 14px;
+        color: var(--dim);
+      }
+      a.quiet {
+        color: var(--ink);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="kicker">Year in Motion · 2026</div>
+      <h1>Check your year.</h1>
+      <p class="lede">
+        Up to 26 keepsake cards from your real 2026 runs — no Strava or Connect+ paywall.
+      </p>
+      <div class="preview-strip">
+        <img
+          src="/assets/recap/distance.png"
+          alt="365-day radial distance bloom"
+          width="780"
+          height="1388"
+        />
+        <img
+          src="/assets/recap/year-poster.png"
+          alt="2026 Year Poster summary card"
+          width="780"
+          height="1388"
+        />
+        <img
+          src="/assets/recap/receipt.png"
+          alt="Itemised yearly running receipt"
+          width="780"
+          height="1388"
+        />
+      </div>
+      <ul>
+        <li>Your total distance as a 365-day bloom and an overland trip</li>
+        <li>Monthly 5K speed curve, climb vs Everest, city stamps, and runner bib</li>
+        <li>Crisp 1080×1920 cards for WhatsApp Status and Instagram Stories</li>
+        <li>Full Strava archive ZIP import and native Garmin sync — private by default</li>
+      </ul>
+      <div class="stores">
+        <a class="btn" id="ios" href="https://apps.apple.com/in/app/inertial-run/id6806580886"
+          >Get it on the App Store</a
+        >
+        <a
+          class="btn"
+          id="android"
+          href="https://play.google.com/store/apps/details?id=com.rundev.recorder"
+          >Get it on Google Play</a
+        >
+      </div>
+      <a class="btn ghost" href="/tools/year-in-review/"
+        >On desktop? Try the free browser CSV generator first →</a
+      >
+      <section class="card-panel" aria-labelledby="year-faq-heading">
+        <h2 id="year-faq-heading">Common questions</h2>
+        <dl>
+          <div>
+            <dt>How do I see my 2026 running year in review without paying for Strava?</dt>
+            <dd>
+              Export your free Strava archive ZIP at
+              <code>strava.com/athlete/delete_your_account</code> in a browser, then upload that ZIP
+              into Inertial on iPhone or Android. You can also build 3 instant preview cards locally
+              in the <a class="quiet" href="/tools/year-in-review/">browser recap generator</a>.
+            </dd>
+          </div>
+          <div>
+            <dt>Does Year in Motion work with Garmin watches?</dt>
+            <dd>
+              Yes. Link native Garmin Connect sync inside Inertial for new runs, and upload your
+              2026 history via your Strava ZIP or zipped Garmin FIT files without paying for
+              Connect+.
+            </dd>
+          </div>
+          <div>
+            <dt>Will importing my Strava archive make my runs public?</dt>
+            <dd>
+              No. Every imported run in Inertial lands private by default, 200 m privacy zones hide
+              home start and finish points, and only you choose which cards to share.
+            </dd>
+          </div>
+        </dl>
+      </section>
+      <nav class="links-row" aria-label="Year in Motion guides">
+        <a class="quiet" href="/blog/export-strava-data-browser-guide/"
+          >3-step Strava export guide</a
+        >
+        ·
+        <a class="quiet" href="/blog/strava-year-in-sport-not-showing/"
+          >Year in Sport not showing?</a
+        >
+        ·
+        <a class="quiet" href="/blog/strava-year-in-sport-alternatives/">Compare 5 alternatives</a>
+        ·
+        <a class="quiet" href="/blog/garmin-connect-rundown-alternative/">Garmin Rundown guide</a> ·
+        <a class="quiet" href="/">About Inertial</a>
+      </nav>
+    </main>
+    <script>
+      // Highlight the store this device can use; both stay on the page.
+      var ua = navigator.userAgent || '';
+      var android = /Android/i.test(ua);
+      (android ? document.getElementById('android') : document.getElementById('ios')).classList.add(
+        'primary',
+      );
+      // Pageviews and store clicks are tracked by /telemetry.js on its own.
+    </script>
+  </body>
+</html>

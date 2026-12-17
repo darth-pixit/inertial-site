@@ -1,0 +1,4194 @@
+{
+  "generatedAt": "2026-12-16",
+  "citiesCount": 25,
+  "clubsCount": 104,
+  "cities": [
+    {
+      "slug": "sydney",
+      "name": "Sydney",
+      "aliases": [
+        "NSW"
+      ],
+      "country": "australia",
+      "countryName": "Australia",
+      "lat": -33.8688,
+      "lng": 151.2093,
+      "path": "/clubs/australia/sydney/",
+      "clubsCount": 5
+    },
+    {
+      "slug": "melbourne",
+      "name": "Melbourne",
+      "aliases": [
+        "VIC",
+        "Naarm"
+      ],
+      "country": "australia",
+      "countryName": "Australia",
+      "lat": -37.8136,
+      "lng": 144.9631,
+      "path": "/clubs/australia/melbourne/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "singapore",
+      "name": "Singapore",
+      "aliases": [
+        "SG"
+      ],
+      "country": "singapore",
+      "countryName": "Singapore",
+      "lat": 1.3521,
+      "lng": 103.8198,
+      "path": "/clubs/singapore/singapore/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "dubai",
+      "name": "Dubai",
+      "aliases": [
+        "DXB"
+      ],
+      "country": "uae",
+      "countryName": "United Arab Emirates",
+      "lat": 25.2048,
+      "lng": 55.2708,
+      "path": "/clubs/uae/dubai/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "tokyo",
+      "name": "Tokyo",
+      "aliases": [
+        "Shibuya",
+        "Yoyogi"
+      ],
+      "country": "japan",
+      "countryName": "Japan",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "path": "/clubs/japan/tokyo/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "london",
+      "name": "London",
+      "aliases": [
+        "Greater London"
+      ],
+      "country": "united-kingdom",
+      "countryName": "United Kingdom",
+      "lat": 51.5072,
+      "lng": -0.1276,
+      "path": "/clubs/united-kingdom/london/",
+      "clubsCount": 5
+    },
+    {
+      "slug": "berlin",
+      "name": "Berlin",
+      "aliases": [
+        "Berlin-Mitte",
+        "Kreuzberg",
+        "Neukoelln"
+      ],
+      "country": "germany",
+      "countryName": "Germany",
+      "lat": 52.52,
+      "lng": 13.405,
+      "path": "/clubs/germany/berlin/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "bengaluru",
+      "name": "Bengaluru",
+      "aliases": [
+        "Bangalore"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "path": "/clubs/india/bengaluru/",
+      "clubsCount": 5
+    },
+    {
+      "slug": "mumbai",
+      "name": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "path": "/clubs/india/mumbai/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "delhi-ncr",
+      "name": "Delhi NCR",
+      "aliases": [
+        "Delhi",
+        "New Delhi",
+        "Gurugram",
+        "Gurgaon",
+        "Noida"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "path": "/clubs/india/delhi-ncr/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "hyderabad",
+      "name": "Hyderabad",
+      "aliases": [
+        "Secunderabad"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "path": "/clubs/india/hyderabad/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "pune",
+      "name": "Pune",
+      "aliases": [
+        "Poona"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "path": "/clubs/india/pune/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "chennai",
+      "name": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "path": "/clubs/india/chennai/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "kolkata",
+      "name": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "path": "/clubs/india/kolkata/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "ahmedabad",
+      "name": "Ahmedabad",
+      "aliases": [
+        "Amdavad"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 23.0225,
+      "lng": 72.5714,
+      "path": "/clubs/india/ahmedabad/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "chandigarh",
+      "name": "Chandigarh",
+      "aliases": [
+        "Tricity",
+        "Mohali",
+        "Panchkula"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 30.7333,
+      "lng": 76.7794,
+      "path": "/clubs/india/chandigarh/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "jaipur",
+      "name": "Jaipur",
+      "aliases": [
+        "Pink City"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 26.9124,
+      "lng": 75.7873,
+      "path": "/clubs/india/jaipur/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "kochi",
+      "name": "Kochi",
+      "aliases": [
+        "Cochin",
+        "Ernakulam"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 9.9312,
+      "lng": 76.2673,
+      "path": "/clubs/india/kochi/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "goa",
+      "name": "Goa",
+      "aliases": [
+        "Panjim",
+        "Panaji",
+        "Margao",
+        "Anjuna",
+        "Vasco"
+      ],
+      "country": "india",
+      "countryName": "India",
+      "lat": 15.4909,
+      "lng": 73.8278,
+      "path": "/clubs/india/goa/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "new-york",
+      "name": "New York",
+      "aliases": [
+        "NYC",
+        "New York City",
+        "Brooklyn",
+        "Manhattan"
+      ],
+      "country": "united-states",
+      "countryName": "United States",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "path": "/clubs/united-states/new-york/",
+      "clubsCount": 5
+    },
+    {
+      "slug": "san-francisco",
+      "name": "San Francisco",
+      "aliases": [
+        "SF",
+        "Bay Area"
+      ],
+      "country": "united-states",
+      "countryName": "United States",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "path": "/clubs/united-states/san-francisco/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "chicago",
+      "name": "Chicago",
+      "aliases": [
+        "Chi-Town"
+      ],
+      "country": "united-states",
+      "countryName": "United States",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "path": "/clubs/united-states/chicago/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "los-angeles",
+      "name": "Los Angeles",
+      "aliases": [
+        "LA",
+        "Venice",
+        "Santa Monica",
+        "Silver Lake"
+      ],
+      "country": "united-states",
+      "countryName": "United States",
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "path": "/clubs/united-states/los-angeles/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "austin",
+      "name": "Austin",
+      "aliases": [
+        "ATX"
+      ],
+      "country": "united-states",
+      "countryName": "United States",
+      "lat": 30.2672,
+      "lng": -97.7431,
+      "path": "/clubs/united-states/austin/",
+      "clubsCount": 4
+    },
+    {
+      "slug": "toronto",
+      "name": "Toronto",
+      "aliases": [
+        "GTA",
+        "The Six"
+      ],
+      "country": "canada",
+      "countryName": "Canada",
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "path": "/clubs/canada/toronto/",
+      "clubsCount": 4
+    }
+  ],
+  "clubs": [
+    {
+      "slug": "sydney-striders",
+      "name": "Sydney Striders",
+      "city": "sydney",
+      "cityName": "Sydney",
+      "country": "australia",
+      "neighborhood": "North Shore, City & Centennial Park",
+      "scheduleText": "Sun · 6:30 AM",
+      "meetingPoint": "Centennial Park & North Shore",
+      "meetingSpots": [
+        {
+          "label": "Centennial Park, Sydney",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Centennial%20Park%2C%20Sydney%2C%20NSW%2C%20Australia"
+        },
+        {
+          "label": "North Sydney (North Shore groups)",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=North%20Sydney%2C%20NSW%2C%20Australia"
+        }
+      ],
+      "meetingNote": "Multiple weekend start groups across Centennial Park and North Shore — check the club website for your pack.",
+      "distancesKm": [
+        8,
+        15,
+        25
+      ],
+      "minSecPerKm": 265,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "social",
+        "dawn",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://sydneystriders.org.au/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/australia/sydney/sydney-striders/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "coogee-run-club-sydney",
+      "name": "Coogee Run Club",
+      "city": "sydney",
+      "cityName": "Sydney",
+      "country": "australia",
+      "neighborhood": "Coogee & Eastern Beaches",
+      "scheduleText": "Sat · 6:30 AM",
+      "meetingPoint": "Coogee Beach Promenade",
+      "meetingSpots": [
+        {
+          "label": "Coogee Beach Promenade",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Coogee%20Beach%20Promenade%2C%20Sydney%2C%20Australia"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 310,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "trail",
+        "coffee",
+        "social",
+        "beginners",
+        "dawn",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/coogeerunclub/",
+      "profileUrl": "https://inertial.run/clubs/australia/sydney/coogee-run-club-sydney/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "midnight-runners-sydney",
+      "name": "Midnight Runners Sydney",
+      "city": "sydney",
+      "cityName": "Sydney",
+      "country": "australia",
+      "neighborhood": "CBD & Circular Quay",
+      "scheduleText": "Tue · 6:30 PM",
+      "meetingPoint": "Circular Quay & Sydney CBD partner venues",
+      "meetingSpots": [],
+      "meetingNote": "Partner venue rotates around Circular Quay and the CBD — exact start pin is confirmed after RSVP on the website.",
+      "distancesKm": [
+        10
+      ],
+      "minSecPerKm": 310,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "music",
+        "social",
+        "brewery",
+        "beginners",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.midnightrunners.com/cities/sydney?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/australia/sydney/midnight-runners-sydney/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "sydney-frontrunners",
+      "name": "Sydney Frontrunners",
+      "city": "sydney",
+      "cityName": "Sydney",
+      "country": "australia",
+      "neighborhood": "Centennial Park & Inner West",
+      "scheduleText": "Sat · 8:00 AM",
+      "meetingPoint": "Centennial Park — Paddington Gates",
+      "meetingSpots": [
+        {
+          "label": "Centennial Park — Paddington Gates",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paddington%20Gates%2C%20Centennial%20Park%2C%20Sydney%2C%20NSW%2C%20Australia"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 510,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "coffee",
+        "social",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.sydneyfrontrunners.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/australia/sydney/sydney-frontrunners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "st-peters-parkrun-sydney",
+      "name": "St Peters parkrun",
+      "city": "sydney",
+      "cityName": "Sydney",
+      "country": "australia",
+      "neighborhood": "Sydney Park, Inner West",
+      "scheduleText": "Sat · 8:00 AM",
+      "meetingPoint": "Sydney Park, St Peters",
+      "meetingSpots": [
+        {
+          "label": "Sydney Park, St Peters",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sydney%20Park%2C%20St%20Peters%2C%20Australia"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 220,
+      "maxSecPerKm": 600,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "dog",
+        "coffee",
+        "free",
+        "dropin"
+      ],
+      "channel": "parkrun",
+      "url": "https://www.parkrun.com.au/stpeters/",
+      "profileUrl": "https://inertial.run/clubs/australia/sydney/st-peters-parkrun-sydney/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "melbourne-midday-milers",
+      "name": "Melbourne Midday Milers",
+      "city": "melbourne",
+      "cityName": "Melbourne",
+      "country": "australia",
+      "neighborhood": "The Tan Track & CBD",
+      "scheduleText": "Tue & Thu · 12:30 PM",
+      "meetingPoint": "Pillars of Wisdom, The Tan Track",
+      "meetingSpots": [
+        {
+          "label": "Pillars of Wisdom, The Tan Track",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pillars%20of%20Wisdom%2C%20The%20Tan%20Track%2C%20Melbourne%2C%20VIC%2C%20Australia"
+        }
+      ],
+      "distancesKm": [
+        6,
+        10
+      ],
+      "minSecPerKm": 250,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "track",
+        "marathon",
+        "beginners",
+        "social",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.middaymilers.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/australia/melbourne/melbourne-midday-milers/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "albert-melbourne-parkrun",
+      "name": "Albert Melbourne parkrun",
+      "city": "melbourne",
+      "cityName": "Melbourne",
+      "country": "australia",
+      "neighborhood": "Albert Park Lake",
+      "scheduleText": "Sat · 8:00 AM",
+      "meetingPoint": "Coot Picnic Area, Albert Park Lake",
+      "meetingSpots": [
+        {
+          "label": "Coot Picnic Area, Albert Park Lake",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Coot%20Picnic%20Area%2C%20Albert%20Park%20Lake%2C%20Melbourne%2C%20Australia"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 215,
+      "maxSecPerKm": 600,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "coffee",
+        "social",
+        "dog",
+        "free",
+        "dropin"
+      ],
+      "channel": "parkrun",
+      "url": "https://www.parkrun.com.au/albertmelbourne/",
+      "profileUrl": "https://inertial.run/clubs/australia/melbourne/albert-melbourne-parkrun/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "melbourne-frontrunners",
+      "name": "Melbourne Frontrunners",
+      "city": "melbourne",
+      "cityName": "Melbourne",
+      "country": "australia",
+      "neighborhood": "The Tan & Inner Melbourne",
+      "scheduleText": "Sat · 9:00 AM & Wed · 6:30 PM",
+      "meetingPoint": "Pillars of Wisdom, The Tan Track",
+      "meetingSpots": [
+        {
+          "label": "Pillars of Wisdom, The Tan Track",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pillars%20of%20Wisdom%2C%20The%20Tan%20Track%2C%20Melbourne%2C%20VIC%2C%20Australia"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 280,
+      "maxSecPerKm": 510,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "coffee",
+        "social",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.melbournefrontrunners.org.au/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/australia/melbourne/melbourne-frontrunners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "crosbie-crew-melbourne",
+      "name": "Crosbie Crew",
+      "city": "melbourne",
+      "cityName": "Melbourne",
+      "country": "australia",
+      "neighborhood": "The Tan & Olympic Park",
+      "scheduleText": "Tue & Thu · 6:00 AM · Sat · 7:00 AM",
+      "meetingPoint": "The Tan Track & Royal Botanic Gardens",
+      "meetingSpots": [
+        {
+          "label": "The Tan Track, Melbourne",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Tan%20Track%2C%20Melbourne%2C%20VIC%2C%20Australia"
+        },
+        {
+          "label": "Royal Botanic Gardens Victoria",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Royal%20Botanic%20Gardens%20Victoria%2C%20Melbourne%2C%20VIC%2C%20Australia"
+        }
+      ],
+      "distancesKm": [
+        6,
+        12,
+        20
+      ],
+      "minSecPerKm": 265,
+      "maxSecPerKm": 440,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "coffee",
+        "social",
+        "beginners",
+        "dawn",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.crosbiecrew.net/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/australia/melbourne/crosbie-crew-melbourne/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "east-coast-park-parkrun-singapore",
+      "name": "East Coast Park parkrun",
+      "city": "singapore",
+      "cityName": "Singapore",
+      "country": "singapore",
+      "neighborhood": "East Coast Park",
+      "scheduleText": "Sat · 7:30 AM",
+      "meetingPoint": "East Coast Park, Car Park B1",
+      "meetingSpots": [
+        {
+          "label": "East Coast Park, Car Park B1",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=East%20Coast%20Park%20Car%20Park%20B1%2C%20Singapore"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 225,
+      "maxSecPerKm": 600,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "coffee",
+        "social",
+        "free",
+        "dropin"
+      ],
+      "channel": "parkrun",
+      "url": "https://www.parkrun.sg/eastcoastpark/",
+      "profileUrl": "https://inertial.run/clubs/singapore/singapore/east-coast-park-parkrun-singapore/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "macritchie-runners-25-singapore",
+      "name": "MacRitchie Runners 25",
+      "city": "singapore",
+      "cityName": "Singapore",
+      "country": "singapore",
+      "neighborhood": "MacRitchie Reservoir",
+      "scheduleText": "Sun · 7:00 AM & Tue · 7:00 PM",
+      "meetingPoint": "MacRitchie Reservoir Park",
+      "meetingSpots": [
+        {
+          "label": "MacRitchie Reservoir Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MacRitchie%20Reservoir%20Park%2C%20Singapore"
+        }
+      ],
+      "distancesKm": [
+        10,
+        15,
+        25
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 450,
+      "cost": "paid",
+      "tags": [
+        "trail",
+        "marathon",
+        "track",
+        "dawn",
+        "social"
+      ],
+      "channel": "Website",
+      "url": "https://mr25.org.sg/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/singapore/singapore/macritchie-runners-25-singapore/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "running-department-singapore",
+      "name": "Running Department",
+      "city": "singapore",
+      "cityName": "Singapore",
+      "country": "singapore",
+      "neighborhood": "Marina Bay & Kallang",
+      "scheduleText": "Wed · 7:00 PM",
+      "meetingPoint": "Marina Bay & National Stadium",
+      "meetingSpots": [
+        {
+          "label": "Marina Bay Promenade",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marina%20Bay%20Promenade%2C%20Singapore"
+        },
+        {
+          "label": "National Stadium, Kallang",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=National%20Stadium%2C%20Kallang%2C%20Singapore"
+        }
+      ],
+      "meetingNote": "Weekly meeting pin is posted on their website and Instagram.",
+      "distancesKm": [
+        5,
+        8,
+        10
+      ],
+      "minSecPerKm": 290,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "marathon",
+        "social",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.runningdept.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/singapore/singapore/running-department-singapore/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "fast-and-free-run-club-singapore",
+      "name": "Fast and Free Running Club",
+      "city": "singapore",
+      "cityName": "Singapore",
+      "country": "singapore",
+      "neighborhood": "Marina Bay & Bugis",
+      "scheduleText": "Tue · 7:15 PM",
+      "meetingPoint": "Marina Bay Promenade & Central Singapore",
+      "meetingSpots": [
+        {
+          "label": "Marina Bay Promenade",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marina%20Bay%20Promenade%2C%20Singapore"
+        },
+        {
+          "label": "Bugis, Singapore",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bugis%2C%20Singapore"
+        }
+      ],
+      "meetingNote": "Start point rotates around Marina Bay and Bugis — check Instagram before heading out.",
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 475,
+      "cost": "free",
+      "tags": [
+        "social",
+        "coffee",
+        "beginners",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/fastandfreerunclub/",
+      "profileUrl": "https://inertial.run/clubs/singapore/singapore/fast-and-free-run-club-singapore/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "dubai-creek-striders",
+      "name": "Dubai Creek Striders",
+      "city": "dubai",
+      "cityName": "Dubai",
+      "country": "uae",
+      "neighborhood": "Dubai Creek, Safa Park & Zabeel Park",
+      "scheduleText": "Sun · 6:30 PM · Tue · 6:30 PM · Fri · 6:30 AM",
+      "meetingPoint": "Novotel World Trade Centre, Safa Park & Zabeel Park",
+      "meetingSpots": [
+        {
+          "label": "Novotel World Trade Centre Dubai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Novotel%20World%20Trade%20Centre%2C%20Dubai%2C%20UAE"
+        },
+        {
+          "label": "Safa Park, Dubai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Safa%20Park%2C%20Dubai%2C%20UAE"
+        },
+        {
+          "label": "Zabeel Park, Dubai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zabeel%20Park%2C%20Dubai%2C%20UAE"
+        }
+      ],
+      "meetingNote": "Start venue varies by day and season — confirm the weekly schedule on their website.",
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 270,
+      "maxSecPerKm": 460,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "track",
+        "social",
+        "dawn",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://dubaicreekstriders.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/uae/dubai/dubai-creek-striders/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "desert-road-runners-dubai",
+      "name": "Desert Road Runners",
+      "city": "dubai",
+      "cityName": "Dubai",
+      "country": "uae",
+      "neighborhood": "Jumeirah & Kite Beach",
+      "scheduleText": "Sat · 6:00 AM",
+      "meetingPoint": "Kite Beach & Jumeirah Beach Track",
+      "meetingSpots": [
+        {
+          "label": "Kite Beach, Dubai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kite%20Beach%2C%20Dubai%2C%20UAE"
+        },
+        {
+          "label": "Jumeirah Beach Running Track",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jumeirah%20Beach%20Running%20Track%2C%20Dubai%2C%20UAE"
+        }
+      ],
+      "distancesKm": [
+        8,
+        16,
+        24
+      ],
+      "minSecPerKm": 275,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "social",
+        "dawn",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.visitdubai.com/en/articles/run-clubs-to-join-in-dubai?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/uae/dubai/desert-road-runners-dubai/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "humantra-run-club-dubai",
+      "name": "Humantra Run Club",
+      "city": "dubai",
+      "cityName": "Dubai",
+      "country": "uae",
+      "neighborhood": "Kite Beach & Marina",
+      "scheduleText": "Sat · 6:30 AM",
+      "meetingPoint": "Kite Beach Running Track",
+      "meetingSpots": [
+        {
+          "label": "Kite Beach Running Track",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kite%20Beach%20Running%20Track%2C%20Dubai%2C%20United%20Arab%20Emirates"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "dawn",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.dubaifitnesschallenge.com/en/articles/run-clubs-to-join-in-dubai?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/uae/dubai/humantra-run-club-dubai/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "abras-athletics-dubai",
+      "name": "ABRaS Athletics Club",
+      "city": "dubai",
+      "cityName": "Dubai",
+      "country": "uae",
+      "neighborhood": "Dubai Sports City & Track",
+      "scheduleText": "Mon & Wed · 6:30 PM",
+      "meetingPoint": "Dubai Sports City & Dubai Police Academy Track",
+      "meetingSpots": [
+        {
+          "label": "Dubai Sports City",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dubai%20Sports%20City%2C%20Dubai%2C%20UAE"
+        },
+        {
+          "label": "Dubai Police Academy",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dubai%20Police%20Academy%2C%20Umm%20Suqeim%2C%20Dubai%2C%20UAE"
+        }
+      ],
+      "distancesKm": [
+        6,
+        12
+      ],
+      "minSecPerKm": 240,
+      "maxSecPerKm": 390,
+      "cost": "paid",
+      "tags": [
+        "track",
+        "marathon",
+        "weeknight",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.visitdubai.com/en/articles/run-clubs-to-join-in-dubai?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/uae/dubai/abras-athletics-dubai/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "namban-rengo-tokyo",
+      "name": "Namban Rengo",
+      "city": "tokyo",
+      "cityName": "Tokyo",
+      "country": "japan",
+      "neighborhood": "Yoyogi Park & Shibuya",
+      "scheduleText": "Wed · 7:15 PM & Sun · 8:00 AM",
+      "meetingPoint": "Oda Field Track & Yoyogi Park",
+      "meetingSpots": [
+        {
+          "label": "Oda Field Athletics Track, Yoyogi Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoyogi%20Park%20Athletic%20Field%2C%20Shibuya%2C%20Tokyo%2C%20Japan"
+        },
+        {
+          "label": "Yoyogi Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoyogi%20Park%2C%20Shibuya%2C%20Tokyo%2C%20Japan"
+        }
+      ],
+      "distancesKm": [
+        8,
+        15
+      ],
+      "minSecPerKm": 240,
+      "maxSecPerKm": 375,
+      "cost": "free",
+      "tags": [
+        "track",
+        "marathon",
+        "social",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://namban.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/japan/tokyo/namban-rengo-tokyo/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "futakotamagawa-parkrun-tokyo",
+      "name": "Futakotamagawa parkrun",
+      "city": "tokyo",
+      "cityName": "Tokyo",
+      "country": "japan",
+      "neighborhood": "Setagaya / Tama River",
+      "scheduleText": "Sat · 8:00 AM",
+      "meetingPoint": "Hyogo Island Park, Futakotamagawa",
+      "meetingSpots": [
+        {
+          "label": "Hyogo Island Park, Futakotamagawa",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hyogo%20Island%20Park%2C%20Futakotamagawa%2C%20Tokyo%2C%20Japan"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 225,
+      "maxSecPerKm": 600,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "free",
+        "dropin"
+      ],
+      "channel": "parkrun",
+      "url": "https://www.parkrun.jp/futakotamagawa/",
+      "profileUrl": "https://inertial.run/clubs/japan/tokyo/futakotamagawa-parkrun-tokyo/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "midnight-runners-tokyo",
+      "name": "Midnight Runners Tokyo",
+      "city": "tokyo",
+      "cityName": "Tokyo",
+      "country": "japan",
+      "neighborhood": "Shibuya & Central Tokyo",
+      "scheduleText": "Wed · 7:30 PM",
+      "meetingPoint": "Central Tokyo partner venues",
+      "meetingSpots": [],
+      "meetingNote": "Partner venue rotates in central Tokyo — exact start pin is confirmed after RSVP on the website.",
+      "distancesKm": [
+        10
+      ],
+      "minSecPerKm": 310,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "music",
+        "social",
+        "beginners",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.midnightrunners.com/cities/tokyo?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/japan/tokyo/midnight-runners-tokyo/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "080tokyo-run-club",
+      "name": "080TOKYO Run Club",
+      "city": "tokyo",
+      "cityName": "Tokyo",
+      "country": "japan",
+      "neighborhood": "Shibuya & Yoyogi",
+      "scheduleText": "Sat · 8:30 AM",
+      "meetingPoint": "Yoyogi Park & Shibuya",
+      "meetingSpots": [
+        {
+          "label": "Yoyogi Park, Shibuya",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoyogi%20Park%2C%20Shibuya%2C%20Tokyo%2C%20Japan"
+        },
+        {
+          "label": "Shibuya, Tokyo",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shibuya%20Station%2C%20Tokyo%2C%20Japan"
+        }
+      ],
+      "meetingNote": "Cafe start point rotates around Shibuya and Yoyogi Park — confirm on Instagram.",
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 320,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/080tokyo/",
+      "profileUrl": "https://inertial.run/clubs/japan/tokyo/080tokyo-run-club/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "bushy-parkrun-london",
+      "name": "Bushy parkrun",
+      "city": "london",
+      "cityName": "London",
+      "country": "united-kingdom",
+      "neighborhood": "Teddington, SW London",
+      "scheduleText": "Sat · 9:00 AM",
+      "meetingPoint": "Bushy Park — Diana Fountain",
+      "meetingSpots": [
+        {
+          "label": "Bushy Park — Diana Fountain",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diana%20Fountain%2C%20Bushy%20Park%2C%20Teddington%2C%20London%2C%20UK"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 210,
+      "maxSecPerKm": 600,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "dog",
+        "free",
+        "dropin"
+      ],
+      "channel": "parkrun",
+      "url": "https://www.parkrun.org.uk/bushy/",
+      "profileUrl": "https://inertial.run/clubs/united-kingdom/london/bushy-parkrun-london/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "midnight-runners-london",
+      "name": "Midnight Runners London",
+      "city": "london",
+      "cityName": "London",
+      "country": "united-kingdom",
+      "neighborhood": "Central London / Embankment",
+      "scheduleText": "Tue · 7:00 PM",
+      "meetingPoint": "Tattershall Castle, Victoria Embankment",
+      "meetingSpots": [
+        {
+          "label": "Tattershall Castle, Victoria Embankment",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tattershall%20Castle%2C%20Victoria%20Embankment%2C%20London%2C%20United%20Kingdom"
+        }
+      ],
+      "distancesKm": [
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "music",
+        "social",
+        "brewery",
+        "beginners",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.midnightrunners.com/cities/london?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-kingdom/london/midnight-runners-london/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "london-city-runners",
+      "name": "London City Runners",
+      "city": "london",
+      "cityName": "London",
+      "country": "united-kingdom",
+      "neighborhood": "Bermondsey / London Bridge",
+      "scheduleText": "Tue & Thu · 6:30 PM · Sun · 10:00 AM",
+      "meetingPoint": "21 Druid Street, Bermondsey",
+      "meetingSpots": [
+        {
+          "label": "21 Druid Street, Bermondsey",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=21%20Druid%20Street%2C%20Bermondsey%2C%20London%2C%20United%20Kingdom"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        16
+      ],
+      "minSecPerKm": 270,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "brewery",
+        "social",
+        "beginners",
+        "marathon",
+        "weeknight",
+        "bagdrop",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.londoncityrunners.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-kingdom/london/london-city-runners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "serpentine-running-club-london",
+      "name": "Serpentine Running Club",
+      "city": "london",
+      "cityName": "London",
+      "country": "united-kingdom",
+      "neighborhood": "Hyde Park & Central London",
+      "scheduleText": "Wed · 6:45 PM & Sat · 9:00 AM",
+      "meetingPoint": "Seymour Leisure Centre & Hyde Park",
+      "meetingSpots": [
+        {
+          "label": "Seymour Leisure Centre, Marylebone",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Seymour%20Leisure%20Centre%2C%20Marylebone%2C%20London%2C%20UK"
+        },
+        {
+          "label": "Hyde Park, London",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hyde%20Park%2C%20London%2C%20UK"
+        }
+      ],
+      "distancesKm": [
+        6,
+        12,
+        20
+      ],
+      "minSecPerKm": 240,
+      "maxSecPerKm": 420,
+      "cost": "paid",
+      "tags": [
+        "marathon",
+        "track",
+        "beginners",
+        "weeknight"
+      ],
+      "channel": "Website",
+      "url": "https://www.serpentine.org.uk/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-kingdom/london/serpentine-running-club-london/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "london-frontrunners",
+      "name": "London Frontrunners",
+      "city": "london",
+      "cityName": "London",
+      "country": "united-kingdom",
+      "neighborhood": "Central London & Royal Parks",
+      "scheduleText": "Sat · 9:30 AM & Wed · 6:45 PM",
+      "meetingPoint": "Regent's Park & Hyde Park",
+      "meetingSpots": [
+        {
+          "label": "The Regent's Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Regent's%20Park%2C%20London%2C%20UK"
+        },
+        {
+          "label": "Hyde Park, London",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hyde%20Park%2C%20London%2C%20UK"
+        }
+      ],
+      "meetingNote": "Meeting park depends on the day of the week — check their website for the exact session.",
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 265,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "track",
+        "social",
+        "coffee",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://londonfrontrunners.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-kingdom/london/london-frontrunners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "run-pack-berlin",
+      "name": "Run Pack Berlin",
+      "city": "berlin",
+      "cityName": "Berlin",
+      "country": "germany",
+      "neighborhood": "Mitte & Tiergarten",
+      "scheduleText": "Wed · 7:00 PM",
+      "meetingPoint": "Torstraße, Berlin-Mitte",
+      "meetingSpots": [
+        {
+          "label": "Torstraße, Berlin-Mitte",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Torstra%C3%9Fe%2C%20Mitte%2C%20Berlin%2C%20Germany"
+        }
+      ],
+      "distancesKm": [
+        8,
+        12
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 390,
+      "cost": "free",
+      "tags": [
+        "social",
+        "marathon",
+        "weeknight",
+        "bagdrop",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/runpackberlin/",
+      "profileUrl": "https://inertial.run/clubs/germany/berlin/run-pack-berlin/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "hasenheide-parkrun-berlin",
+      "name": "Hasenheide parkrun",
+      "city": "berlin",
+      "cityName": "Berlin",
+      "country": "germany",
+      "neighborhood": "Neukölln & Kreuzberg",
+      "scheduleText": "Sat · 9:00 AM",
+      "meetingPoint": "Volkspark Hasenheide, Neukölln",
+      "meetingSpots": [
+        {
+          "label": "Volkspark Hasenheide, Neukölln",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Volkspark%20Hasenheide%2C%20Neuk%C3%B6lln%2C%20Berlin%2C%20Germany"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 220,
+      "maxSecPerKm": 600,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "dog",
+        "free",
+        "dropin"
+      ],
+      "channel": "parkrun",
+      "url": "https://www.parkrun.com.de/hasenheide/",
+      "profileUrl": "https://inertial.run/clubs/germany/berlin/hasenheide-parkrun-berlin/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "midnight-runners-berlin",
+      "name": "Midnight Runners Berlin",
+      "city": "berlin",
+      "cityName": "Berlin",
+      "country": "germany",
+      "neighborhood": "Kreuzberg & Mitte",
+      "scheduleText": "Thu · 7:00 PM",
+      "meetingPoint": "Central Berlin partner bars",
+      "meetingSpots": [],
+      "meetingNote": "Partner bar rotates across central Berlin — exact venue is confirmed after RSVP on the website.",
+      "distancesKm": [
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "music",
+        "social",
+        "brewery",
+        "beginners",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.midnightrunners.com/cities/berlin?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/germany/berlin/midnight-runners-berlin/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "adidas-runners-berlin",
+      "name": "Adidas Runners Berlin",
+      "city": "berlin",
+      "cityName": "Berlin",
+      "country": "germany",
+      "neighborhood": "Mitte / Runbase",
+      "scheduleText": "Tue & Thu · 6:30 PM",
+      "meetingPoint": "Berlin-Mitte & Tiergarten",
+      "meetingSpots": [
+        {
+          "label": "Großer Tiergarten, Berlin",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gro%C3%9Fer%20Tiergarten%2C%20Berlin%2C%20Germany"
+        },
+        {
+          "label": "Berlin-Mitte",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitte%2C%20Berlin%2C%20Germany"
+        }
+      ],
+      "meetingNote": "Exact session meeting spot is posted in the Adidas Runners schedule.",
+      "distancesKm": [
+        5,
+        10,
+        15
+      ],
+      "minSecPerKm": 265,
+      "maxSecPerKm": 440,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "track",
+        "beginners",
+        "social",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.adidas.de/adidasrunners?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/germany/berlin/adidas-runners-berlin/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "stride-run-club-bengaluru",
+      "name": "Stride Run Club",
+      "city": "bengaluru",
+      "cityName": "Bengaluru",
+      "country": "india",
+      "neighborhood": "Cubbon Park & Indiranagar",
+      "scheduleText": "Sat · 6:30 AM",
+      "meetingPoint": "Cubbon Park — Queen's Statue",
+      "meetingSpots": [
+        {
+          "label": "Cubbon Park — Queen's Statue",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Queen%20Victoria%20Statue%2C%20Cubbon%20Park%2C%20Bengaluru%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/striderunclub/",
+      "profileUrl": "https://inertial.run/clubs/india/bengaluru/stride-run-club-bengaluru/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "sisters-in-sweat-bengaluru",
+      "name": "Sisters In Sweat",
+      "city": "bengaluru",
+      "cityName": "Bengaluru",
+      "country": "india",
+      "neighborhood": "Central & East Bengaluru",
+      "scheduleText": "Sun · 6:30 AM",
+      "meetingPoint": "Cubbon Park & Indiranagar",
+      "meetingSpots": [
+        {
+          "label": "Cubbon Park, Bengaluru",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cubbon%20Park%2C%20Bengaluru%2C%20India"
+        },
+        {
+          "label": "Indiranagar, Bengaluru",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Indiranagar%2C%20Bengaluru%2C%20India"
+        }
+      ],
+      "meetingNote": "Meeting spot rotates weekly — confirm the exact pin on their website or Instagram.",
+      "distancesKm": [
+        3,
+        5,
+        7
+      ],
+      "minSecPerKm": 360,
+      "maxSecPerKm": 510,
+      "cost": "paid",
+      "tags": [
+        "women",
+        "beginners",
+        "social",
+        "coffee",
+        "walkers",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://sistersinsweat.in/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/bengaluru/sisters-in-sweat-bengaluru/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "bengaluru-frontrunners",
+      "name": "Bengaluru Frontrunners",
+      "city": "bengaluru",
+      "cityName": "Bengaluru",
+      "country": "india",
+      "neighborhood": "Cubbon Park",
+      "scheduleText": "Sat · 6:30 AM",
+      "meetingPoint": "Cubbon Park — Bandstand",
+      "meetingSpots": [
+        {
+          "label": "Cubbon Park — Bandstand",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandstand%2C%20Cubbon%20Park%2C%20Bengaluru%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "social",
+        "coffee",
+        "walkers",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/bengalurufrontrunners/",
+      "profileUrl": "https://inertial.run/clubs/india/bengaluru/bengaluru-frontrunners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "cubbon-run-bengaluru",
+      "name": "Cubbon Run",
+      "city": "bengaluru",
+      "cityName": "Bengaluru",
+      "country": "india",
+      "neighborhood": "Cubbon Park",
+      "scheduleText": "Sun · 5:45 AM",
+      "meetingPoint": "Cubbon Park — Press Club Gate",
+      "meetingSpots": [
+        {
+          "label": "Cubbon Park — Press Club Gate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Press%20Club%20of%20Bangalore%2C%20Cubbon%20Park%2C%20Bengaluru%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        8,
+        15,
+        21
+      ],
+      "minSecPerKm": 270,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/cubbonrun/",
+      "profileUrl": "https://inertial.run/clubs/india/bengaluru/cubbon-run-bengaluru/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "new-balance-run-club-bengaluru",
+      "name": "New Balance Run Club Bengaluru",
+      "city": "bengaluru",
+      "cityName": "Bengaluru",
+      "country": "india",
+      "neighborhood": "Central Bengaluru",
+      "scheduleText": "Sat · 6:00 AM",
+      "meetingPoint": "Cubbon Park & Indiranagar",
+      "meetingSpots": [
+        {
+          "label": "Cubbon Park, Bengaluru",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cubbon%20Park%2C%20Bengaluru%2C%20India"
+        },
+        {
+          "label": "Indiranagar, Bengaluru",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Indiranagar%2C%20Bengaluru%2C%20India"
+        }
+      ],
+      "meetingNote": "Weekly location pin is announced on Instagram.",
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "social",
+        "beginners",
+        "marathon",
+        "free",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/newbalancerunclubindia/",
+      "profileUrl": "https://inertial.run/clubs/india/bengaluru/new-balance-run-club-bengaluru/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "mumbai-road-runners",
+      "name": "Mumbai Road Runners",
+      "city": "mumbai",
+      "cityName": "Mumbai",
+      "country": "india",
+      "neighborhood": "Bandra & BKC",
+      "scheduleText": "Sun · 5:45 AM",
+      "meetingPoint": "BKC & Otters Club, Bandra West",
+      "meetingSpots": [
+        {
+          "label": "Bandra Kurla Complex (BKC)",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandra%20Kurla%20Complex%2C%20Mumbai%2C%20India"
+        },
+        {
+          "label": "Otters Club, Carter Road, Bandra West",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Otters%20Club%2C%20Carter%20Road%2C%20Bandra%20West%2C%20Mumbai%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 435,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/mumbairoadrunners/",
+      "profileUrl": "https://inertial.run/clubs/india/mumbai/mumbai-road-runners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "bombay-running",
+      "name": "Bombay Running",
+      "city": "mumbai",
+      "cityName": "Mumbai",
+      "country": "india",
+      "neighborhood": "South Mumbai & Bandra",
+      "scheduleText": "Sun · 5:30 AM",
+      "meetingPoint": "Marine Drive & Carter Road, Bandra",
+      "meetingSpots": [
+        {
+          "label": "Marine Drive, Mumbai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marine%20Drive%2C%20Mumbai%2C%20India"
+        },
+        {
+          "label": "Carter Road Promenade, Bandra West",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carter%20Road%20Promenade%2C%20Bandra%20West%2C%20Mumbai%2C%20India"
+        }
+      ],
+      "meetingNote": "Weekly route and start pin are posted on Instagram.",
+      "distancesKm": [
+        10,
+        21,
+        32
+      ],
+      "minSecPerKm": 270,
+      "maxSecPerKm": 420,
+      "cost": "paid",
+      "tags": [
+        "marathon",
+        "track",
+        "social",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://bombayrunning.co/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/mumbai/bombay-running/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "asics-running-club-mumbai",
+      "name": "ASICS Running Club Mumbai",
+      "city": "mumbai",
+      "cityName": "Mumbai",
+      "country": "india",
+      "neighborhood": "Borivali & Bandra",
+      "scheduleText": "Sat · 6:00 AM",
+      "meetingPoint": "Sanjay Gandhi National Park & Bandra West",
+      "meetingSpots": [
+        {
+          "label": "Sanjay Gandhi National Park, Borivali",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sanjay%20Gandhi%20National%20Park%2C%20Borivali%2C%20Mumbai%2C%20India"
+        },
+        {
+          "label": "Bandra West, Mumbai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandra%20West%2C%20Mumbai%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        15
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "trail",
+        "marathon",
+        "free",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.asics.co.in/asicsrunning-club?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/mumbai/asics-running-club-mumbai/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "new-balance-run-club-mumbai",
+      "name": "New Balance Run Club Mumbai",
+      "city": "mumbai",
+      "cityName": "Mumbai",
+      "country": "india",
+      "neighborhood": "Bandra & South Mumbai",
+      "scheduleText": "Sun · 6:00 AM",
+      "meetingPoint": "Bandra West & Marine Drive",
+      "meetingSpots": [
+        {
+          "label": "Bandra West, Mumbai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bandra%20West%2C%20Mumbai%2C%20India"
+        },
+        {
+          "label": "Marine Drive, Mumbai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marine%20Drive%2C%20Mumbai%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        16
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "marathon",
+        "free",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/newbalancerunclubindia/",
+      "profileUrl": "https://inertial.run/clubs/india/mumbai/new-balance-run-club-mumbai/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "bhag-club-delhi",
+      "name": "Bhag Club",
+      "city": "delhi-ncr",
+      "cityName": "Delhi NCR",
+      "country": "india",
+      "neighborhood": "South Delhi & Gurugram",
+      "scheduleText": "Sat · 7:00 AM",
+      "meetingPoint": "Lodhi Garden & DLF CyberHub",
+      "meetingSpots": [
+        {
+          "label": "Lodhi Garden, New Delhi",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lodhi%20Garden%2C%20New%20Delhi%2C%20India"
+        },
+        {
+          "label": "DLF CyberHub, Gurugram",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=DLF%20CyberHub%2C%20Gurugram%2C%20Haryana%2C%20India"
+        }
+      ],
+      "meetingNote": "Weekly location pin is announced on Instagram before each run.",
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 345,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "music",
+        "beginners",
+        "walkers",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/bhagclub/",
+      "profileUrl": "https://inertial.run/clubs/india/delhi-ncr/bhag-club-delhi/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "delhi-runners-group",
+      "name": "Delhi Runners Group",
+      "city": "delhi-ncr",
+      "cityName": "Delhi NCR",
+      "country": "india",
+      "neighborhood": "Chanakyapuri & South Delhi",
+      "scheduleText": "Sun · 6:00 AM",
+      "meetingPoint": "Nehru Park, Chanakyapuri",
+      "meetingSpots": [
+        {
+          "label": "Nehru Park, Chanakyapuri",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nehru%20Park%2C%20Chanakyapuri%2C%20New%20Delhi%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 280,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/delhirunnersgroup/",
+      "profileUrl": "https://inertial.run/clubs/india/delhi-ncr/delhi-runners-group/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "asics-running-club-noida",
+      "name": "ASICS Running Club Noida",
+      "city": "delhi-ncr",
+      "cityName": "Delhi NCR",
+      "country": "india",
+      "neighborhood": "Noida & East NCR",
+      "scheduleText": "Sat · 6:00 AM",
+      "meetingPoint": "Noida Stadium & Sector 62, Noida",
+      "meetingSpots": [
+        {
+          "label": "Noida Stadium, Sector 21A",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Noida%20Stadium%2C%20Sector%2021A%2C%20Noida%2C%20Uttar%20Pradesh%2C%20India"
+        },
+        {
+          "label": "Sector 62, Noida",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sector%2062%2C%20Noida%2C%20Uttar%20Pradesh%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "marathon",
+        "track",
+        "free",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.asics.co.in/asicsrunning-club?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/delhi-ncr/asics-running-club-noida/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "new-balance-run-club-delhi",
+      "name": "New Balance Run Club Delhi",
+      "city": "delhi-ncr",
+      "cityName": "Delhi NCR",
+      "country": "india",
+      "neighborhood": "Central Delhi & Gurugram",
+      "scheduleText": "Sat · 6:30 AM",
+      "meetingPoint": "Nehru Park & Lodhi Garden",
+      "meetingSpots": [
+        {
+          "label": "Nehru Park, Chanakyapuri",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nehru%20Park%2C%20Chanakyapuri%2C%20New%20Delhi%2C%20India"
+        },
+        {
+          "label": "Lodhi Garden, New Delhi",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lodhi%20Garden%2C%20New%20Delhi%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "social",
+        "coffee",
+        "beginners",
+        "free",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/newbalancerunclubindia/",
+      "profileUrl": "https://inertial.run/clubs/india/delhi-ncr/new-balance-run-club-delhi/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "hyderabad-runners",
+      "name": "Hyderabad Runners",
+      "city": "hyderabad",
+      "cityName": "Hyderabad",
+      "country": "india",
+      "neighborhood": "KBR Park, Gachibowli & City-wide",
+      "scheduleText": "Sun · 5:45 AM",
+      "meetingPoint": "KBR National Park Main Gate",
+      "meetingSpots": [
+        {
+          "label": "KBR National Park Main Gate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KBR%20National%20Park%2C%20Jubilee%20Hills%2C%20Hyderabad%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 460,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://hyderabadrunners.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/hyderabad/hyderabad-runners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "asics-running-club-hyderabad",
+      "name": "ASICS Running Club Hyderabad",
+      "city": "hyderabad",
+      "cityName": "Hyderabad",
+      "country": "india",
+      "neighborhood": "Jubilee Hills & Gachibowli",
+      "scheduleText": "Sat · 6:00 AM",
+      "meetingPoint": "KBR National Park & Gachibowli Stadium",
+      "meetingSpots": [
+        {
+          "label": "KBR National Park, Jubilee Hills",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=KBR%20National%20Park%2C%20Jubilee%20Hills%2C%20Hyderabad%2C%20India"
+        },
+        {
+          "label": "Gachibowli Athletic Stadium",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gachibowli%20Athletic%20Stadium%2C%20Hyderabad%2C%20India"
+        }
+      ],
+      "meetingNote": "Weekly venue is posted on their website schedule.",
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "marathon",
+        "track",
+        "free",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.asics.co.in/asicsrunning-club?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/hyderabad/asics-running-club-hyderabad/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "hyderabad-runners-necklace-road",
+      "name": "Necklace Road Pacers",
+      "city": "hyderabad",
+      "cityName": "Hyderabad",
+      "country": "india",
+      "neighborhood": "Hussain Sagar / Central Hyderabad",
+      "scheduleText": "Sat · 6:00 AM",
+      "meetingPoint": "People's Plaza, Necklace Road",
+      "meetingSpots": [
+        {
+          "label": "People's Plaza, Necklace Road",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=People's%20Plaza%2C%20Necklace%20Road%2C%20Hyderabad%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://hyderabadrunners.com/events/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/hyderabad/hyderabad-runners-necklace-road/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "khajaguda-trail-hyderabad",
+      "name": "Gachibowli & Khajaguda Trail Pack",
+      "city": "hyderabad",
+      "cityName": "Hyderabad",
+      "country": "india",
+      "neighborhood": "Gachibowli & West Hyderabad",
+      "scheduleText": "Sat · 5:45 AM",
+      "meetingPoint": "Gachibowli Stadium Gate",
+      "meetingSpots": [
+        {
+          "label": "Gachibowli Stadium Gate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gachibowli%20Athletic%20Stadium%2C%20Hyderabad%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        8,
+        14
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "trail",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://hyderabadrunners.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/hyderabad/khajaguda-trail-hyderabad/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "pune-running",
+      "name": "Pune Running",
+      "city": "pune",
+      "cityName": "Pune",
+      "country": "india",
+      "neighborhood": "University Road & Baner",
+      "scheduleText": "Sun · 6:00 AM",
+      "meetingPoint": "Savitribai Phule Pune University Gate",
+      "meetingSpots": [
+        {
+          "label": "Savitribai Phule Pune University Gate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Savitribai%20Phule%20Pune%20University%2C%20Pune%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        3,
+        5,
+        10
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "marathon",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.therunnersclub.in/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/pune/pune-running/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "asics-running-club-pune",
+      "name": "ASICS Running Club Pune",
+      "city": "pune",
+      "cityName": "Pune",
+      "country": "india",
+      "neighborhood": "Koregaon Park & Shivajinagar",
+      "scheduleText": "Sat · 6:00 AM",
+      "meetingPoint": "Koregaon Park & Pune University",
+      "meetingSpots": [
+        {
+          "label": "Koregaon Park, Pune",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koregaon%20Park%2C%20Pune%2C%20India"
+        },
+        {
+          "label": "Savitribai Phule Pune University",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Savitribai%20Phule%20Pune%20University%2C%20Pune%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "marathon",
+        "track",
+        "free",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.asics.co.in/asicsrunning-club?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/pune/asics-running-club-pune/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "new-balance-run-club-pune",
+      "name": "New Balance Run Club Pune",
+      "city": "pune",
+      "cityName": "Pune",
+      "country": "india",
+      "neighborhood": "Koregaon Park & Baner",
+      "scheduleText": "Sat · 6:30 AM",
+      "meetingPoint": "Koregaon Park & Baner High Street",
+      "meetingSpots": [
+        {
+          "label": "Koregaon Park, Pune",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Koregaon%20Park%2C%20Pune%2C%20India"
+        },
+        {
+          "label": "Balewadi High Street, Baner",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Balewadi%20High%20Street%2C%20Baner%2C%20Pune%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "free",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/newbalancerunclubindia/",
+      "profileUrl": "https://inertial.run/clubs/india/pune/new-balance-run-club-pune/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "ananta-run-club-pune",
+      "name": "Ananta Run Club Pune",
+      "city": "pune",
+      "cityName": "Pune",
+      "country": "india",
+      "neighborhood": "Kothrud & Vetal Tekdi",
+      "scheduleText": "Sun · 6:15 AM",
+      "meetingPoint": "Vetal Tekdi & Baner Hill",
+      "meetingSpots": [
+        {
+          "label": "Vetal Tekdi, Pune",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Vetal%20Tekdi%2C%20Pune%2C%20India"
+        },
+        {
+          "label": "Baner Hill, Pune",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Baner%20Hill%2C%20Pune%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 320,
+      "maxSecPerKm": 470,
+      "cost": "free",
+      "tags": [
+        "trail",
+        "social",
+        "coffee",
+        "beginners",
+        "free",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/anantarunclub/",
+      "profileUrl": "https://inertial.run/clubs/india/pune/ananta-run-club-pune/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "chennai-runners-besant-nagar",
+      "name": "Chennai Runners — Besant Nagar",
+      "city": "chennai",
+      "cityName": "Chennai",
+      "country": "india",
+      "neighborhood": "Besant Nagar & Adyar",
+      "scheduleText": "Sun · 5:30 AM",
+      "meetingPoint": "Elliot's Beach Promenade, Besant Nagar",
+      "meetingSpots": [
+        {
+          "label": "Elliot's Beach Promenade, Besant Nagar",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Edward%20Elliot's%20Beach%2C%20Besant%20Nagar%2C%20Chennai%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 290,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "marathon",
+        "coffee",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://chennairunners.in/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/chennai/chennai-runners-besant-nagar/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "chennai-runners-anna-nagar",
+      "name": "Chennai Runners — Anna Nagar",
+      "city": "chennai",
+      "cityName": "Chennai",
+      "country": "india",
+      "neighborhood": "Anna Nagar",
+      "scheduleText": "Sat & Sun · 5:30 AM",
+      "meetingPoint": "Anna Nagar Tower Park Gate",
+      "meetingSpots": [
+        {
+          "label": "Anna Nagar Tower Park Gate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anna%20Nagar%20Tower%20Park%2C%20Chennai%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://chennairunners.in/chapters/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/chennai/chennai-runners-anna-nagar/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "asics-running-club-chennai",
+      "name": "ASICS Running Club Chennai",
+      "city": "chennai",
+      "cityName": "Chennai",
+      "country": "india",
+      "neighborhood": "Marina & Adyar",
+      "scheduleText": "Sat · 5:30 AM",
+      "meetingPoint": "Marina Beach & Adyar",
+      "meetingSpots": [
+        {
+          "label": "Marina Beach, Chennai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marina%20Beach%2C%20Chennai%2C%20India"
+        },
+        {
+          "label": "Adyar, Chennai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Adyar%2C%20Chennai%2C%20India"
+        }
+      ],
+      "meetingNote": "Weekly location pin is confirmed on their website.",
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "track",
+        "beginners",
+        "free",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.asics.co.in/asicsrunning-club?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/chennai/asics-running-club-chennai/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "chennai-runners-omr-ecr",
+      "name": "Chennai Runners — OMR & ECR Chapter",
+      "city": "chennai",
+      "cityName": "Chennai",
+      "country": "india",
+      "neighborhood": "OMR & East Coast Road",
+      "scheduleText": "Sun · 5:15 AM",
+      "meetingPoint": "Thiruvanmiyur & ECR Toll Plaza",
+      "meetingSpots": [
+        {
+          "label": "Thiruvanmiyur, Chennai",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thiruvanmiyur%2C%20Chennai%2C%20India"
+        },
+        {
+          "label": "ECR Toll Plaza, Uthandi",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ECR%20Toll%20Plaza%2C%20Uthandi%2C%20Chennai%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        10,
+        16,
+        21
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 440,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "social",
+        "coffee",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://chennairunners.in/chapters/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/chennai/chennai-runners-omr-ecr/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "calcutta-run-club",
+      "name": "Calcutta Run Club",
+      "city": "kolkata",
+      "cityName": "Kolkata",
+      "country": "india",
+      "neighborhood": "Maidan & South Kolkata",
+      "scheduleText": "Sun · 6:30 AM",
+      "meetingPoint": "Victoria Memorial & Maidan",
+      "meetingSpots": [
+        {
+          "label": "Victoria Memorial, Kolkata",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria%20Memorial%2C%20Kolkata%2C%20India"
+        },
+        {
+          "label": "Maidan, Kolkata",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maidan%2C%20Kolkata%2C%20India"
+        }
+      ],
+      "meetingNote": "Exact Sunday start gate is announced weekly on their website.",
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://calcuttarun.club/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/kolkata/calcutta-run-club/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "runraw-kolkata",
+      "name": "Runraw Kolkata",
+      "city": "kolkata",
+      "cityName": "Kolkata",
+      "country": "india",
+      "neighborhood": "South Kolkata & Salt Lake",
+      "scheduleText": "Sat · 6:15 AM",
+      "meetingPoint": "Rabindra Sarobar & Southern Avenue",
+      "meetingSpots": [
+        {
+          "label": "Rabindra Sarobar Lake, Kolkata",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rabindra%20Sarobar%2C%20Kolkata%2C%20India"
+        },
+        {
+          "label": "Southern Avenue, Kolkata",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Southern%20Avenue%2C%20Kolkata%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 320,
+      "maxSecPerKm": 470,
+      "cost": "free",
+      "tags": [
+        "social",
+        "coffee",
+        "beginners",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/runrawclub/",
+      "profileUrl": "https://inertial.run/clubs/india/kolkata/runraw-kolkata/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "rabindra-sarobar-morning-runners",
+      "name": "Rabindra Sarobar Lake Runners",
+      "city": "kolkata",
+      "cityName": "Kolkata",
+      "country": "india",
+      "neighborhood": "Southern Avenue / Dhakuria",
+      "scheduleText": "Sun · 6:00 AM",
+      "meetingPoint": "Rabindra Sarobar Gate 1",
+      "meetingSpots": [
+        {
+          "label": "Rabindra Sarobar Gate 1",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rabindra%20Sarobar%20Gate%201%2C%20Kolkata%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        15
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "marathon",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://calcuttarun.club/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/kolkata/rabindra-sarobar-morning-runners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "kolkata-maidan-25k-pack",
+      "name": "Maidan Distance Pacers",
+      "city": "kolkata",
+      "cityName": "Kolkata",
+      "country": "india",
+      "neighborhood": "Red Road & Maidan",
+      "scheduleText": "Sun · 5:45 AM",
+      "meetingPoint": "Red Road & Victoria Memorial North Gate",
+      "meetingSpots": [
+        {
+          "label": "Red Road, Maidan",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Red%20Road%2C%20Maidan%2C%20Kolkata%2C%20India"
+        },
+        {
+          "label": "Victoria Memorial North Gate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Victoria%20Memorial%20North%20Gate%2C%20Kolkata%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        10,
+        16,
+        25
+      ],
+      "minSecPerKm": 275,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "track",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://calcuttarun.club/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/kolkata/kolkata-maidan-25k-pack/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "run-and-roast-ahmedabad",
+      "name": "Run & Roast",
+      "city": "ahmedabad",
+      "cityName": "Ahmedabad",
+      "country": "india",
+      "neighborhood": "Sindhu Bhavan & Riverfront",
+      "scheduleText": "Sun · 6:30 AM",
+      "meetingPoint": "Sabarmati Riverfront & Sindhu Bhavan Road",
+      "meetingSpots": [
+        {
+          "label": "Sabarmati Riverfront, Ahmedabad",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sabarmati%20Riverfront%2C%20Ahmedabad%2C%20India"
+        },
+        {
+          "label": "Sindhu Bhavan Marg (SBR), Ahmedabad",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sindhu%20Bhavan%20Marg%2C%20Ahmedabad%2C%20India"
+        }
+      ],
+      "meetingNote": "Weekly cafe and riverfront start pin is announced before each run.",
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 345,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://runandroast.in/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/ahmedabad/run-and-roast-ahmedabad/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "run-crew-ahmedabad",
+      "name": "Run Crew Ahmedabad",
+      "city": "ahmedabad",
+      "cityName": "Ahmedabad",
+      "country": "india",
+      "neighborhood": "West Ahmedabad & Riverfront",
+      "scheduleText": "Sat · 6:30 AM",
+      "meetingPoint": "Sabarmati Riverfront Event Centre",
+      "meetingSpots": [
+        {
+          "label": "Sabarmati Riverfront Event Centre",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sabarmati%20Riverfront%20Event%20Centre%2C%20Ahmedabad%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 320,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "social",
+        "coffee",
+        "beginners",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/runcrewrunclub/",
+      "profileUrl": "https://inertial.run/clubs/india/ahmedabad/run-crew-ahmedabad/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "sabarmati-riverfront-pacers",
+      "name": "Sabarmati Riverfront Distance Pack",
+      "city": "ahmedabad",
+      "cityName": "Ahmedabad",
+      "country": "india",
+      "neighborhood": "Sabarmati Riverfront West",
+      "scheduleText": "Sun · 5:45 AM",
+      "meetingPoint": "Sabarmati Riverfront Flower Park",
+      "meetingSpots": [
+        {
+          "label": "Sabarmati Riverfront Flower Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sabarmati%20Riverfront%20Flower%20Park%2C%20Ahmedabad%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        10,
+        16,
+        21
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 430,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://runandroast.in/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/ahmedabad/sabarmati-riverfront-pacers/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "parimal-garden-morning-crew",
+      "name": "Parimal Garden Morning Runners",
+      "city": "ahmedabad",
+      "cityName": "Ahmedabad",
+      "country": "india",
+      "neighborhood": "Navrangpura / Parimal Garden",
+      "scheduleText": "Sat · 6:15 AM",
+      "meetingPoint": "Parimal Garden Main Gate",
+      "meetingSpots": [
+        {
+          "label": "Parimal Garden Main Gate",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Parimal%20Garden%20Main%20Gate%2C%20Ahmedabad%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        3,
+        5
+      ],
+      "minSecPerKm": 350,
+      "maxSecPerKm": 495,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://runandroast.in/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/ahmedabad/parimal-garden-morning-crew/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "chandigarh-distance-runners",
+      "name": "Chandigarh Distance Runners",
+      "city": "chandigarh",
+      "cityName": "Chandigarh",
+      "country": "india",
+      "neighborhood": "Sector 1 & Sukhna Lake",
+      "scheduleText": "Sun · 6:00 AM",
+      "meetingPoint": "Chandigarh Club, Sector 1",
+      "meetingSpots": [
+        {
+          "label": "Chandigarh Club, Sector 1",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chandigarh%20Club%2C%20Sector%201%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 460,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.racesindia.com/organizers/chandigarh-distance-runners-cdr?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/chandigarh/chandigarh-distance-runners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "sukhna-lake-morning-pack",
+      "name": "Sukhna Lake Sunrise Runners",
+      "city": "chandigarh",
+      "cityName": "Chandigarh",
+      "country": "india",
+      "neighborhood": "Sukhna Lake",
+      "scheduleText": "Sat · 6:15 AM",
+      "meetingPoint": "Sukhna Lake Main Entrance",
+      "meetingSpots": [
+        {
+          "label": "Sukhna Lake Main Entrance",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sukhna%20Lake%20Main%20Entrance%2C%20Chandigarh%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.racesindia.com/organizers/chandigarh-distance-runners-cdr?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/chandigarh/sukhna-lake-morning-pack/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "shivalik-foothills-trail-chandigarh",
+      "name": "New Chandigarh Hills Trail Crew",
+      "city": "chandigarh",
+      "cityName": "Chandigarh",
+      "country": "india",
+      "neighborhood": "New Chandigarh & Panchkula",
+      "scheduleText": "Sat · 5:45 AM",
+      "meetingPoint": "Sector 1, Chandigarh & New Chandigarh",
+      "meetingSpots": [
+        {
+          "label": "Sector 1, Chandigarh",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sector%201%2C%20Chandigarh%2C%20India"
+        },
+        {
+          "label": "New Chandigarh, Punjab",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=New%20Chandigarh%2C%20Punjab%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        10,
+        16
+      ],
+      "minSecPerKm": 320,
+      "maxSecPerKm": 470,
+      "cost": "free",
+      "tags": [
+        "trail",
+        "marathon",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.racesindia.com/organizers/chandigarh-distance-runners-cdr?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/chandigarh/shivalik-foothills-trail-chandigarh/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "tricity-sector-17-track-group",
+      "name": "Tricity Mid-Week Speed Group",
+      "city": "chandigarh",
+      "cityName": "Chandigarh",
+      "country": "india",
+      "neighborhood": "Sector 7 & Sector 10",
+      "scheduleText": "Wed · 6:00 AM",
+      "meetingPoint": "Sector 7 Sports Complex",
+      "meetingSpots": [
+        {
+          "label": "Sector 7 Sports Complex",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sector%207%20Sports%20Complex%2C%20Chandigarh%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        6,
+        10
+      ],
+      "minSecPerKm": 265,
+      "maxSecPerKm": 400,
+      "cost": "free",
+      "tags": [
+        "track",
+        "marathon",
+        "free",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.racesindia.com/organizers/chandigarh-distance-runners-cdr?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/chandigarh/tricity-sector-17-track-group/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "jaipur-runners-club",
+      "name": "Jaipur Runners Club",
+      "city": "jaipur",
+      "cityName": "Jaipur",
+      "country": "india",
+      "neighborhood": "Central Park & Vaishali Nagar",
+      "scheduleText": "Sun · 6:00 AM",
+      "meetingPoint": "Central Park Gate 1, Jaipur",
+      "meetingSpots": [
+        {
+          "label": "Central Park Gate 1, Jaipur",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central%20Park%20Gate%201%2C%20Jaipur%2C%20Rajasthan%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 290,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://jaipurrunners.in/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/jaipur/jaipur-runners-club/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "pink-city-runners-jaipur",
+      "name": "Pink City Runners",
+      "city": "jaipur",
+      "cityName": "Jaipur",
+      "country": "india",
+      "neighborhood": "Central Park & JLN Marg",
+      "scheduleText": "Sat & Sun · 6:15 AM",
+      "meetingPoint": "Central Park & Albert Hall Museum",
+      "meetingSpots": [
+        {
+          "label": "Central Park, Jaipur",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central%20Park%2C%20Jaipur%2C%20Rajasthan%2C%20India"
+        },
+        {
+          "label": "Albert Hall Museum, Jaipur",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Albert%20Hall%20Museum%2C%20Ram%20Niwas%20Garden%2C%20Jaipur%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 320,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://pinkcityrunners.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/jaipur/pink-city-runners-jaipur/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "asics-running-club-jaipur",
+      "name": "ASICS Running Club Jaipur",
+      "city": "jaipur",
+      "cityName": "Jaipur",
+      "country": "india",
+      "neighborhood": "JLN Marg & Central Park",
+      "scheduleText": "Sat · 6:00 AM",
+      "meetingPoint": "Central Park Running Track",
+      "meetingSpots": [
+        {
+          "label": "Central Park Running Track",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central%20Park%20Running%20Track%2C%20Jaipur%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "track",
+        "beginners",
+        "free",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.asics.co.in/asicsrunning-club?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/jaipur/asics-running-club-jaipur/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "nahargarh-hill-pack-jaipur",
+      "name": "Nahargarh Dawn Hill Pack",
+      "city": "jaipur",
+      "cityName": "Jaipur",
+      "country": "india",
+      "neighborhood": "Amer Road & Nahargarh",
+      "scheduleText": "Sun · 5:45 AM",
+      "meetingPoint": "Jal Mahal Promenade",
+      "meetingSpots": [
+        {
+          "label": "Jal Mahal Promenade",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jal%20Mahal%2C%20Amer%20Road%2C%20Jaipur%2C%20Rajasthan%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        8,
+        14
+      ],
+      "minSecPerKm": 340,
+      "maxSecPerKm": 490,
+      "cost": "free",
+      "tags": [
+        "trail",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://pinkcityrunners.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/jaipur/nahargarh-hill-pack-jaipur/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "soles-of-cochin",
+      "name": "Soles of Cochin",
+      "city": "kochi",
+      "cityName": "Kochi",
+      "country": "india",
+      "neighborhood": "Marine Drive, Willingdon Island & Kakkanad",
+      "scheduleText": "Sun · 5:45 AM",
+      "meetingPoint": "Marine Drive & Willingdon Island",
+      "meetingSpots": [
+        {
+          "label": "Marine Drive, Kochi",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marine%20Drive%2C%20Ernakulam%2C%20Kochi%2C%20Kerala%2C%20India"
+        },
+        {
+          "label": "Willingdon Island, Kochi",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Willingdon%20Island%2C%20Kochi%2C%20Kerala%2C%20India"
+        }
+      ],
+      "meetingNote": "Sunday start location rotates between Marine Drive and Willingdon Island.",
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "marathon",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.solesofcochin.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/kochi/soles-of-cochin/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "kochi-run-club",
+      "name": "Kochi Run Club",
+      "city": "kochi",
+      "cityName": "Kochi",
+      "country": "india",
+      "neighborhood": "Panampilly Nagar & Fort Kochi",
+      "scheduleText": "Sat · 6:15 AM",
+      "meetingPoint": "Panampilly Nagar Central Park",
+      "meetingSpots": [
+        {
+          "label": "Panampilly Nagar Central Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panampilly%20Nagar%20Central%20Park%2C%20Kochi%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 340,
+      "maxSecPerKm": 485,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/kochirunclub/",
+      "profileUrl": "https://inertial.run/clubs/india/kochi/kochi-run-club/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "dawnage-run-club-kerala",
+      "name": "Dawnage Run Club",
+      "city": "kochi",
+      "cityName": "Kochi",
+      "country": "india",
+      "neighborhood": "Kochi & Ernakulam",
+      "scheduleText": "Sun · 6:00 AM",
+      "meetingPoint": "Fort Kochi & Marine Drive",
+      "meetingSpots": [
+        {
+          "label": "Fort Kochi",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fort%20Kochi%2C%20Kochi%2C%20Kerala%2C%20India"
+        },
+        {
+          "label": "Marine Drive, Kochi",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marine%20Drive%2C%20Ernakulam%2C%20Kochi%2C%20Kerala%2C%20India"
+        }
+      ],
+      "meetingNote": "Weekly start pin is announced on Instagram.",
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "social",
+        "coffee",
+        "beginners",
+        "music",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/dawnagerunclub/",
+      "profileUrl": "https://inertial.run/clubs/india/kochi/dawnage-run-club-kerala/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "willingdon-island-endurance-kochi",
+      "name": "Willingdon Island Long Run Pack",
+      "city": "kochi",
+      "cityName": "Kochi",
+      "country": "india",
+      "neighborhood": "Willingdon Island",
+      "scheduleText": "Sun · 5:30 AM",
+      "meetingPoint": "Willingdon Island Harbour Road",
+      "meetingSpots": [
+        {
+          "label": "Willingdon Island Harbour Road",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Willingdon%20Island%2C%20Kochi%2C%20Kerala%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        10,
+        16,
+        21
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 430,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.solesofcochin.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/kochi/willingdon-island-endurance-kochi/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "the-pace-project-goa",
+      "name": "The Pace Project Goa",
+      "city": "goa",
+      "cityName": "Goa",
+      "country": "india",
+      "neighborhood": "South Goa & Panjim",
+      "scheduleText": "Sun · 6:30 AM",
+      "meetingPoint": "Sernabatim Beach & Panaji (Panjim)",
+      "meetingSpots": [
+        {
+          "label": "Sernabatim Beach, South Goa",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sernabatim%20Beach%2C%20Goa%2C%20India"
+        },
+        {
+          "label": "Panaji (Panjim), Goa",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Panaji%2C%20Goa%2C%20India"
+        }
+      ],
+      "meetingNote": "Weekly location pin is announced on Instagram.",
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "music",
+        "beginners",
+        "walkers",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/thepaceprojectgoa/",
+      "profileUrl": "https://inertial.run/clubs/india/goa/the-pace-project-goa/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "vasco-sports-club-runners",
+      "name": "Vasco Sports Club Runners",
+      "city": "goa",
+      "cityName": "Goa",
+      "country": "india",
+      "neighborhood": "Vasco & Chicalim",
+      "scheduleText": "Sun · 6:00 AM",
+      "meetingPoint": "Chicalim Ground, Vasco da Gama",
+      "meetingSpots": [
+        {
+          "label": "Chicalim Ground, Vasco da Gama",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chicalim%2C%20Vasco%20da%20Gama%2C%20Goa%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        21
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.skfgoarivermarathon.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/goa/vasco-sports-club-runners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "panjim-miramar-morning-crew",
+      "name": "Panjim Miramar Running Group",
+      "city": "goa",
+      "cityName": "Goa",
+      "country": "india",
+      "neighborhood": "Panjim & Miramar",
+      "scheduleText": "Sat · 6:15 AM",
+      "meetingPoint": "Miramar Beach Circle, Panjim",
+      "meetingSpots": [
+        {
+          "label": "Miramar Beach Circle, Panjim",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Miramar%20Beach%2C%20Panaji%2C%20Goa%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 320,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://irungoamarathon.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/india/goa/panjim-miramar-morning-crew/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "north-goa-coastal-trail-pack",
+      "name": "North Goa Hills & Coastal Pack",
+      "city": "goa",
+      "cityName": "Goa",
+      "country": "india",
+      "neighborhood": "Assagao & Anjuna",
+      "scheduleText": "Sat · 6:30 AM",
+      "meetingPoint": "Assagao Crossroads",
+      "meetingSpots": [
+        {
+          "label": "Assagao Crossroads",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Assagao%2C%20Goa%2C%20India"
+        }
+      ],
+      "distancesKm": [
+        6,
+        12
+      ],
+      "minSecPerKm": 330,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "trail",
+        "coffee",
+        "social",
+        "free",
+        "dropin",
+        "dawn"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/thepaceprojectgoa/",
+      "profileUrl": "https://inertial.run/clubs/india/goa/north-goa-coastal-trail-pack/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "north-brooklyn-runners",
+      "name": "North Brooklyn Runners",
+      "city": "new-york",
+      "cityName": "New York",
+      "country": "united-states",
+      "neighborhood": "Williamsburg & Greenpoint",
+      "scheduleText": "Wed · 7:00 PM & Sat · 9:00 AM",
+      "meetingPoint": "McCarren Park Track, Brooklyn",
+      "meetingSpots": [
+        {
+          "label": "McCarren Park Track, Brooklyn",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=McCarren%20Park%20Track%2C%20Brooklyn%2C%20New%20York%2C%20United%20States"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        16
+      ],
+      "minSecPerKm": 255,
+      "maxSecPerKm": 435,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "track",
+        "marathon",
+        "coffee",
+        "brewery",
+        "social",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://northbrooklynrunners.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/new-york/north-brooklyn-runners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "front-runners-new-york",
+      "name": "Front Runners New York",
+      "city": "new-york",
+      "cityName": "New York",
+      "country": "united-states",
+      "neighborhood": "Central Park & Brooklyn",
+      "scheduleText": "Sat · 10:00 AM & Wed · 7:00 PM",
+      "meetingPoint": "Daniel Webster Statue, Central Park",
+      "meetingSpots": [
+        {
+          "label": "Daniel Webster Statue, Central Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daniel%20Webster%20Statue%2C%20Central%20Park%2C%20New%20York%2C%20United%20States"
+        }
+      ],
+      "distancesKm": [
+        6.4,
+        10
+      ],
+      "minSecPerKm": 260,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "marathon",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://frny.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/new-york/front-runners-new-york/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "midnight-runners-new-york",
+      "name": "Midnight Runners New York",
+      "city": "new-york",
+      "cityName": "New York",
+      "country": "united-states",
+      "neighborhood": "Lower Manhattan & Waterfront",
+      "scheduleText": "Wed · 7:00 PM",
+      "meetingPoint": "Manhattan partner pubs",
+      "meetingSpots": [],
+      "meetingNote": "Partner pub rotates across Lower Manhattan — exact venue is confirmed after RSVP on the website.",
+      "distancesKm": [
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "music",
+        "social",
+        "brewery",
+        "beginners",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.midnightrunners.com/cities/new-york?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/new-york/midnight-runners-new-york/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "new-york-flyers",
+      "name": "New York Flyers",
+      "city": "new-york",
+      "cityName": "New York",
+      "country": "united-states",
+      "neighborhood": "Central Park & Prospect Park",
+      "scheduleText": "Tue/Thu · 6:00 AM & Sat · 7:00 AM",
+      "meetingPoint": "Central Park — Engineers' Gate & West 72nd St",
+      "meetingSpots": [
+        {
+          "label": "Engineers' Gate, Central Park (E 90th St)",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Engineers'%20Gate%2C%20Central%20Park%2C%20New%20York%2C%20NY%2C%20USA"
+        },
+        {
+          "label": "West 72nd St Entrance, Central Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=West%2072nd%20Street%20%26%20Central%20Park%20West%2C%20New%20York%2C%20NY%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        6.4,
+        10,
+        16
+      ],
+      "minSecPerKm": 270,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "marathon",
+        "social",
+        "dawn",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://nyflyers.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/new-york/new-york-flyers/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "nyrr-open-run",
+      "name": "NYRR Open Run",
+      "city": "new-york",
+      "cityName": "New York",
+      "country": "united-states",
+      "neighborhood": "All Five Boroughs",
+      "scheduleText": "Sat · 9:00 AM",
+      "meetingPoint": "15+ neighborhood parks across all five boroughs",
+      "meetingSpots": [],
+      "meetingNote": "Free weekly 5 km runs happen in 15+ parks across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island — pick your nearest park on the NYRR website.",
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 240,
+      "maxSecPerKm": 600,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "dog",
+        "social",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.nyrr.org/openrun?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/new-york/nyrr-open-run/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "san-francisco-road-runners-club",
+      "name": "San Francisco Road Runners Club",
+      "city": "san-francisco",
+      "cityName": "San Francisco",
+      "country": "united-states",
+      "neighborhood": "Waterfront & Marina",
+      "scheduleText": "Sat · 8:00 AM",
+      "meetingPoint": "Ferry Building & Marina Green",
+      "meetingSpots": [
+        {
+          "label": "San Francisco Ferry Building",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ferry%20Building%2C%20San%20Francisco%2C%20CA%2C%20USA"
+        },
+        {
+          "label": "Marina Green, San Francisco",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Marina%20Green%2C%20San%20Francisco%2C%20CA%2C%20USA"
+        }
+      ],
+      "meetingNote": "Start point shifts seasonally — confirm the current location on their website.",
+      "distancesKm": [
+        8,
+        16,
+        24
+      ],
+      "minSecPerKm": 280,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.sfrrc.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/san-francisco/san-francisco-road-runners-club/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "crissy-field-parkrun-sf",
+      "name": "Crissy Field parkrun",
+      "city": "san-francisco",
+      "cityName": "San Francisco",
+      "country": "united-states",
+      "neighborhood": "Marina & Crissy Field",
+      "scheduleText": "Sat · 9:00 AM",
+      "meetingPoint": "Crissy Field East Beach",
+      "meetingSpots": [
+        {
+          "label": "Crissy Field East Beach",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Crissy%20Field%20East%20Beach%2C%20San%20Francisco%2C%20United%20States"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 220,
+      "maxSecPerKm": 600,
+      "cost": "free",
+      "tags": [
+        "beginners",
+        "walkers",
+        "coffee",
+        "social",
+        "dog",
+        "free",
+        "dropin"
+      ],
+      "channel": "parkrun",
+      "url": "https://www.parkrun.us/crissyfield/",
+      "profileUrl": "https://inertial.run/clubs/united-states/san-francisco/crissy-field-parkrun-sf/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "midnight-runners-san-francisco",
+      "name": "Midnight Runners San Francisco",
+      "city": "san-francisco",
+      "cityName": "San Francisco",
+      "country": "united-states",
+      "neighborhood": "Marina & Embarcadero",
+      "scheduleText": "Tue · 7:00 PM",
+      "meetingPoint": "Marina & SoMa partner venues",
+      "meetingSpots": [],
+      "meetingNote": "Partner venue rotates across Marina and SoMa — exact start spot is confirmed after RSVP on the website.",
+      "distancesKm": [
+        10
+      ],
+      "minSecPerKm": 310,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "music",
+        "social",
+        "brewery",
+        "beginners",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.midnightrunners.com/cities/san-francisco?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/san-francisco/midnight-runners-san-francisco/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "sf-frontrunners",
+      "name": "San Francisco FrontRunners",
+      "city": "san-francisco",
+      "cityName": "San Francisco",
+      "country": "united-states",
+      "neighborhood": "Golden Gate Park & Embarcadero",
+      "scheduleText": "Sat · 9:00 AM & Tue · 6:30 PM",
+      "meetingPoint": "Golden Gate Park & Ferry Building",
+      "meetingSpots": [
+        {
+          "label": "Golden Gate Park, San Francisco",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Golden%20Gate%20Park%2C%20San%20Francisco%2C%20CA%2C%20USA"
+        },
+        {
+          "label": "San Francisco Ferry Building",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ferry%20Building%2C%20San%20Francisco%2C%20CA%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 270,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://sffr.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/san-francisco/sf-frontrunners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "chicago-area-runners-association",
+      "name": "CARA (Chicago Area Runners)",
+      "city": "chicago",
+      "cityName": "Chicago",
+      "country": "united-states",
+      "neighborhood": "Lakefront & Citywide",
+      "scheduleText": "Sat · 7:00 AM",
+      "meetingPoint": "Lakefront Trail — Diversey & Montrose Harbors",
+      "meetingSpots": [
+        {
+          "label": "Diversey Harbor, Lakefront Trail",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Diversey%20Harbor%2C%20Chicago%2C%20IL%2C%20USA"
+        },
+        {
+          "label": "Montrose Harbor, Lakefront Trail",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Montrose%20Harbor%2C%20Chicago%2C%20IL%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        8,
+        16,
+        32
+      ],
+      "minSecPerKm": 255,
+      "maxSecPerKm": 465,
+      "cost": "paid",
+      "tags": [
+        "marathon",
+        "beginners",
+        "track",
+        "social",
+        "dawn"
+      ],
+      "channel": "Website",
+      "url": "https://www.cararuns.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/chicago/chicago-area-runners-association/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "lakeview-run-club-chicago",
+      "name": "Lakeview Run Club",
+      "city": "chicago",
+      "cityName": "Chicago",
+      "country": "united-states",
+      "neighborhood": "Lakeview & Lincoln Park",
+      "scheduleText": "Tue · 6:30 PM & Sat · 10:00 AM",
+      "meetingPoint": "Nettelhorst School, 3252 N Broadway",
+      "meetingSpots": [
+        {
+          "label": "Nettelhorst School, 3252 N Broadway",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nettelhorst%20School%2C%203252%20N%20Broadway%2C%20Chicago%2C%20United%20States"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 295,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "social",
+        "coffee",
+        "brewery",
+        "beginners",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.lakeviewrunclub.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/chicago/lakeview-run-club-chicago/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "chicago-frontrunners-walkers",
+      "name": "Chicago Frontrunners & Walkers",
+      "city": "chicago",
+      "cityName": "Chicago",
+      "country": "united-states",
+      "neighborhood": "Lakefront & Lincoln Park",
+      "scheduleText": "Sat · 9:00 AM & Tue · 6:30 PM",
+      "meetingPoint": "Totem Pole, Lakefront Trail (Addison)",
+      "meetingSpots": [
+        {
+          "label": "Totem Pole, Lakefront Trail (Addison)",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Totem%20Pole%2C%20Lakefront%20Trail%2C%20Addison%20St%2C%20Chicago%2C%20IL%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 280,
+      "maxSecPerKm": 510,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://frontrunnerschicago.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/chicago/chicago-frontrunners-walkers/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "three-run-two-chicago",
+      "name": "Three Run Two",
+      "city": "chicago",
+      "cityName": "Chicago",
+      "country": "united-states",
+      "neighborhood": "Logan Square & The 606",
+      "scheduleText": "Thu · 7:00 PM",
+      "meetingPoint": "Logan Square & The 606 Trail",
+      "meetingSpots": [
+        {
+          "label": "Logan Square, Chicago",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Logan%20Square%2C%20Chicago%2C%20IL%2C%20USA"
+        },
+        {
+          "label": "The 606 (Bloomingdale Trail)",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20606%20Bloomingdale%20Trail%2C%20Chicago%2C%20IL%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "social",
+        "beginners",
+        "music",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/threeruntwo/",
+      "profileUrl": "https://inertial.run/clubs/united-states/chicago/three-run-two-chicago/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "venice-run-club-la",
+      "name": "Venice Run Club",
+      "city": "los-angeles",
+      "cityName": "Los Angeles",
+      "country": "united-states",
+      "neighborhood": "Venice & Santa Monica",
+      "scheduleText": "Sat · 8:00 AM & Wed · 6:30 PM",
+      "meetingPoint": "Venice Boulevard & Abbot Kinney",
+      "meetingSpots": [
+        {
+          "label": "Venice Boulevard & Abbot Kinney",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Abbot%20Kinney%20Blvd%20%26%20Venice%20Blvd%2C%20Venice%2C%20Los%20Angeles%2C%20CA%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 290,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "dog",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://venicerunclub.co/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/los-angeles/venice-run-club-la/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "koreatown-run-club-la",
+      "name": "Koreatown Run Club",
+      "city": "los-angeles",
+      "cityName": "Los Angeles",
+      "country": "united-states",
+      "neighborhood": "Koreatown & Central LA",
+      "scheduleText": "Tue · 7:30 PM & Sat · 8:00 AM",
+      "meetingPoint": "The LINE Hotel, Koreatown",
+      "meetingSpots": [
+        {
+          "label": "The LINE Hotel, Koreatown",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20LINE%20LA%2C%203515%20Wilshire%20Blvd%2C%20Los%20Angeles%2C%20CA%2C%20USA"
+        }
+      ],
+      "meetingNote": "Special-route start pins are posted weekly on their website and Instagram.",
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "social",
+        "coffee",
+        "beginners",
+        "marathon",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.koreatownrunclub.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/los-angeles/koreatown-run-club-la/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "los-angeles-frontrunners",
+      "name": "Los Angeles Frontrunners",
+      "city": "los-angeles",
+      "cityName": "Los Angeles",
+      "country": "united-states",
+      "neighborhood": "Santa Monica, Silver Lake & Griffith Park",
+      "scheduleText": "Sat · 8:00 AM & Tue · 6:30 PM",
+      "meetingPoint": "Santa Monica Palisades & Griffith Park",
+      "meetingSpots": [
+        {
+          "label": "Palisades Park, Santa Monica",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palisades%20Park%2C%20Santa%20Monica%2C%20CA%2C%20USA"
+        },
+        {
+          "label": "Griffith Park, Los Angeles",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Griffith%20Park%2C%20Los%20Angeles%2C%20CA%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10
+      ],
+      "minSecPerKm": 280,
+      "maxSecPerKm": 500,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "trail",
+        "coffee",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://lafrontrunners.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/los-angeles/los-angeles-frontrunners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "midnight-runners-los-angeles",
+      "name": "Midnight Runners Los Angeles",
+      "city": "los-angeles",
+      "cityName": "Los Angeles",
+      "country": "united-states",
+      "neighborhood": "Santa Monica & Arts District",
+      "scheduleText": "Thu · 7:00 PM",
+      "meetingPoint": "Santa Monica & Arts District partner venues",
+      "meetingSpots": [],
+      "meetingNote": "Partner venue rotates between Santa Monica and the Arts District — exact venue is confirmed after RSVP on the website.",
+      "distancesKm": [
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "music",
+        "social",
+        "brewery",
+        "beginners",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.midnightrunners.com/cities/los-angeles?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/los-angeles/midnight-runners-los-angeles/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "austin-runners-club",
+      "name": "Austin Runners Club",
+      "city": "austin",
+      "cityName": "Austin",
+      "country": "united-states",
+      "neighborhood": "Lady Bird Lake & Citywide",
+      "scheduleText": "Sat · 7:00 AM",
+      "meetingPoint": "Zilker Park & Lady Bird Lake Trail",
+      "meetingSpots": [
+        {
+          "label": "Zilker Metropolitan Park",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Zilker%20Metropolitan%20Park%2C%20Austin%2C%20TX%2C%20USA"
+        },
+        {
+          "label": "Lady Bird Lake Hike-and-Bike Trail",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ann%20and%20Roy%20Butler%20Hike-and-Bike%20Trail%2C%20Austin%2C%20TX%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        5,
+        10,
+        16
+      ],
+      "minSecPerKm": 270,
+      "maxSecPerKm": 465,
+      "cost": "free",
+      "tags": [
+        "marathon",
+        "beginners",
+        "social",
+        "dawn",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://austinrunners.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/austin/austin-runners-club/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "morning-jos-run-club-austin",
+      "name": "Morning Jo's Run Club",
+      "city": "austin",
+      "cityName": "Austin",
+      "country": "united-states",
+      "neighborhood": "South Congress & Downtown",
+      "scheduleText": "Tue · 6:00 AM",
+      "meetingPoint": "Jo's Coffee, Downtown Austin",
+      "meetingSpots": [
+        {
+          "label": "Jo's Coffee, Downtown Austin",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jo's%20Coffee%2C%20242%20W%202nd%20St%2C%20Austin%2C%20TX%2C%20USA"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 480,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "social",
+        "beginners",
+        "walkers",
+        "dog",
+        "dawn",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/morningjos/",
+      "profileUrl": "https://inertial.run/clubs/united-states/austin/morning-jos-run-club-austin/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "eastside-beer-runners-austin",
+      "name": "Eastside Beer Runners",
+      "city": "austin",
+      "cityName": "Austin",
+      "country": "united-states",
+      "neighborhood": "East Austin",
+      "scheduleText": "Wed · 6:30 PM",
+      "meetingPoint": "Central Machine Works, East Cesar Chavez",
+      "meetingSpots": [
+        {
+          "label": "Central Machine Works, East Cesar Chavez",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Central%20Machine%20Works%2C%20East%20Cesar%20Chavez%2C%20Austin%2C%20United%20States"
+        }
+      ],
+      "distancesKm": [
+        5
+      ],
+      "minSecPerKm": 300,
+      "maxSecPerKm": 495,
+      "cost": "free",
+      "tags": [
+        "brewery",
+        "social",
+        "beginners",
+        "walkers",
+        "dog",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/eastsidebeerrunners/",
+      "profileUrl": "https://inertial.run/clubs/united-states/austin/eastside-beer-runners-austin/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "austin-front-runners",
+      "name": "Austin Front Runners",
+      "city": "austin",
+      "cityName": "Austin",
+      "country": "united-states",
+      "neighborhood": "Lady Bird Lake",
+      "scheduleText": "Sat · 8:00 AM & Wed · 6:30 PM",
+      "meetingPoint": "Stevie Ray Vaughan Statue, Lady Bird Lake",
+      "meetingSpots": [
+        {
+          "label": "Stevie Ray Vaughan Statue, Lady Bird Lake",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Stevie%20Ray%20Vaughan%20Statue%2C%20Lady%20Bird%20Lake%2C%20Austin%2C%20United%20States"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 510,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "coffee",
+        "social",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://austinfrontrunners.org/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/united-states/austin/austin-front-runners/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "parkdale-road-runners-toronto",
+      "name": "Parkdale Road Runners",
+      "city": "toronto",
+      "cityName": "Toronto",
+      "country": "canada",
+      "neighborhood": "Parkdale & West Queen West",
+      "scheduleText": "Tue · 7:00 PM",
+      "meetingPoint": "Queen Street West, Parkdale",
+      "meetingSpots": [
+        {
+          "label": "Queen Street West, Parkdale",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Queen%20Street%20West%2C%20Parkdale%2C%20Toronto%2C%20Canada"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 295,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "social",
+        "beginners",
+        "brewery",
+        "weeknight",
+        "free",
+        "dropin"
+      ],
+      "channel": "Instagram",
+      "url": "https://www.instagram.com/parkdaleroadrunners/",
+      "profileUrl": "https://inertial.run/clubs/canada/toronto/parkdale-road-runners-toronto/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "culture-athletics-run-club-toronto",
+      "name": "Culture Athletics Run Club",
+      "city": "toronto",
+      "cityName": "Toronto",
+      "country": "canada",
+      "neighborhood": "Leslieville & Waterfront",
+      "scheduleText": "Sun · 8:00 AM",
+      "meetingPoint": "Culture Athletics, 972 Queen St East",
+      "meetingSpots": [
+        {
+          "label": "Culture Athletics, 972 Queen St East",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Culture%20Athletics%2C%20972%20Queen%20St%20East%2C%20Toronto%2C%20Canada"
+        }
+      ],
+      "distancesKm": [
+        5,
+        12,
+        24
+      ],
+      "minSecPerKm": 270,
+      "maxSecPerKm": 450,
+      "cost": "free",
+      "tags": [
+        "coffee",
+        "marathon",
+        "beginners",
+        "social",
+        "bagdrop",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://cultureathletics.com/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/canada/toronto/culture-athletics-run-club-toronto/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "midnight-runners-toronto",
+      "name": "Midnight Runners Toronto",
+      "city": "toronto",
+      "cityName": "Toronto",
+      "country": "canada",
+      "neighborhood": "Downtown & Harbourfront",
+      "scheduleText": "Tue · 7:00 PM",
+      "meetingPoint": "Downtown Toronto partner pubs",
+      "meetingSpots": [],
+      "meetingNote": "Partner pub rotates in downtown Toronto — exact venue is confirmed after RSVP on the website.",
+      "distancesKm": [
+        10
+      ],
+      "minSecPerKm": 315,
+      "maxSecPerKm": 420,
+      "cost": "free",
+      "tags": [
+        "music",
+        "social",
+        "brewery",
+        "beginners",
+        "weeknight",
+        "bagdrop",
+        "free"
+      ],
+      "channel": "Website",
+      "url": "https://www.midnightrunners.com/cities/toronto?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/canada/toronto/midnight-runners-toronto/",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "slug": "frontrunners-toronto",
+      "name": "Frontrunners Toronto",
+      "city": "toronto",
+      "cityName": "Toronto",
+      "country": "canada",
+      "neighborhood": "Wellesley & High Park",
+      "scheduleText": "Sat · 9:00 AM & Wed · 6:30 PM",
+      "meetingPoint": "519 Community Centre, Church St",
+      "meetingSpots": [
+        {
+          "label": "519 Community Centre, Church St",
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=519%20Community%20Centre%2C%20Church%20St%2C%20Toronto%2C%20Canada"
+        }
+      ],
+      "distancesKm": [
+        5,
+        8
+      ],
+      "minSecPerKm": 285,
+      "maxSecPerKm": 510,
+      "cost": "free",
+      "tags": [
+        "inclusive",
+        "beginners",
+        "walkers",
+        "social",
+        "coffee",
+        "free",
+        "dropin"
+      ],
+      "channel": "Website",
+      "url": "https://www.frontrunnerstoronto.ca/?utm_source=inertial&utm_medium=club_hub&utm_campaign=clubs",
+      "profileUrl": "https://inertial.run/clubs/canada/toronto/frontrunners-toronto/",
+      "verifiedAt": "2026-12-16"
+    }
+  ]
+}

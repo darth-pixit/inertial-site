@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" role="img" aria-labelledby="alt-title alt-desc">
+  <title id="alt-title">Inertial GPS Transparency View and 200 m Jittered Privacy Zone</title>
+  <desc id="alt-desc">Two-panel comparison showing Inertial's GPS transparency view (raw noisy satellite trace and flagged rejected spike alongside the Kalman-filtered path) on the left, and Inertial's 200 m privacy zone with a jittered centre hiding the runner's home address on the right.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .panel { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .kicker { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #0b5f54; }
+      .title { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 15.5px; font-weight: 600; fill: #14181c; }
+      .label { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 11.5px; font-weight: 600; fill: #14181c; }
+      .small { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #525b65; }
+      .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #14181c; }
+      .road { stroke: #ecece6; stroke-width: 8; stroke-linecap: round; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="840" height="420" rx="16" class="bg" />
+
+  <!-- LEFT PANEL: GPS Transparency -->
+  <rect x="16" y="16" width="396" height="388" rx="14" class="panel" />
+  <text x="36" y="44" class="kicker">ACCURACY YOU CAN INSPECT</text>
+  <text x="36" y="66" class="title">Raw trace kept next to filtered path</text>
+
+  <!-- Map canvas left -->
+  <rect x="36" y="82" width="356" height="222" rx="12" fill="#f7f7f2" stroke="#e5e5df" />
+  <!-- Subtle street grid -->
+  <path d="M 36 140 L 392 140 M 36 220 L 392 220 M 140 82 L 140 304 M 275 82 L 275 304" class="road" />
+
+  <!-- Raw noisy GPS trace (grey dashed) with a wild spike -->
+  <polyline points="62,262 96,248 124,230 150,214 176,192 204,174 224,108 242,166 276,154 310,148 340,136 368,128"
+            fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 4" />
+  <!-- Outlier spike point -->
+  <circle cx="224" cy="108" r="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8" />
+  <circle cx="224" cy="108" r="3.5" fill="#dc2626" />
+  <!-- Spike callout -->
+  <rect x="242" y="92" width="140" height="34" rx="7" fill="#ffffff" stroke="#fecaca" />
+  <text x="252" y="106" class="label" fill="#991b1b">Dropped spike</text>
+  <text x="252" y="120" class="small" fill="#991b1b">&gt;60 m error · logged</text>
+
+  <!-- Kalman-filtered clean track (Nadi teal) -->
+  <path d="M 62 260 C 120 232, 185 188, 240 164 C 290 144, 330 138, 368 128"
+        fill="none" stroke="#0e7a6c" stroke-width="4" stroke-linecap="round" />
+  <circle cx="62" cy="260" r="5" fill="#0e7a6c" />
+  <circle cx="368" cy="128" r="5" fill="#0b5f54" />
+
+  <!-- Legend pills inside left map -->
+  <rect x="46" y="266" width="160" height="26" rx="8" fill="#ffffff" stroke="#e5e5df" />
+  <line x1="56" y1="279" x2="72" y2="279" stroke="#0e7a6c" stroke-width="3.2" />
+  <text x="78" y="283" class="mono" fill="#0b5f54">Filtered 10.02 km</text>
+
+  <rect x="214" y="266" width="128" height="26" rx="8" fill="#ffffff" stroke="#e5e5df" />
+  <line x1="224" y1="279" x2="240" y2="279" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 3" />
+  <text x="246" y="283" class="small">Raw 10.24 km</text>
+
+  <!-- Left panel footer bullets -->
+  <text x="36" y="330" class="label">Zero silent edits</text>
+  <text x="36" y="348" class="small">Constant-velocity Kalman filter + accelerometer auto-pause.</text>
+  <text x="36" y="365" class="small">Open "Why these numbers" on any run to inspect raw vs filtered</text>
+  <text x="36" y="382" class="small">distance, elevation, and every dropped satellite fix.</text>
+
+  <!-- RIGHT PANEL: Privacy Zone -->
+  <rect x="428" y="16" width="396" height="388" rx="14" class="panel" />
+  <text x="448" y="44" class="kicker">PRIVACY BY DEFAULT</text>
+  <text x="448" y="66" class="title">200 m zone with a jittered centre</text>
+
+  <!-- Map canvas right -->
+  <rect x="448" y="82" width="356" height="222" rx="12" fill="#f7f7f2" stroke="#e5e5df" />
+  <path d="M 448 152 L 804 152 M 448 232 L 804 232 M 552 82 L 552 304 M 692 82 L 692 304" class="road" />
+
+  <!-- Privacy zone circle (centre offset from home pin!) -->
+  <circle cx="576" cy="198" r="76" fill="#0e7a6c" fill-opacity="0.11" stroke="#0e7a6c" stroke-width="1.8" stroke-dasharray="5 4" />
+  <!-- Jittered centre crosshair -->
+  <circle cx="576" cy="198" r="3" fill="#0b5f54" opacity="0.5" />
+
+  <!-- Hidden route segment inside circle (only visible to you) -->
+  <path d="M 544 218 C 560 202, 588 188, 636 154"
+        fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="3 4" />
+
+  <!-- Public visible route OUTSIDE circle -->
+  <path d="M 636 154 C 680 124, 728 118, 782 114"
+        fill="none" stroke="#0e7a6c" stroke-width="4" stroke-linecap="round" />
+  <circle cx="636" cy="154" r="5" fill="#0e7a6c" />
+
+  <!-- Home pin (deliberately off-centre inside the circle!) -->
+  <circle cx="544" cy="218" r="11" fill="#14181c" />
+  <path d="M 538 219 L 544 213 L 550 219 M 540 218 L 540 223 L 548 223 L 548 218" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Labels inside right map -->
+  <rect x="460" y="94" width="194" height="36" rx="7" fill="#ffffff" stroke="#bde5dc" />
+  <text x="470" y="109" class="label" fill="#0b5f54">200 m privacy circle</text>
+  <text x="470" y="123" class="small">Centre jittered · home off-centre</text>
+
+  <rect x="632" y="160" width="164" height="36" rx="7" fill="#f0fdf9" stroke="#bde5dc" />
+  <text x="642" y="175" class="label" fill="#0b5f54">Shared map starts here</text>
+  <text x="642" y="189" class="small">Inner points suppressed</text>
+
+  <!-- Right panel footer bullets -->
+  <text x="448" y="330" class="label">On from day one, never buried in settings</text>
+  <text x="448" y="348" class="small">Home is never placed at the geometric centre of the hidden circle.</text>
+  <text x="448" y="365" class="small">Photo GPS EXIF is stripped before upload, and every imported</text>
+  <text x="448" y="382" class="small">Strava or Garmin run lands private until you choose otherwise.</text>
+</svg>

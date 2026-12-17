@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" role="img" aria-labelledby="fit-title fit-desc">
+  <title id="fit-title">Why Fitness Score Drops During a Taper While Race Speed Peaks</title>
+  <desc id="fit-desc">Chart of an 8-week training build followed by a 2-week taper showing 42-day Chronic Training Load (Fitness) falling by roughly 10 points during taper while 7-day Fatigue falls faster, pushing Freshness positive on race day.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .panel { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .title { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 600; fill: #14181c; }
+      .sub { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #525b65; }
+      .label { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 11.5px; font-weight: 600; fill: #14181c; }
+      .small { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #525b65; }
+      .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; fill: #525b65; }
+      .grid { stroke: #ecece6; stroke-width: 1; }
+      .axis { stroke: #cbd5e1; stroke-width: 1.2; }
+    </style>
+  </defs>
+
+  <rect width="840" height="440" rx="16" class="bg" />
+  <rect x="16" y="16" width="808" height="408" rx="14" class="panel" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="title">Why your "Fitness" line drops right when you peak</text>
+  <text x="40" y="67" class="sub">Banister 42-day Chronic Load (Fitness) vs 7-day Fatigue across an 8-week build and 2-week taper</text>
+
+  <!-- Legend -->
+  <g transform="translate(40, 82)">
+    <line x1="0" y1="6" x2="22" y2="6" stroke="#0e7a6c" stroke-width="3" />
+    <text x="28" y="10" class="small" fill="#0b5f54">Fitness (42-day load average)</text>
+
+    <line x1="220" y1="6" x2="242" y2="6" stroke="#64748b" stroke-width="2.4" stroke-dasharray="5 4" />
+    <text x="248" y="10" class="small">Fatigue (7-day load average)</text>
+
+    <rect x="430" y="0" width="16" height="12" rx="3" fill="#ccfbf1" stroke="#5eead4" />
+    <text x="452" y="10" class="small" fill="#0b5f54">Positive Freshness (Fitness − Fatigue &gt; 0)</text>
+  </g>
+
+  <!-- Chart area: x=76..796 (w=720), y=112..340 (h=228) -->
+  <!-- Taper band: weeks 8..10 -> x=622..796 -->
+  <rect x="622" y="112" width="174" height="228" fill="#f0fdf9" />
+  <line x1="622" y1="112" x2="622" y2="340" stroke="#0e7a6c" stroke-width="1.2" stroke-dasharray="4 4" />
+  <text x="709" y="129" text-anchor="middle" class="label" fill="#0b5f54">2-week taper</text>
+
+  <!-- Horizontal gridlines -->
+  <line x1="76" y1="142" x2="796" y2="142" class="grid" />
+  <line x1="76" y1="192" x2="796" y2="192" class="grid" />
+  <line x1="76" y1="242" x2="796" y2="242" class="grid" />
+  <line x1="76" y1="292" x2="796" y2="292" class="grid" />
+
+  <!-- Y axis labels -->
+  <text x="68" y="146" text-anchor="end" class="mono">80</text>
+  <text x="68" y="196" text-anchor="end" class="mono">60</text>
+  <text x="68" y="246" text-anchor="end" class="mono">40</text>
+  <text x="68" y="296" text-anchor="end" class="mono">20</text>
+
+  <!-- Positive Freshness fill between Fitness (top) and Fatigue (bottom) during taper (x=644..796) -->
+  <path d="M 644 181 C 690 185, 740 194, 792 204 L 792 276 C 740 264, 686 228, 644 181 Z"
+        fill="#ccfbf1" opacity="0.75" />
+
+  <!-- Axes -->
+  <line x1="76" y1="112" x2="76" y2="340" class="axis" />
+  <line x1="76" y1="340" x2="796" y2="340" class="axis" />
+
+  <!-- X axis labels -->
+  <text x="90" y="358" class="small">Wk 1</text>
+  <text x="220" y="358" class="small">Wk 3</text>
+  <text x="355" y="358" class="small">Wk 5</text>
+  <text x="490" y="358" class="small">Wk 7</text>
+  <text x="622" y="358" text-anchor="middle" class="label" fill="#0b5f54">Wk 8 (peak load)</text>
+  <text x="792" y="358" text-anchor="end" class="label" fill="#0b5f54">Race day</text>
+
+  <!-- Fatigue (7-day EWMA) dashed slate curve: stays ABOVE fitness in hard build, drops fast in taper -->
+  <path d="M 80 268 C 145 240, 210 218, 280 202 C 350 186, 420 174, 490 158 C 545 148, 585 138, 622 140 C 640 154, 668 208, 706 244 C 740 266, 766 273, 792 276"
+        fill="none" stroke="#64748b" stroke-width="2.5" stroke-dasharray="6 4" />
+
+  <!-- Fitness (42-day EWMA) solid teal curve: climbs smoothly, dips ~10 pts in taper -->
+  <path d="M 80 278 C 165 262, 250 245, 340 226 C 430 207, 530 187, 622 178 C 675 184, 735 193, 792 204"
+        fill="none" stroke="#0e7a6c" stroke-width="3.2" />
+
+  <!-- Callout 1: Hard build -->
+  <rect x="200" y="132" width="234" height="38" rx="8" fill="#f8fafc" stroke="#cbd5e1" />
+  <text x="212" y="148" class="label">Hard block: Freshness is negative</text>
+  <text x="212" y="163" class="small">Fatigue sits above Fitness by design</text>
+
+  <!-- Callout 2: Fitness dips -->
+  <circle cx="792" cy="204" r="5" fill="#0e7a6c" />
+  <circle cx="792" cy="276" r="5" fill="#64748b" />
+  <line x1="792" y1="210" x2="792" y2="270" stroke="#0b5f54" stroke-width="1.5" />
+
+  <rect x="444" y="254" width="256" height="44" rx="8" fill="#ffffff" stroke="#0e7a6c" />
+  <text x="458" y="272" class="label" fill="#0b5f54">Fitness dips ~10 pts in taper</text>
+  <text x="458" y="288" class="small">Fatigue drops faster → peak race speed</text>
+
+  <!-- Bottom takeaway strip -->
+  <rect x="40" y="376" width="760" height="34" rx="8" fill="#f2f1ea" />
+  <text x="54" y="397" class="small" fill="#14181c">
+    <tspan font-weight="600">Takeaway:</tspan> Today's run weighs ~2.4% in 42-day load vs ~13.3% in 7-day fatigue. Lower volume dips the line as speed peaks.
+  </text>
+</svg>

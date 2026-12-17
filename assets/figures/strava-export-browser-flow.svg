@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" role="img" aria-labelledby="alt-title alt-desc">
+  <title id="alt-title">How to Export Your Strava Archive in a Browser and Open Inertial Year in Motion</title>
+  <desc id="alt-desc">Four-step visual flow showing Step 1 opening strava.com/athlete/delete_your_account in Safari or Chrome, Step 2 downloading export_XXXX.zip from email without unzipping, Step 3 uploading the ZIP into Inertial via resumable upload, and Step 4 viewing 27 private-by-default Year in Motion 2026 cards.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .panel { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .kicker { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; fill: #0b5f54; }
+      .title { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 15px; font-weight: 700; fill: #14181c; }
+      .label { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #14181c; }
+      .small { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #525b65; }
+      .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #0b5f54; }
+      .badge { fill: #0e7a6c; }
+      .badge-txt { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect width="840" height="420" rx="16" class="bg" />
+
+  <!-- Header -->
+  <text x="28" y="38" class="kicker">STRAVA WEB EXPORT TO INERTIAL YEAR IN MOTION</text>
+  <text x="28" y="60" class="title">Four steps from browser login to your 2026 recap (keep the ZIP zipped)</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="78" width="184" height="232" rx="14" class="panel" />
+  <circle cx="46" cy="102" r="12" class="badge" />
+  <text x="42.5" y="106" class="badge-txt">1</text>
+  <text x="66" y="106" class="label">Open in browser</text>
+  <rect x="36" y="122" width="160" height="54" rx="8" fill="#f0fdf9" stroke="#bde5dc" />
+  <text x="44" y="138" class="mono">strava.com/athlete/</text>
+  <text x="44" y="152" class="mono">delete_your_account</text>
+  <text x="44" y="168" class="small">Safari / Chrome (not app)</text>
+  <text x="36" y="196" class="small">Log in on the web.</text>
+  <text x="36" y="213" class="small">Tap Get Started under</text>
+  <text x="36" y="229" class="small">Download Request.</text>
+  <rect x="36" y="246" width="160" height="48" rx="8" fill="#f7f5ee" stroke="#e5e5df" />
+  <text x="44" y="264" class="label" fill="#0b5f54">Tip on phones:</text>
+  <text x="44" y="280" class="small">Long-press → Open in</text>
+  <text x="44" y="290" class="small">new tab to skip the app.</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 212 194 L 228 194 M 223 189 L 228 194 L 223 199" fill="none" stroke="#0e7a6c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Step 2 -->
+  <rect x="232" y="78" width="184" height="232" rx="14" class="panel" />
+  <circle cx="254" cy="102" r="12" class="badge" />
+  <text x="250.5" y="106" class="badge-txt">2</text>
+  <text x="274" y="106" class="label">Save the ZIP</text>
+  <rect x="244" y="122" width="160" height="96" rx="8" fill="#14181c" />
+  <text x="254" y="140" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" fill="#2dd4bf">export_2026.zip</text>
+  <text x="254" y="158" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#e2e8f0">├─ activities/*.fit.gz</text>
+  <text x="254" y="174" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#e2e8f0">├─ activities.csv</text>
+  <text x="254" y="190" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#e2e8f0">├─ media/ (photos)</text>
+  <text x="254" y="206" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#94a3b8">└─ gear &amp; profile</text>
+  <text x="244" y="236" class="small">Strava emails the link</text>
+  <text x="244" y="252" class="small">in minutes to a few hrs.</text>
+  <rect x="244" y="264" width="160" height="30" rx="8" fill="#fefce8" stroke="#eab308" />
+  <text x="254" y="283" class="label" fill="#854d0e">Do not unzip the file</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 420 194 L 436 194 M 431 189 L 436 194 L 431 199" fill="none" stroke="#0e7a6c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Step 3 -->
+  <rect x="440" y="78" width="184" height="232" rx="14" class="panel" />
+  <circle cx="462" cy="102" r="12" class="badge" />
+  <text x="458.5" y="106" class="badge-txt">3</text>
+  <text x="482" y="106" class="label">Upload in Inertial</text>
+  <rect x="452" y="122" width="160" height="62" rx="8" fill="#f0fdf9" stroke="#bde5dc" />
+  <text x="462" y="140" class="label" fill="#0b5f54">Resumable upload</text>
+  <rect x="462" y="150" width="140" height="8" rx="4" fill="#d1fae5" />
+  <rect x="462" y="150" width="108" height="8" rx="4" fill="#0e7a6c" />
+  <text x="462" y="174" class="small">Up to 2 GB · splits safely</text>
+  <text x="452" y="204" class="small">Open Inertial → Tap</text>
+  <text x="452" y="220" class="label">Import archive ZIP.</text>
+  <text x="452" y="242" class="small">Every run lands private</text>
+  <text x="452" y="258" class="small">by default. Re-timed by</text>
+  <text x="452" y="274" class="small">one stats engine.</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 628 194 L 644 194 M 639 189 L 644 194 L 639 199" fill="none" stroke="#0e7a6c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Step 4 -->
+  <rect x="648" y="78" width="168" height="232" rx="14" fill="#0b0f14" stroke="#1e293b" />
+  <circle cx="670" cy="102" r="12" fill="#2dd4bf" />
+  <text x="666.5" y="106" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" fill="#06251f">4</text>
+  <text x="690" y="106" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="700" fill="#f5f7f6">Open 2026</text>
+  <text x="660" y="136" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700" fill="#2dd4bf">Year in Motion</text>
+  <text x="660" y="156" font-family="system-ui, sans-serif" font-size="11" fill="#cbd5e1">Up to 26 story cards:</text>
+  <text x="660" y="176" font-family="system-ui, sans-serif" font-size="11" fill="#f5f7f6">• 365-day radial bloom</text>
+  <text x="660" y="194" font-family="system-ui, sans-serif" font-size="11" fill="#f5f7f6">• Monthly 5K progression</text>
+  <text x="660" y="212" font-family="system-ui, sans-serif" font-size="11" fill="#f5f7f6">• Everest climb &amp; trip map</text>
+  <text x="660" y="230" font-family="system-ui, sans-serif" font-size="11" fill="#f5f7f6">• Multi-year comparison</text>
+  <text x="660" y="248" font-family="system-ui, sans-serif" font-size="11" fill="#f5f7f6">• 9:16 Year Poster + pledge</text>
+  <rect x="660" y="266" width="144" height="28" rx="999" fill="#2dd4bf" />
+  <text x="680" y="284" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" fill="#06251f">Save cards forever</text>
+
+  <!-- Bottom note bar -->
+  <rect x="24" y="328" width="792" height="72" rx="12" class="panel" />
+  <text x="42" y="352" class="label" fill="#0b5f54">Zero silent drops &amp; private by default</text>
+  <text x="42" y="371" class="small">Parses FIT, GPX, TCX (.gz), CSV metadata, photos, and shoes. Re-importing skips duplicates cleanly.</text>
+  <text x="42" y="387" class="small">Unreadable files appear in "Needs attention" with a clear reason. Nothing posts publicly until you share it.</text>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 480" role="img" aria-labelledby="sub4-title sub4-desc">
+  <title id="sub4-title">Sub-4 Marathon Pacing Curve and Five-Input Reality Check</title>
+  <desc id="sub4-desc">Chart comparing even 5:41/km pacing, a 2% negative split (2:01:12 halfway), and starting too fast at 5:30/km which leads to fading after 30 km, above the five training and race-day inputs that decide sub-4.</desc>
+  <defs>
+    <style>
+      .bg { fill: #fafaf7; }
+      .panel { fill: #ffffff; stroke: #e5e5df; stroke-width: 1; }
+      .title { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 600; fill: #14181c; }
+      .sub { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #525b65; }
+      .label { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 11.5px; font-weight: 600; fill: #14181c; }
+      .small { font-family: system-ui, -apple-system, sans-serif; font-size: 11px; fill: #525b65; }
+      .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; fill: #14181c; }
+      .grid { stroke: #ecece6; stroke-width: 1; }
+      .axis { stroke: #cbd5e1; stroke-width: 1.2; }
+    </style>
+  </defs>
+
+  <rect width="840" height="480" rx="16" class="bg" />
+  <rect x="16" y="16" width="808" height="448" rx="14" class="panel" />
+
+  <!-- Header -->
+  <text x="40" y="48" class="title">Why sub-4 attempts are decided after 30 km (18.6 mi)</text>
+  <text x="40" y="67" class="sub">Split pace across 42.195 km (26.2 mi) · even pace vs 2% negative split vs going out 11 s/km too fast</text>
+
+  <!-- Chart area: x=86..790 (w=704), y=96..304 (h=208) -->
+  <!-- Shaded danger zone: 30 km to 42.2 km (x = 86 + 704*(30/42.195) = 586.5) -->
+  <rect x="586" y="96" width="204" height="208" fill="#fefce8" />
+  <line x1="586" y1="96" x2="586" y2="304" stroke="#eab308" stroke-width="1.5" stroke-dasharray="4 4" />
+  <text x="596" y="114" class="label" fill="#854d0e">Last 12 km (7.5 mi)</text>
+  <text x="596" y="129" class="small" fill="#854d0e">Where 25 km long runs fade</text>
+
+  <!-- Halfway vertical guide: 21.1 km -> x = 86 + 352 = 438 -->
+  <line x1="438" y1="96" x2="438" y2="304" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="444" y="114" class="small" fill="#475569">Halfway · 21.1 km</text>
+
+  <!-- Horizontal grid lines: 5:20 (y=108), 5:41 target (y=168), 6:00 (y=222), 6:30 (y=292) -->
+  <line x1="86" y1="108" x2="790" y2="108" class="grid" />
+  <line x1="86" y1="168" x2="790" y2="168" stroke="#0e7a6c" stroke-width="2" />
+  <line x1="86" y1="222" x2="790" y2="222" class="grid" />
+  <line x1="86" y1="292" x2="790" y2="292" class="grid" />
+
+  <!-- Y axis labels (faster at top, slower at bottom) -->
+  <text x="78" y="112" text-anchor="end" class="mono">5:20/km</text>
+  <text x="78" y="172" text-anchor="end" class="mono" fill="#0b5f54" font-weight="700">5:41/km</text>
+  <text x="78" y="226" text-anchor="end" class="mono">6:00/km</text>
+  <text x="78" y="296" text-anchor="end" class="mono">6:30/km</text>
+
+  <!-- Axes -->
+  <line x1="86" y1="96" x2="86" y2="304" class="axis" />
+  <line x1="86" y1="304" x2="790" y2="304" class="axis" />
+
+  <!-- X axis labels -->
+  <text x="86" y="322" text-anchor="middle" class="small">0 km</text>
+  <text x="253" y="322" text-anchor="middle" class="small">10 km</text>
+  <text x="438" y="322" text-anchor="middle" class="small">21.1 km</text>
+  <text x="586" y="322" text-anchor="middle" class="small">30 km</text>
+  <text x="782" y="322" text-anchor="end" class="small">42.2 km</text>
+
+  <!-- 2% Negative split curve (starts ~5:45/km -> y=179, halfway 2:01:12, finishes ~5:37/km -> y=157) -->
+  <path d="M 86 179 C 240 179, 360 176, 438 172 C 530 166, 650 160, 788 156"
+        fill="none" stroke="#0b5f54" stroke-width="2.2" stroke-dasharray="6 4" />
+
+  <!-- Too fast early curve (5:30/km = y=136 through 21 km, slips at 28 km, blows up to 6:25/km = y=282) -->
+  <path d="M 86 136 C 210 135, 350 137, 438 142 C 510 148, 560 172, 600 205 C 655 250, 710 278, 788 286"
+        fill="none" stroke="#dc2626" stroke-width="2.6" />
+
+  <!-- Key points -->
+  <circle cx="438" cy="142" r="4.5" fill="#dc2626" />
+  <rect x="242" y="114" width="188" height="22" rx="6" fill="#fef2f2" stroke="#fecaca" />
+  <text x="336" y="129" text-anchor="middle" class="small" fill="#991b1b">Borrowing: &lt; 1:57:36 at half</text>
+
+  <circle cx="438" cy="168" r="4.5" fill="#0e7a6c" />
+  <rect x="448" y="148" width="132" height="22" rx="6" fill="#f0fdf9" stroke="#99f6e4" />
+  <text x="514" y="163" text-anchor="middle" class="small" fill="#0b5f54">Even half: 2:00:00</text>
+
+  <!-- Right-side finish labels -->
+  <text x="782" y="149" text-anchor="end" class="label" fill="#0b5f54">3:59:59 (2% neg. split)</text>
+  <text x="782" y="184" text-anchor="end" class="label" fill="#0e7a6c">3:59:59 (even 5:41/km · 9:09/mi)</text>
+  <text x="782" y="274" text-anchor="end" class="label" fill="#b91c1c">4:12+ (5:30/km early start)</text>
+
+  <!-- Bottom 5-input scorecard -->
+  <line x1="40" y1="344" x2="800" y2="344" stroke="#ecece6" stroke-width="1" />
+  <text x="40" y="366" class="label">The five inputs to score yourself on (miss two → adjust the goal)</text>
+
+  <!-- 5 cards across x=40..800 (width 760: 5 * 144 + 4 * 10 = 760) -->
+  <g transform="translate(40, 378)">
+    <rect width="144" height="66" rx="10" fill="#f0fdf9" stroke="#bde5dc" />
+    <text x="12" y="21" class="small" fill="#0b5f54">1. Recent half</text>
+    <text x="12" y="40" class="label">≤ 1:52:00</text>
+    <text x="12" y="56" class="small">within last 6 wks</text>
+  </g>
+  <g transform="translate(194, 378)">
+    <rect width="144" height="66" rx="10" fill="#f0fdf9" stroke="#bde5dc" />
+    <text x="12" y="21" class="small" fill="#0b5f54">2. Weekly volume</text>
+    <text x="12" y="40" class="label">≥ 45 km (28 mi)</text>
+    <text x="12" y="56" class="small">held for 8+ wks</text>
+  </g>
+  <g transform="translate(348, 378)">
+    <rect width="144" height="66" rx="10" fill="#f0fdf9" stroke="#bde5dc" />
+    <text x="12" y="21" class="small" fill="#0b5f54">3. Longest run</text>
+    <text x="12" y="40" class="label">30+ km (18.6 mi)</text>
+    <text x="12" y="56" class="small">at least twice</text>
+  </g>
+  <g transform="translate(502, 378)">
+    <rect width="144" height="66" rx="10" fill="#f0fdf9" stroke="#bde5dc" />
+    <text x="12" y="21" class="small" fill="#0b5f54">4. Course</text>
+    <text x="12" y="40" class="label">Flat, few turns</text>
+    <text x="12" y="56" class="small">hills cost 3–6 min</text>
+  </g>
+  <g transform="translate(656, 378)">
+    <rect width="144" height="66" rx="10" fill="#f0fdf9" stroke="#bde5dc" />
+    <text x="12" y="21" class="small" fill="#0b5f54">5. Weather</text>
+    <text x="12" y="40" class="label">&lt; 16 °C (61 °F)</text>
+    <text x="12" y="56" class="small">dew pt · up to 4% cost</text>
+  </g>
+</svg>
